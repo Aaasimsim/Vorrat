@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-11-30T12:48:03.433Z",
-  "snapshotCount": 122,
+  "generatedAt": "2026-12-01T20:16:14.487Z",
+  "snapshotCount": 123,
   "firstSnapshot": "2026-07-31",
-  "lastSnapshot": "2026-11-30",
+  "lastSnapshot": "2026-12-01",
   "summary": {
-    "totalShortagesTracked": 815,
-    "driftedCount": 334,
+    "totalShortagesTracked": 818,
+    "driftedCount": 339,
     "driftRate": {
-      "drifted": 334,
-      "of": 815,
-      "percentage": 41
+      "drifted": 339,
+      "of": 818,
+      "percentage": 41.4
     },
-    "meanDaysDrifted": 97.8,
-    "medianDaysDrifted": 89.5,
-    "totalExtensionEvents": 535
+    "meanDaysDrifted": 100.7,
+    "medianDaysDrifted": 90,
+    "totalExtensionEvents": 553
   },
   "leaderboard": [
     {
@@ -2598,7 +2598,7 @@
     },
     {
       "rootId": "LE2025000485",
-      "currentBearbeitungsnummer": "LE2026003573",
+      "currentBearbeitungsnummer": "LE2026004382",
       "produkt": "Aprepitant AL 125 mg Hartkapseln",
       "wirkstoffe": [
         "Aprepitant"
@@ -2606,9 +2606,9 @@
       "zulassungsinhaber": "ALIUD PHARMA GmbH",
       "atc": "A04AD12",
       "firstObservedEnde": "2026-08-26",
-      "latestObservedEnde": "2026-12-08",
-      "totalDaysDrifted": 104,
-      "extensionsCount": 2,
+      "latestObservedEnde": "2027-01-31",
+      "totalDaysDrifted": 158,
+      "extensionsCount": 3,
       "chainTruncated": true,
       "extensionHistory": [
         {
@@ -2624,6 +2624,13 @@
           "newEnde": "2026-12-08",
           "daysExtended": 68,
           "bearbeitungsnummer": "LE2026003573"
+        },
+        {
+          "snapshotDate": "2026-12-01",
+          "previousEnde": "2026-12-08",
+          "newEnde": "2027-01-31",
+          "daysExtended": 54,
+          "bearbeitungsnummer": "LE2026004382"
         }
       ]
     },
@@ -6134,7 +6141,7 @@
     },
     {
       "rootId": "LE2025003401",
-      "currentBearbeitungsnummer": "LE2026003574",
+      "currentBearbeitungsnummer": "LE2026004381",
       "produkt": "Aprepitant AL 125 mg und 80 mg Hartkapseln",
       "wirkstoffe": [
         "Aprepitant"
@@ -6142,9 +6149,9 @@
       "zulassungsinhaber": "ALIUD PHARMA GmbH",
       "atc": "A04AD12",
       "firstObservedEnde": "2026-10-01",
-      "latestObservedEnde": "2026-12-31",
-      "totalDaysDrifted": 91,
-      "extensionsCount": 1,
+      "latestObservedEnde": "2027-01-31",
+      "totalDaysDrifted": 122,
+      "extensionsCount": 2,
       "chainTruncated": true,
       "extensionHistory": [
         {
@@ -6153,6 +6160,13 @@
           "newEnde": "2026-12-31",
           "daysExtended": 91,
           "bearbeitungsnummer": "LE2026003574"
+        },
+        {
+          "snapshotDate": "2026-12-01",
+          "previousEnde": "2026-12-31",
+          "newEnde": "2027-01-31",
+          "daysExtended": 31,
+          "bearbeitungsnummer": "LE2026004381"
         }
       ]
     },
@@ -6174,7 +6188,7 @@
     },
     {
       "rootId": "LE2025000486",
-      "currentBearbeitungsnummer": "LE2026003572",
+      "currentBearbeitungsnummer": "LE2026004383",
       "produkt": "Aprepitant AL 80 mg Hartkapseln",
       "wirkstoffe": [
         "Aprepitant"
@@ -6182,9 +6196,9 @@
       "zulassungsinhaber": "ALIUD PHARMA GmbH",
       "atc": "A04AD12",
       "firstObservedEnde": "2026-08-30",
-      "latestObservedEnde": "2026-12-11",
-      "totalDaysDrifted": 103,
-      "extensionsCount": 2,
+      "latestObservedEnde": "2027-01-31",
+      "totalDaysDrifted": 154,
+      "extensionsCount": 3,
       "chainTruncated": true,
       "extensionHistory": [
         {
@@ -6200,6 +6214,13 @@
           "newEnde": "2026-12-11",
           "daysExtended": 71,
           "bearbeitungsnummer": "LE2026003572"
+        },
+        {
+          "snapshotDate": "2026-12-01",
+          "previousEnde": "2026-12-11",
+          "newEnde": "2027-01-31",
+          "daysExtended": 51,
+          "bearbeitungsnummer": "LE2026004383"
         }
       ]
     },
@@ -6387,7 +6408,7 @@
     },
     {
       "rootId": "LE2025000478",
-      "currentBearbeitungsnummer": "LE2026003068",
+      "currentBearbeitungsnummer": "LE2026004394",
       "produkt": "Quetiapin Heumann retard 200 mg Retardtabletten",
       "wirkstoffe": [
         "Quetiapinfumarat (Ph.Eur.)"
@@ -6395,9 +6416,9 @@
       "zulassungsinhaber": "Heumann Pharma GmbH & Co. Generica KG",
       "atc": "N05AH04",
       "firstObservedEnde": "2026-08-31",
-      "latestObservedEnde": "2026-12-15",
-      "totalDaysDrifted": 106,
-      "extensionsCount": 1,
+      "latestObservedEnde": "2027-03-31",
+      "totalDaysDrifted": 212,
+      "extensionsCount": 2,
       "chainTruncated": true,
       "extensionHistory": [
         {
@@ -6406,12 +6427,19 @@
           "newEnde": "2026-12-15",
           "daysExtended": 106,
           "bearbeitungsnummer": "LE2026003068"
+        },
+        {
+          "snapshotDate": "2026-12-01",
+          "previousEnde": "2026-12-15",
+          "newEnde": "2027-03-31",
+          "daysExtended": 106,
+          "bearbeitungsnummer": "LE2026004394"
         }
       ]
     },
     {
       "rootId": "LE2025000477",
-      "currentBearbeitungsnummer": "LE2026003074",
+      "currentBearbeitungsnummer": "LE2026004399",
       "produkt": "Quetiapin Heumann retard 150 mg Retardtabletten",
       "wirkstoffe": [
         "Quetiapinfumarat (Ph.Eur.)"
@@ -6419,9 +6447,9 @@
       "zulassungsinhaber": "Heumann Pharma GmbH & Co. Generica KG",
       "atc": "N05AH04",
       "firstObservedEnde": "2026-08-31",
-      "latestObservedEnde": "2026-12-15",
-      "totalDaysDrifted": 106,
-      "extensionsCount": 1,
+      "latestObservedEnde": "2027-03-31",
+      "totalDaysDrifted": 212,
+      "extensionsCount": 2,
       "chainTruncated": true,
       "extensionHistory": [
         {
@@ -6430,12 +6458,19 @@
           "newEnde": "2026-12-15",
           "daysExtended": 106,
           "bearbeitungsnummer": "LE2026003074"
+        },
+        {
+          "snapshotDate": "2026-12-01",
+          "previousEnde": "2026-12-15",
+          "newEnde": "2027-03-31",
+          "daysExtended": 106,
+          "bearbeitungsnummer": "LE2026004399"
         }
       ]
     },
     {
       "rootId": "LE2025000476",
-      "currentBearbeitungsnummer": "LE2026003071",
+      "currentBearbeitungsnummer": "LE2026004396",
       "produkt": "Quetiapin Heumann retard 50 mg Retardtabletten",
       "wirkstoffe": [
         "Quetiapinfumarat (Ph.Eur.)"
@@ -6443,9 +6478,9 @@
       "zulassungsinhaber": "Heumann Pharma GmbH & Co. Generica KG",
       "atc": "N05AH04",
       "firstObservedEnde": "2026-08-31",
-      "latestObservedEnde": "2026-12-15",
-      "totalDaysDrifted": 106,
-      "extensionsCount": 1,
+      "latestObservedEnde": "2027-03-31",
+      "totalDaysDrifted": 212,
+      "extensionsCount": 2,
       "chainTruncated": true,
       "extensionHistory": [
         {
@@ -6454,12 +6489,19 @@
           "newEnde": "2026-12-15",
           "daysExtended": 106,
           "bearbeitungsnummer": "LE2026003071"
+        },
+        {
+          "snapshotDate": "2026-12-01",
+          "previousEnde": "2026-12-15",
+          "newEnde": "2027-03-31",
+          "daysExtended": 106,
+          "bearbeitungsnummer": "LE2026004396"
         }
       ]
     },
     {
       "rootId": "LE2025000480",
-      "currentBearbeitungsnummer": "LE2026003072",
+      "currentBearbeitungsnummer": "LE2026004397",
       "produkt": "Quetiapin Heumann retard 400 mg Retardtabletten",
       "wirkstoffe": [
         "Quetiapinfumarat (Ph.Eur.)"
@@ -6467,9 +6509,9 @@
       "zulassungsinhaber": "Heumann Pharma GmbH & Co. Generica KG",
       "atc": "N05AH04",
       "firstObservedEnde": "2026-08-31",
-      "latestObservedEnde": "2026-12-15",
-      "totalDaysDrifted": 106,
-      "extensionsCount": 1,
+      "latestObservedEnde": "2027-03-31",
+      "totalDaysDrifted": 212,
+      "extensionsCount": 2,
       "chainTruncated": true,
       "extensionHistory": [
         {
@@ -6478,12 +6520,19 @@
           "newEnde": "2026-12-15",
           "daysExtended": 106,
           "bearbeitungsnummer": "LE2026003072"
+        },
+        {
+          "snapshotDate": "2026-12-01",
+          "previousEnde": "2026-12-15",
+          "newEnde": "2027-03-31",
+          "daysExtended": 106,
+          "bearbeitungsnummer": "LE2026004397"
         }
       ]
     },
     {
       "rootId": "LE2025000479",
-      "currentBearbeitungsnummer": "LE2026003073",
+      "currentBearbeitungsnummer": "LE2026004398",
       "produkt": "Quetiapin Heumann retard 300 mg Retardtabletten",
       "wirkstoffe": [
         "Quetiapinfumarat (Ph.Eur.)"
@@ -6491,9 +6540,9 @@
       "zulassungsinhaber": "Heumann Pharma GmbH & Co. Generica KG",
       "atc": "N05AH04",
       "firstObservedEnde": "2026-08-31",
-      "latestObservedEnde": "2026-12-15",
-      "totalDaysDrifted": 106,
-      "extensionsCount": 1,
+      "latestObservedEnde": "2027-03-31",
+      "totalDaysDrifted": 212,
+      "extensionsCount": 2,
       "chainTruncated": true,
       "extensionHistory": [
         {
@@ -6502,6 +6551,13 @@
           "newEnde": "2026-12-15",
           "daysExtended": 106,
           "bearbeitungsnummer": "LE2026003073"
+        },
+        {
+          "snapshotDate": "2026-12-01",
+          "previousEnde": "2026-12-15",
+          "newEnde": "2027-03-31",
+          "daysExtended": 106,
+          "bearbeitungsnummer": "LE2026004398"
         }
       ]
     },
@@ -6531,7 +6587,7 @@
     },
     {
       "rootId": "LE2025000826",
-      "currentBearbeitungsnummer": "LE2026003052",
+      "currentBearbeitungsnummer": "LE2026004390",
       "produkt": "Galantamin Heumann 16 mg Hartkapseln, retardiert",
       "wirkstoffe": [
         "Galantaminhydrobromid"
@@ -6539,9 +6595,9 @@
       "zulassungsinhaber": "Heumann Pharma GmbH & Co. Generica KG",
       "atc": "N06DA04",
       "firstObservedEnde": "2026-08-31",
-      "latestObservedEnde": "2026-12-15",
-      "totalDaysDrifted": 106,
-      "extensionsCount": 1,
+      "latestObservedEnde": "2027-03-31",
+      "totalDaysDrifted": 212,
+      "extensionsCount": 2,
       "chainTruncated": true,
       "extensionHistory": [
         {
@@ -6550,12 +6606,19 @@
           "newEnde": "2026-12-15",
           "daysExtended": 106,
           "bearbeitungsnummer": "LE2026003052"
+        },
+        {
+          "snapshotDate": "2026-12-01",
+          "previousEnde": "2026-12-15",
+          "newEnde": "2027-03-31",
+          "daysExtended": 106,
+          "bearbeitungsnummer": "LE2026004390"
         }
       ]
     },
     {
       "rootId": "LE2025000827",
-      "currentBearbeitungsnummer": "LE2026003066",
+      "currentBearbeitungsnummer": "LE2026004392",
       "produkt": "Galantamin Heumann 24 mg Hartkapseln, retardiert",
       "wirkstoffe": [
         "Galantaminhydrobromid"
@@ -6563,9 +6626,9 @@
       "zulassungsinhaber": "Heumann Pharma GmbH & Co. Generica KG",
       "atc": "N06DA04",
       "firstObservedEnde": "2026-08-31",
-      "latestObservedEnde": "2026-12-15",
-      "totalDaysDrifted": 106,
-      "extensionsCount": 1,
+      "latestObservedEnde": "2027-03-31",
+      "totalDaysDrifted": 212,
+      "extensionsCount": 2,
       "chainTruncated": true,
       "extensionHistory": [
         {
@@ -6574,6 +6637,13 @@
           "newEnde": "2026-12-15",
           "daysExtended": 106,
           "bearbeitungsnummer": "LE2026003066"
+        },
+        {
+          "snapshotDate": "2026-12-01",
+          "previousEnde": "2026-12-15",
+          "newEnde": "2027-03-31",
+          "daysExtended": 106,
+          "bearbeitungsnummer": "LE2026004392"
         }
       ]
     },
@@ -12803,7 +12873,7 @@
     },
     {
       "rootId": "LE2026003067",
-      "currentBearbeitungsnummer": "LE2026003067",
+      "currentBearbeitungsnummer": "LE2026004393",
       "produkt": "Galantamin Heumann 8 mg Hartkapseln, retardiert",
       "wirkstoffe": [
         "Galantaminhydrobromid"
@@ -12811,11 +12881,19 @@
       "zulassungsinhaber": "Heumann Pharma GmbH & Co. Generica KG",
       "atc": "N06DA04",
       "firstObservedEnde": "2026-12-15",
-      "latestObservedEnde": "2026-12-15",
-      "totalDaysDrifted": 0,
-      "extensionsCount": 0,
+      "latestObservedEnde": "2027-03-31",
+      "totalDaysDrifted": 106,
+      "extensionsCount": 1,
       "chainTruncated": false,
-      "extensionHistory": []
+      "extensionHistory": [
+        {
+          "snapshotDate": "2026-12-01",
+          "previousEnde": "2026-12-15",
+          "newEnde": "2027-03-31",
+          "daysExtended": 106,
+          "bearbeitungsnummer": "LE2026004393"
+        }
+      ]
     },
     {
       "rootId": "LE2026003065",
@@ -12932,7 +13010,7 @@
     },
     {
       "rootId": "LE2026003107",
-      "currentBearbeitungsnummer": "LE2026004080",
+      "currentBearbeitungsnummer": "LE2026004386",
       "produkt": "Mydriaticum Stulln UD",
       "wirkstoffe": [
         "Tropicamid"
@@ -12940,9 +13018,9 @@
       "zulassungsinhaber": "Pharma Stulln GmbH",
       "atc": "S01FA06",
       "firstObservedEnde": "2026-09-21",
-      "latestObservedEnde": "2026-12-01",
-      "totalDaysDrifted": 71,
-      "extensionsCount": 2,
+      "latestObservedEnde": "2027-02-15",
+      "totalDaysDrifted": 147,
+      "extensionsCount": 3,
       "chainTruncated": false,
       "extensionHistory": [
         {
@@ -12958,6 +13036,13 @@
           "newEnde": "2026-12-01",
           "daysExtended": 28,
           "bearbeitungsnummer": "LE2026004080"
+        },
+        {
+          "snapshotDate": "2026-12-01",
+          "previousEnde": "2026-12-01",
+          "newEnde": "2027-02-15",
+          "daysExtended": 76,
+          "bearbeitungsnummer": "LE2026004386"
         }
       ]
     },
@@ -14007,7 +14092,7 @@
     },
     {
       "rootId": "LE2026003409",
-      "currentBearbeitungsnummer": "LE2026003409",
+      "currentBearbeitungsnummer": "LE2026004408",
       "produkt": "Baqsimi 3 mg Nasenpulver in einem Einzeldosisbehältnis",
       "wirkstoffe": [
         "Glucagon"
@@ -14015,11 +14100,19 @@
       "zulassungsinhaber": "Amphastar France Pharmaceuticals Rechtsform: S.A.S.",
       "atc": "H04AA01",
       "firstObservedEnde": "2026-11-27",
-      "latestObservedEnde": "2026-11-27",
-      "totalDaysDrifted": 0,
-      "extensionsCount": 0,
+      "latestObservedEnde": "2027-02-27",
+      "totalDaysDrifted": 92,
+      "extensionsCount": 1,
       "chainTruncated": false,
-      "extensionHistory": []
+      "extensionHistory": [
+        {
+          "snapshotDate": "2026-12-01",
+          "previousEnde": "2026-11-27",
+          "newEnde": "2027-02-27",
+          "daysExtended": 92,
+          "bearbeitungsnummer": "LE2026004408"
+        }
+      ]
     },
     {
       "rootId": "LE2026003379",
@@ -14214,7 +14307,7 @@
     },
     {
       "rootId": "LE2026003371",
-      "currentBearbeitungsnummer": "LE2026003798",
+      "currentBearbeitungsnummer": "LE2026004403",
       "produkt": "Urapidil Stragen 90 mg retardierte Hartkapseln",
       "wirkstoffe": [
         "Urapidil"
@@ -14222,9 +14315,9 @@
       "zulassungsinhaber": "Stragen Pharma GmbH",
       "atc": "C02CA06",
       "firstObservedEnde": "2026-11-15",
-      "latestObservedEnde": "2026-12-01",
-      "totalDaysDrifted": 16,
-      "extensionsCount": 1,
+      "latestObservedEnde": "2026-12-18",
+      "totalDaysDrifted": 33,
+      "extensionsCount": 2,
       "chainTruncated": false,
       "extensionHistory": [
         {
@@ -14233,6 +14326,13 @@
           "newEnde": "2026-12-01",
           "daysExtended": 16,
           "bearbeitungsnummer": "LE2026003798"
+        },
+        {
+          "snapshotDate": "2026-12-01",
+          "previousEnde": "2026-12-01",
+          "newEnde": "2026-12-18",
+          "daysExtended": 17,
+          "bearbeitungsnummer": "LE2026004403"
         }
       ]
     },
@@ -15253,7 +15353,7 @@
     },
     {
       "rootId": "LE2026003657",
-      "currentBearbeitungsnummer": "LE2026003657",
+      "currentBearbeitungsnummer": "LE2026004407",
       "produkt": "Sedaconda 100 % V/V Flüssigkeit zur Herstellung eines Dampfs zur Inhalation",
       "wirkstoffe": [
         "Isofluran"
@@ -15374,7 +15474,7 @@
     },
     {
       "rootId": "LE2026003702",
-      "currentBearbeitungsnummer": "LE2026003702",
+      "currentBearbeitungsnummer": "LE2026004404",
       "produkt": "NexoBrid",
       "wirkstoffe": [
         "Konzentrat proteolytischer Enzyme angereichert aus Bromelain"
@@ -15382,11 +15482,19 @@
       "zulassungsinhaber": "MediWound Germany GmbH",
       "atc": "D03BA03",
       "firstObservedEnde": "2026-11-30",
-      "latestObservedEnde": "2026-11-30",
-      "totalDaysDrifted": 0,
-      "extensionsCount": 0,
+      "latestObservedEnde": "2026-12-31",
+      "totalDaysDrifted": 31,
+      "extensionsCount": 1,
       "chainTruncated": false,
-      "extensionHistory": []
+      "extensionHistory": [
+        {
+          "snapshotDate": "2026-12-01",
+          "previousEnde": "2026-11-30",
+          "newEnde": "2026-12-31",
+          "daysExtended": 31,
+          "bearbeitungsnummer": "LE2026004404"
+        }
+      ]
     },
     {
       "rootId": "LE2026003700",
@@ -15573,7 +15681,7 @@
     },
     {
       "rootId": "LE2026003758",
-      "currentBearbeitungsnummer": "LE2026003758",
+      "currentBearbeitungsnummer": "LE2026004380",
       "produkt": "Pedmarqsi",
       "wirkstoffe": [
         "Natriumthiosulfat"
@@ -15581,11 +15689,19 @@
       "zulassungsinhaber": "Norgine B.V.",
       "atc": "XXXXXXX",
       "firstObservedEnde": "2026-11-29",
-      "latestObservedEnde": "2026-11-29",
-      "totalDaysDrifted": 0,
-      "extensionsCount": 0,
+      "latestObservedEnde": "2027-06-30",
+      "totalDaysDrifted": 213,
+      "extensionsCount": 1,
       "chainTruncated": false,
-      "extensionHistory": []
+      "extensionHistory": [
+        {
+          "snapshotDate": "2026-12-01",
+          "previousEnde": "2026-11-29",
+          "newEnde": "2027-06-30",
+          "daysExtended": 213,
+          "bearbeitungsnummer": "LE2026004380"
+        }
+      ]
     },
     {
       "rootId": "LE2026003769",
@@ -15605,7 +15721,7 @@
     },
     {
       "rootId": "LE2026003768",
-      "currentBearbeitungsnummer": "LE2026004326",
+      "currentBearbeitungsnummer": "LE2026004379",
       "produkt": "Timolol Micro Labs 5 mg/ml Augentropfen, Lösung",
       "wirkstoffe": [
         "Timololmaleat"
@@ -15613,9 +15729,9 @@
       "zulassungsinhaber": "Micro Labs GmbH",
       "atc": "S01ED01",
       "firstObservedEnde": "2026-10-27",
-      "latestObservedEnde": "2026-11-30",
-      "totalDaysDrifted": 34,
-      "extensionsCount": 4,
+      "latestObservedEnde": "2026-12-03",
+      "totalDaysDrifted": 37,
+      "extensionsCount": 5,
       "chainTruncated": false,
       "extensionHistory": [
         {
@@ -15645,6 +15761,13 @@
           "newEnde": "2026-11-30",
           "daysExtended": 3,
           "bearbeitungsnummer": "LE2026004326"
+        },
+        {
+          "snapshotDate": "2026-12-01",
+          "previousEnde": "2026-11-30",
+          "newEnde": "2026-12-03",
+          "daysExtended": 3,
+          "bearbeitungsnummer": "LE2026004379"
         }
       ]
     },
@@ -15797,7 +15920,7 @@
     },
     {
       "rootId": "LE2026003790",
-      "currentBearbeitungsnummer": "LE2026003790",
+      "currentBearbeitungsnummer": "LE2026004384",
       "produkt": "Methionin Al 500",
       "wirkstoffe": [
         "Methionin"
@@ -15805,11 +15928,19 @@
       "zulassungsinhaber": "ALIUD PHARMA GmbH",
       "atc": "G04BA01",
       "firstObservedEnde": "2026-12-08",
-      "latestObservedEnde": "2026-12-08",
-      "totalDaysDrifted": 0,
-      "extensionsCount": 0,
+      "latestObservedEnde": "2027-01-15",
+      "totalDaysDrifted": 38,
+      "extensionsCount": 1,
       "chainTruncated": false,
-      "extensionHistory": []
+      "extensionHistory": [
+        {
+          "snapshotDate": "2026-12-01",
+          "previousEnde": "2026-12-08",
+          "newEnde": "2027-01-15",
+          "daysExtended": 38,
+          "bearbeitungsnummer": "LE2026004384"
+        }
+      ]
     },
     {
       "rootId": "LE2026003800",
@@ -17818,6 +17949,57 @@
       "atc": "C10BA06",
       "firstObservedEnde": "2027-01-14",
       "latestObservedEnde": "2027-01-14",
+      "totalDaysDrifted": 0,
+      "extensionsCount": 0,
+      "chainTruncated": false,
+      "extensionHistory": []
+    },
+    {
+      "rootId": "LE2026004389",
+      "currentBearbeitungsnummer": "LE2026004389",
+      "produkt": "L-Thyrox Jod HEXAL 125 µg/150 µg",
+      "wirkstoffe": [
+        "Kaliumiodid",
+        "Levothyroxin-Natrium (Ph.Eur.)"
+      ],
+      "zulassungsinhaber": "H e x a l  Aktiengesellschaft",
+      "atc": "H03AA51",
+      "firstObservedEnde": "2026-12-29",
+      "latestObservedEnde": "2026-12-29",
+      "totalDaysDrifted": 0,
+      "extensionsCount": 0,
+      "chainTruncated": false,
+      "extensionHistory": []
+    },
+    {
+      "rootId": "LE2026004388",
+      "currentBearbeitungsnummer": "LE2026004388",
+      "produkt": "L-Thyrox Jod HEXAL 75 µg/150 µg",
+      "wirkstoffe": [
+        "Kaliumiodid",
+        "Levothyroxin-Natrium (Ph.Eur.)"
+      ],
+      "zulassungsinhaber": "H e x a l  Aktiengesellschaft",
+      "atc": "H03AA51",
+      "firstObservedEnde": "2026-12-10",
+      "latestObservedEnde": "2026-12-10",
+      "totalDaysDrifted": 0,
+      "extensionsCount": 0,
+      "chainTruncated": false,
+      "extensionHistory": []
+    },
+    {
+      "rootId": "LE2026004387",
+      "currentBearbeitungsnummer": "LE2026004387",
+      "produkt": "L-Thyrox Jod HEXAL 50 µg/150 µg",
+      "wirkstoffe": [
+        "Kaliumiodid",
+        "Levothyroxin-Natrium (Ph.Eur.)"
+      ],
+      "zulassungsinhaber": "H e x a l  Aktiengesellschaft",
+      "atc": "H03AA51",
+      "firstObservedEnde": "2026-12-23",
+      "latestObservedEnde": "2026-12-23",
       "totalDaysDrifted": 0,
       "extensionsCount": 0,
       "chainTruncated": false,
