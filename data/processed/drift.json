@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-03T01:26:54.630Z",
-  "snapshotCount": 124,
+  "generatedAt": "2026-12-04T03:48:27.452Z",
+  "snapshotCount": 125,
   "firstSnapshot": "2026-07-31",
-  "lastSnapshot": "2026-12-03",
+  "lastSnapshot": "2026-12-04",
   "summary": {
-    "totalShortagesTracked": 825,
-    "driftedCount": 348,
+    "totalShortagesTracked": 829,
+    "driftedCount": 349,
     "driftRate": {
-      "drifted": 348,
-      "of": 825,
-      "percentage": 42.2
+      "drifted": 349,
+      "of": 829,
+      "percentage": 42.1
     },
-    "meanDaysDrifted": 103.6,
+    "meanDaysDrifted": 104.4,
     "medianDaysDrifted": 90,
-    "totalExtensionEvents": 564
+    "totalExtensionEvents": 571
   },
   "leaderboard": [
     {
@@ -9141,7 +9141,7 @@
     },
     {
       "rootId": "LE2025000777",
-      "currentBearbeitungsnummer": "LE2026003752",
+      "currentBearbeitungsnummer": "LE2026004439",
       "produkt": "Galantamin-ratiopharm 24 mg Hartkapseln, retardiert",
       "wirkstoffe": [
         "Galantaminhydrobromid"
@@ -9149,9 +9149,9 @@
       "zulassungsinhaber": "ratiopharm GmbH",
       "atc": "N06DA04",
       "firstObservedEnde": "2026-07-24",
-      "latestObservedEnde": "2026-12-01",
-      "totalDaysDrifted": 130,
-      "extensionsCount": 3,
+      "latestObservedEnde": "2027-02-19",
+      "totalDaysDrifted": 210,
+      "extensionsCount": 4,
       "chainTruncated": true,
       "extensionHistory": [
         {
@@ -9174,6 +9174,13 @@
           "newEnde": "2026-12-01",
           "daysExtended": 41,
           "bearbeitungsnummer": "LE2026003752"
+        },
+        {
+          "snapshotDate": "2026-12-04",
+          "previousEnde": "2026-12-01",
+          "newEnde": "2027-02-19",
+          "daysExtended": 80,
+          "bearbeitungsnummer": "LE2026004439"
         }
       ]
     },
@@ -9336,7 +9343,7 @@
     },
     {
       "rootId": "LE2026001626",
-      "currentBearbeitungsnummer": "LE2026003772",
+      "currentBearbeitungsnummer": "LE2026004446",
       "produkt": "Neosynephrin-POS 5%",
       "wirkstoffe": [
         "Phenylephrinhydrochlorid"
@@ -9344,9 +9351,9 @@
       "zulassungsinhaber": "URSAPHARM Arzneimittel GmbH",
       "atc": "S01FB01",
       "firstObservedEnde": "2026-07-31",
-      "latestObservedEnde": "2026-11-30",
-      "totalDaysDrifted": 122,
-      "extensionsCount": 2,
+      "latestObservedEnde": "2027-02-28",
+      "totalDaysDrifted": 212,
+      "extensionsCount": 3,
       "chainTruncated": false,
       "extensionHistory": [
         {
@@ -9362,12 +9369,19 @@
           "newEnde": "2026-11-30",
           "daysExtended": 30,
           "bearbeitungsnummer": "LE2026003772"
+        },
+        {
+          "snapshotDate": "2026-12-04",
+          "previousEnde": "2026-11-30",
+          "newEnde": "2027-02-28",
+          "daysExtended": 90,
+          "bearbeitungsnummer": "LE2026004446"
         }
       ]
     },
     {
       "rootId": "LE2026001594",
-      "currentBearbeitungsnummer": "LE2026003771",
+      "currentBearbeitungsnummer": "LE2026004445",
       "produkt": "Neosynephrin-POS 10%",
       "wirkstoffe": [
         "Phenylephrinhydrochlorid"
@@ -9375,9 +9389,9 @@
       "zulassungsinhaber": "URSAPHARM Arzneimittel GmbH",
       "atc": "S01FB01",
       "firstObservedEnde": "2026-07-31",
-      "latestObservedEnde": "2026-11-30",
-      "totalDaysDrifted": 122,
-      "extensionsCount": 2,
+      "latestObservedEnde": "2027-02-28",
+      "totalDaysDrifted": 212,
+      "extensionsCount": 3,
       "chainTruncated": false,
       "extensionHistory": [
         {
@@ -9393,6 +9407,13 @@
           "newEnde": "2026-11-30",
           "daysExtended": 30,
           "bearbeitungsnummer": "LE2026003771"
+        },
+        {
+          "snapshotDate": "2026-12-04",
+          "previousEnde": "2026-11-30",
+          "newEnde": "2027-02-28",
+          "daysExtended": 90,
+          "bearbeitungsnummer": "LE2026004445"
         }
       ]
     },
@@ -11239,7 +11260,7 @@
     },
     {
       "rootId": "LE2024001107",
-      "currentBearbeitungsnummer": "LE2026004037",
+      "currentBearbeitungsnummer": "LE2026004440",
       "produkt": "Buprenorphin-ratiopharm 70 Mikrogramm/h Transdermales Pflaster",
       "wirkstoffe": [
         "Buprenorphin"
@@ -11247,9 +11268,9 @@
       "zulassungsinhaber": "ratiopharm GmbH",
       "atc": "N02AE01",
       "firstObservedEnde": "2026-08-04",
-      "latestObservedEnde": "2026-11-24",
-      "totalDaysDrifted": 112,
-      "extensionsCount": 1,
+      "latestObservedEnde": "2026-12-18",
+      "totalDaysDrifted": 136,
+      "extensionsCount": 2,
       "chainTruncated": true,
       "extensionHistory": [
         {
@@ -11258,6 +11279,13 @@
           "newEnde": "2026-11-24",
           "daysExtended": 112,
           "bearbeitungsnummer": "LE2026002909"
+        },
+        {
+          "snapshotDate": "2026-12-04",
+          "previousEnde": "2026-11-24",
+          "newEnde": "2026-12-18",
+          "daysExtended": 24,
+          "bearbeitungsnummer": "LE2026004440"
         }
       ]
     },
@@ -13972,7 +14000,7 @@
     },
     {
       "rootId": "LE2026003298",
-      "currentBearbeitungsnummer": "LE2026004030",
+      "currentBearbeitungsnummer": "LE2026004438",
       "produkt": "Isotretinoin-ratiopharm 20 mg Weichkapseln",
       "wirkstoffe": [
         "Isotretinoin"
@@ -13980,9 +14008,9 @@
       "zulassungsinhaber": "ratiopharm GmbH",
       "atc": "D10BA01",
       "firstObservedEnde": "2026-11-06",
-      "latestObservedEnde": "2026-11-20",
-      "totalDaysDrifted": 14,
-      "extensionsCount": 1,
+      "latestObservedEnde": "2027-01-29",
+      "totalDaysDrifted": 84,
+      "extensionsCount": 2,
       "chainTruncated": false,
       "extensionHistory": [
         {
@@ -13991,6 +14019,13 @@
           "newEnde": "2026-11-20",
           "daysExtended": 14,
           "bearbeitungsnummer": "LE2026004030"
+        },
+        {
+          "snapshotDate": "2026-12-04",
+          "previousEnde": "2026-11-20",
+          "newEnde": "2027-01-29",
+          "daysExtended": 70,
+          "bearbeitungsnummer": "LE2026004438"
         }
       ]
     },
@@ -15793,7 +15828,7 @@
     },
     {
       "rootId": "LE2026003768",
-      "currentBearbeitungsnummer": "LE2026004379",
+      "currentBearbeitungsnummer": "LE2026004450",
       "produkt": "Timolol Micro Labs 5 mg/ml Augentropfen, Lösung",
       "wirkstoffe": [
         "Timololmaleat"
@@ -15801,9 +15836,9 @@
       "zulassungsinhaber": "Micro Labs GmbH",
       "atc": "S01ED01",
       "firstObservedEnde": "2026-10-27",
-      "latestObservedEnde": "2026-12-03",
-      "totalDaysDrifted": 37,
-      "extensionsCount": 5,
+      "latestObservedEnde": "2026-12-11",
+      "totalDaysDrifted": 45,
+      "extensionsCount": 6,
       "chainTruncated": false,
       "extensionHistory": [
         {
@@ -15840,6 +15875,13 @@
           "newEnde": "2026-12-03",
           "daysExtended": 3,
           "bearbeitungsnummer": "LE2026004379"
+        },
+        {
+          "snapshotDate": "2026-12-04",
+          "previousEnde": "2026-12-03",
+          "newEnde": "2026-12-11",
+          "daysExtended": 8,
+          "bearbeitungsnummer": "LE2026004450"
         }
       ]
     },
@@ -16281,7 +16323,7 @@
     },
     {
       "rootId": "LE2026003903",
-      "currentBearbeitungsnummer": "LE2026004087",
+      "currentBearbeitungsnummer": "LE2026004448",
       "produkt": "Preterax N 2,5 mg/ 0,625 mg Filmtabletten",
       "wirkstoffe": [
         "Indapamid",
@@ -16290,11 +16332,19 @@
       "zulassungsinhaber": "Les Laboratoires Servier",
       "atc": "C09BA04",
       "firstObservedEnde": "2026-12-20",
-      "latestObservedEnde": "2026-12-20",
-      "totalDaysDrifted": 0,
-      "extensionsCount": 0,
+      "latestObservedEnde": "2027-01-22",
+      "totalDaysDrifted": 33,
+      "extensionsCount": 1,
       "chainTruncated": false,
-      "extensionHistory": []
+      "extensionHistory": [
+        {
+          "snapshotDate": "2026-12-04",
+          "previousEnde": "2026-12-20",
+          "newEnde": "2027-01-22",
+          "daysExtended": 33,
+          "bearbeitungsnummer": "LE2026004448"
+        }
+      ]
     },
     {
       "rootId": "LE2026003901",
@@ -18186,6 +18236,70 @@
       "atc": "H01CB03",
       "firstObservedEnde": "2027-06-30",
       "latestObservedEnde": "2027-06-30",
+      "totalDaysDrifted": 0,
+      "extensionsCount": 0,
+      "chainTruncated": false,
+      "extensionHistory": []
+    },
+    {
+      "rootId": "LE2026004449",
+      "currentBearbeitungsnummer": "LE2026004449",
+      "produkt": "Lantarel 10 mg",
+      "wirkstoffe": [
+        "Methotrexat-Dinatrium"
+      ],
+      "zulassungsinhaber": "Pfizer Pharma GmbH",
+      "atc": "TERM_ID_NA_2090004880",
+      "firstObservedEnde": "2026-12-31",
+      "latestObservedEnde": "2026-12-31",
+      "totalDaysDrifted": 0,
+      "extensionsCount": 0,
+      "chainTruncated": false,
+      "extensionHistory": []
+    },
+    {
+      "rootId": "LE2026004442",
+      "currentBearbeitungsnummer": "LE2026004442",
+      "produkt": "Eremfat i.v. 600mg",
+      "wirkstoffe": [
+        "Rifampicin-Natrium"
+      ],
+      "zulassungsinhaber": "Esteve Pharmaceuticals GmbH",
+      "atc": "J04AB02",
+      "firstObservedEnde": "2026-12-21",
+      "latestObservedEnde": "2026-12-21",
+      "totalDaysDrifted": 0,
+      "extensionsCount": 0,
+      "chainTruncated": false,
+      "extensionHistory": []
+    },
+    {
+      "rootId": "LE2026004441",
+      "currentBearbeitungsnummer": "LE2026004441",
+      "produkt": "Amiodaron Holsten 200 mg Tabletten",
+      "wirkstoffe": [
+        "Amiodaronhydrochlorid"
+      ],
+      "zulassungsinhaber": "Holsten Pharma GmbH",
+      "atc": "C01BD01",
+      "firstObservedEnde": "2027-02-28",
+      "latestObservedEnde": "2027-02-28",
+      "totalDaysDrifted": 0,
+      "extensionsCount": 0,
+      "chainTruncated": false,
+      "extensionHistory": []
+    },
+    {
+      "rootId": "LE2026004435",
+      "currentBearbeitungsnummer": "LE2026004435",
+      "produkt": "Staurodorm neu",
+      "wirkstoffe": [
+        "Flurazepam"
+      ],
+      "zulassungsinhaber": "Esteve Pharmaceuticals GmbH",
+      "atc": "N05CD01",
+      "firstObservedEnde": "2026-12-28",
+      "latestObservedEnde": "2026-12-28",
       "totalDaysDrifted": 0,
       "extensionsCount": 0,
       "chainTruncated": false,
