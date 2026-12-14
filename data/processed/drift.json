@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-13T16:55:50.282Z",
-  "snapshotCount": 133,
+  "generatedAt": "2026-12-14T18:19:10.461Z",
+  "snapshotCount": 134,
   "firstSnapshot": "2026-07-31",
-  "lastSnapshot": "2026-12-13",
+  "lastSnapshot": "2026-12-14",
   "summary": {
-    "totalShortagesTracked": 848,
-    "driftedCount": 377,
+    "totalShortagesTracked": 849,
+    "driftedCount": 380,
     "driftRate": {
-      "drifted": 377,
-      "of": 848,
-      "percentage": 44.5
+      "drifted": 380,
+      "of": 849,
+      "percentage": 44.8
     },
-    "meanDaysDrifted": 118,
+    "meanDaysDrifted": 118.5,
     "medianDaysDrifted": 91,
-    "totalExtensionEvents": 632
+    "totalExtensionEvents": 640
   },
   "leaderboard": [
     {
@@ -164,6 +164,30 @@
           "newEnde": "2027-12-31",
           "daysExtended": 365,
           "bearbeitungsnummer": "LE2026004456"
+        }
+      ]
+    },
+    {
+      "rootId": "LE2025003924",
+      "currentBearbeitungsnummer": "LE2026004609",
+      "produkt": "Levetiracetam Holsten 250 mg Filmtabletten",
+      "wirkstoffe": [
+        "Levetiracetam"
+      ],
+      "zulassungsinhaber": "Holsten Pharma GmbH - Geschäftsanschrift -",
+      "atc": "N03AX14",
+      "firstObservedEnde": "2026-12-31",
+      "latestObservedEnde": "2027-12-31",
+      "totalDaysDrifted": 365,
+      "extensionsCount": 1,
+      "chainTruncated": true,
+      "extensionHistory": [
+        {
+          "snapshotDate": "2026-12-14",
+          "previousEnde": "2026-12-31",
+          "newEnde": "2027-12-31",
+          "daysExtended": 365,
+          "bearbeitungsnummer": "LE2026004609"
         }
       ]
     },
@@ -483,37 +507,6 @@
           "newEnde": "2027-06-30",
           "daysExtended": 258,
           "bearbeitungsnummer": "LE2026003748"
-        }
-      ]
-    },
-    {
-      "rootId": "LE2025002275",
-      "currentBearbeitungsnummer": "LE2026003747",
-      "produkt": "Ribavirin-ratiopharm 400 mg Filmtabletten",
-      "wirkstoffe": [
-        "Ribavirin"
-      ],
-      "zulassungsinhaber": "ratiopharm GmbH",
-      "atc": "TERM_ID_NA_2090004158",
-      "firstObservedEnde": "2026-07-31",
-      "latestObservedEnde": "2027-06-30",
-      "totalDaysDrifted": 334,
-      "extensionsCount": 2,
-      "chainTruncated": true,
-      "extensionHistory": [
-        {
-          "snapshotDate": "2026-08-05",
-          "previousEnde": "2026-07-31",
-          "newEnde": "2026-10-15",
-          "daysExtended": 76,
-          "bearbeitungsnummer": "LE2026002906"
-        },
-        {
-          "snapshotDate": "2026-10-12",
-          "previousEnde": "2026-10-15",
-          "newEnde": "2027-06-30",
-          "daysExtended": 258,
-          "bearbeitungsnummer": "LE2026003747"
         }
       ]
     }
@@ -1848,7 +1841,7 @@
     },
     {
       "rootId": "LE2023004182",
-      "currentBearbeitungsnummer": "LE2026003615",
+      "currentBearbeitungsnummer": "LE2026004601",
       "produkt": "Eldisine",
       "wirkstoffe": [
         "Vindesinsulfat"
@@ -1856,9 +1849,9 @@
       "zulassungsinhaber": "STADAPHARM GmbH",
       "atc": "L01CA03",
       "firstObservedEnde": "2026-09-30",
-      "latestObservedEnde": "2027-03-30",
-      "totalDaysDrifted": 181,
-      "extensionsCount": 2,
+      "latestObservedEnde": "2027-04-13",
+      "totalDaysDrifted": 195,
+      "extensionsCount": 3,
       "chainTruncated": true,
       "extensionHistory": [
         {
@@ -1874,6 +1867,13 @@
           "newEnde": "2027-03-30",
           "daysExtended": 120,
           "bearbeitungsnummer": "LE2026003615"
+        },
+        {
+          "snapshotDate": "2026-12-14",
+          "previousEnde": "2027-03-30",
+          "newEnde": "2027-04-13",
+          "daysExtended": 14,
+          "bearbeitungsnummer": "LE2026004601"
         }
       ]
     },
@@ -3509,7 +3509,7 @@
     },
     {
       "rootId": "LE2024004410",
-      "currentBearbeitungsnummer": "LE2026003665",
+      "currentBearbeitungsnummer": "LE2026004596",
       "produkt": "ISMN STADA 20 mg Tabletten",
       "wirkstoffe": [
         "Isosorbidmononitrat"
@@ -3517,9 +3517,9 @@
       "zulassungsinhaber": "STADAPHARM GmbH",
       "atc": "C01DA14",
       "firstObservedEnde": "2026-09-30",
-      "latestObservedEnde": "2027-01-04",
-      "totalDaysDrifted": 96,
-      "extensionsCount": 1,
+      "latestObservedEnde": "2027-01-29",
+      "totalDaysDrifted": 121,
+      "extensionsCount": 2,
       "chainTruncated": true,
       "extensionHistory": [
         {
@@ -3528,12 +3528,19 @@
           "newEnde": "2027-01-04",
           "daysExtended": 96,
           "bearbeitungsnummer": "LE2026003665"
+        },
+        {
+          "snapshotDate": "2026-12-14",
+          "previousEnde": "2027-01-04",
+          "newEnde": "2027-01-29",
+          "daysExtended": 25,
+          "bearbeitungsnummer": "LE2026004596"
         }
       ]
     },
     {
       "rootId": "LE2025001202",
-      "currentBearbeitungsnummer": "LE2026003666",
+      "currentBearbeitungsnummer": "LE2026004595",
       "produkt": "ISMN STADA 50 mg Hartkapseln, retardiert",
       "wirkstoffe": [
         "Isosorbidmononitrat"
@@ -3541,9 +3548,9 @@
       "zulassungsinhaber": "STADAPHARM GmbH",
       "atc": "C01DA14",
       "firstObservedEnde": "2026-09-30",
-      "latestObservedEnde": "2027-01-04",
-      "totalDaysDrifted": 96,
-      "extensionsCount": 1,
+      "latestObservedEnde": "2027-01-29",
+      "totalDaysDrifted": 121,
+      "extensionsCount": 2,
       "chainTruncated": true,
       "extensionHistory": [
         {
@@ -3552,6 +3559,13 @@
           "newEnde": "2027-01-04",
           "daysExtended": 96,
           "bearbeitungsnummer": "LE2026003666"
+        },
+        {
+          "snapshotDate": "2026-12-14",
+          "previousEnde": "2027-01-04",
+          "newEnde": "2027-01-29",
+          "daysExtended": 25,
+          "bearbeitungsnummer": "LE2026004595"
         }
       ]
     },
@@ -7178,7 +7192,7 @@
     },
     {
       "rootId": "LE2025001933",
-      "currentBearbeitungsnummer": "LE2026004274",
+      "currentBearbeitungsnummer": "LE2026004594",
       "produkt": "Bortezomib STADA 2,5 mg/ml Injektionslösung",
       "wirkstoffe": [
         "Bortezomibmannitol"
@@ -7186,9 +7200,9 @@
       "zulassungsinhaber": "STADAPHARM GmbH",
       "atc": "L01XX32",
       "firstObservedEnde": "2026-11-30",
-      "latestObservedEnde": "2026-12-10",
-      "totalDaysDrifted": 56,
-      "extensionsCount": 4,
+      "latestObservedEnde": "2027-01-19",
+      "totalDaysDrifted": 96,
+      "extensionsCount": 5,
       "chainTruncated": true,
       "extensionHistory": [
         {
@@ -7218,6 +7232,13 @@
           "newEnde": "2026-12-10",
           "daysExtended": 20,
           "bearbeitungsnummer": "LE2026004274"
+        },
+        {
+          "snapshotDate": "2026-12-14",
+          "previousEnde": "2026-12-10",
+          "newEnde": "2027-01-19",
+          "daysExtended": 40,
+          "bearbeitungsnummer": "LE2026004594"
         }
       ]
     },
@@ -10804,7 +10825,7 @@
     },
     {
       "rootId": "LE2025002269",
-      "currentBearbeitungsnummer": "LE2026003662",
+      "currentBearbeitungsnummer": "LE2026004598",
       "produkt": "Aprepitant STADA 125 mg und 80 mg Hartkapseln",
       "wirkstoffe": [
         "Aprepitant"
@@ -10812,9 +10833,9 @@
       "zulassungsinhaber": "STADAPHARM GmbH",
       "atc": "A04AD12",
       "firstObservedEnde": "2026-08-31",
-      "latestObservedEnde": "2026-12-14",
-      "totalDaysDrifted": 105,
-      "extensionsCount": 2,
+      "latestObservedEnde": "2027-01-29",
+      "totalDaysDrifted": 151,
+      "extensionsCount": 3,
       "chainTruncated": true,
       "extensionHistory": [
         {
@@ -10830,6 +10851,13 @@
           "newEnde": "2026-12-14",
           "daysExtended": 56,
           "bearbeitungsnummer": "LE2026003662"
+        },
+        {
+          "snapshotDate": "2026-12-14",
+          "previousEnde": "2026-12-14",
+          "newEnde": "2027-01-29",
+          "daysExtended": 46,
+          "bearbeitungsnummer": "LE2026004598"
         }
       ]
     },
@@ -11640,7 +11668,7 @@
     },
     {
       "rootId": "LE2025003924",
-      "currentBearbeitungsnummer": "LE2026000148",
+      "currentBearbeitungsnummer": "LE2026004609",
       "produkt": "Levetiracetam Holsten 250 mg Filmtabletten",
       "wirkstoffe": [
         "Levetiracetam"
@@ -11648,11 +11676,19 @@
       "zulassungsinhaber": "Holsten Pharma GmbH - Geschäftsanschrift -",
       "atc": "N03AX14",
       "firstObservedEnde": "2026-12-31",
-      "latestObservedEnde": "2026-12-31",
-      "totalDaysDrifted": 0,
-      "extensionsCount": 0,
+      "latestObservedEnde": "2027-12-31",
+      "totalDaysDrifted": 365,
+      "extensionsCount": 1,
       "chainTruncated": true,
-      "extensionHistory": []
+      "extensionHistory": [
+        {
+          "snapshotDate": "2026-12-14",
+          "previousEnde": "2026-12-31",
+          "newEnde": "2027-12-31",
+          "daysExtended": 365,
+          "bearbeitungsnummer": "LE2026004609"
+        }
+      ]
     },
     {
       "rootId": "LE2021001344",
@@ -12974,7 +13010,7 @@
     },
     {
       "rootId": "LE2026002995",
-      "currentBearbeitungsnummer": "LE2026004304",
+      "currentBearbeitungsnummer": "LE2026004608",
       "produkt": "DHC Ennogen 90 mg Retardtabletten",
       "wirkstoffe": [
         "Dihydrocodein[(R,R)-tartrat]"
@@ -18032,7 +18068,7 @@
     },
     {
       "rootId": "LE2026004213",
-      "currentBearbeitungsnummer": "LE2026004213",
+      "currentBearbeitungsnummer": "LE2026004602",
       "produkt": "Entecavir Cipla 1 mg Filmtabletten",
       "wirkstoffe": [
         "Entecavir"
@@ -18040,15 +18076,23 @@
       "zulassungsinhaber": "Cipla Europe Rechtsform: NV",
       "atc": "J05AF10",
       "firstObservedEnde": "2026-12-15",
-      "latestObservedEnde": "2026-12-15",
-      "totalDaysDrifted": 0,
-      "extensionsCount": 0,
+      "latestObservedEnde": "2026-12-31",
+      "totalDaysDrifted": 16,
+      "extensionsCount": 1,
       "chainTruncated": false,
-      "extensionHistory": []
+      "extensionHistory": [
+        {
+          "snapshotDate": "2026-12-14",
+          "previousEnde": "2026-12-15",
+          "newEnde": "2026-12-31",
+          "daysExtended": 16,
+          "bearbeitungsnummer": "LE2026004602"
+        }
+      ]
     },
     {
       "rootId": "LE2026004212",
-      "currentBearbeitungsnummer": "LE2026004212",
+      "currentBearbeitungsnummer": "LE2026004603",
       "produkt": "Entecavir Cipla 0,5 mg Filmtabletten",
       "wirkstoffe": [
         "Entecavir"
@@ -18056,11 +18100,19 @@
       "zulassungsinhaber": "Cipla Europe Rechtsform: NV",
       "atc": "J05AF10",
       "firstObservedEnde": "2026-12-15",
-      "latestObservedEnde": "2026-12-15",
-      "totalDaysDrifted": 0,
-      "extensionsCount": 0,
+      "latestObservedEnde": "2026-12-31",
+      "totalDaysDrifted": 16,
+      "extensionsCount": 1,
       "chainTruncated": false,
-      "extensionHistory": []
+      "extensionHistory": [
+        {
+          "snapshotDate": "2026-12-14",
+          "previousEnde": "2026-12-15",
+          "newEnde": "2026-12-31",
+          "daysExtended": 16,
+          "bearbeitungsnummer": "LE2026004603"
+        }
+      ]
     },
     {
       "rootId": "LE2026004209",
@@ -19060,6 +19112,22 @@
       "atc": "L02AB01",
       "firstObservedEnde": "2027-04-08",
       "latestObservedEnde": "2027-04-08",
+      "totalDaysDrifted": 0,
+      "extensionsCount": 0,
+      "chainTruncated": false,
+      "extensionHistory": []
+    },
+    {
+      "rootId": "LE2026004604",
+      "currentBearbeitungsnummer": "LE2026004604",
+      "produkt": "Nepexto 50 mg Injektionslösung im Fertigpen",
+      "wirkstoffe": [
+        "Etanercept"
+      ],
+      "zulassungsinhaber": "Biosimilar Collaborations Ireland Limited",
+      "atc": "L04AB01",
+      "firstObservedEnde": "2026-12-14",
+      "latestObservedEnde": "2026-12-14",
       "totalDaysDrifted": 0,
       "extensionsCount": 0,
       "chainTruncated": false,
