@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-14T18:19:10.461Z",
-  "snapshotCount": 134,
+  "generatedAt": "2026-12-15T22:30:19.265Z",
+  "snapshotCount": 135,
   "firstSnapshot": "2026-07-31",
-  "lastSnapshot": "2026-12-14",
+  "lastSnapshot": "2026-12-15",
   "summary": {
-    "totalShortagesTracked": 849,
-    "driftedCount": 380,
+    "totalShortagesTracked": 863,
+    "driftedCount": 382,
     "driftRate": {
-      "drifted": 380,
-      "of": 849,
-      "percentage": 44.8
+      "drifted": 382,
+      "of": 863,
+      "percentage": 44.3
     },
     "meanDaysDrifted": 118.5,
     "medianDaysDrifted": 91,
-    "totalExtensionEvents": 640
+    "totalExtensionEvents": 643
   },
   "leaderboard": [
     {
@@ -3855,7 +3855,7 @@
     },
     {
       "rootId": "LE2026002616",
-      "currentBearbeitungsnummer": "LE2026003933",
+      "currentBearbeitungsnummer": "LE2026004626",
       "produkt": "Etoricoxib PUREN 120 mg Filmtabletten",
       "wirkstoffe": [
         "Etoricoxib"
@@ -3863,9 +3863,9 @@
       "zulassungsinhaber": "PUREN Pharma GmbH & Co. KG",
       "atc": "M01AH05",
       "firstObservedEnde": "2026-11-02",
-      "latestObservedEnde": "2026-12-16",
-      "totalDaysDrifted": 44,
-      "extensionsCount": 1,
+      "latestObservedEnde": "2027-01-15",
+      "totalDaysDrifted": 74,
+      "extensionsCount": 2,
       "chainTruncated": false,
       "extensionHistory": [
         {
@@ -3874,6 +3874,13 @@
           "newEnde": "2026-12-16",
           "daysExtended": 44,
           "bearbeitungsnummer": "LE2026003933"
+        },
+        {
+          "snapshotDate": "2026-12-15",
+          "previousEnde": "2026-12-16",
+          "newEnde": "2027-01-15",
+          "daysExtended": 30,
+          "bearbeitungsnummer": "LE2026004626"
         }
       ]
     },
@@ -12212,7 +12219,7 @@
     },
     {
       "rootId": "LE2021004887",
-      "currentBearbeitungsnummer": "LE2025003213",
+      "currentBearbeitungsnummer": "LE2026004636",
       "produkt": "Visudyne 15 mg Pulver zur Herstellung einer Infusionslösung - OP1",
       "wirkstoffe": [
         "Verteporfin"
@@ -12220,11 +12227,19 @@
       "zulassungsinhaber": "Cheplapharm Arzneimittel GmbH",
       "atc": "S01LA01",
       "firstObservedEnde": "2026-12-31",
-      "latestObservedEnde": "2026-12-31",
-      "totalDaysDrifted": 0,
-      "extensionsCount": 0,
+      "latestObservedEnde": "2027-03-31",
+      "totalDaysDrifted": 90,
+      "extensionsCount": 1,
       "chainTruncated": true,
-      "extensionHistory": []
+      "extensionHistory": [
+        {
+          "snapshotDate": "2026-12-15",
+          "previousEnde": "2026-12-31",
+          "newEnde": "2027-03-31",
+          "daysExtended": 90,
+          "bearbeitungsnummer": "LE2026004636"
+        }
+      ]
     },
     {
       "rootId": "LE2025001342",
@@ -14986,7 +15001,7 @@
     },
     {
       "rootId": "LE2026003323",
-      "currentBearbeitungsnummer": "LE2026003323",
+      "currentBearbeitungsnummer": "LE2026004611",
       "produkt": "carbadura 600 mg retard",
       "wirkstoffe": [
         "Carbamazepin"
@@ -14994,11 +15009,19 @@
       "zulassungsinhaber": "Viatris Germany GmbH",
       "atc": "N03AF01",
       "firstObservedEnde": "2026-12-15",
-      "latestObservedEnde": "2026-12-15",
-      "totalDaysDrifted": 0,
-      "extensionsCount": 0,
+      "latestObservedEnde": "2027-03-31",
+      "totalDaysDrifted": 106,
+      "extensionsCount": 1,
       "chainTruncated": false,
-      "extensionHistory": []
+      "extensionHistory": [
+        {
+          "snapshotDate": "2026-12-15",
+          "previousEnde": "2026-12-15",
+          "newEnde": "2027-03-31",
+          "daysExtended": 106,
+          "bearbeitungsnummer": "LE2026004611"
+        }
+      ]
     },
     {
       "rootId": "LE2026003466",
@@ -19128,6 +19151,231 @@
       "atc": "L04AB01",
       "firstObservedEnde": "2026-12-14",
       "latestObservedEnde": "2026-12-14",
+      "totalDaysDrifted": 0,
+      "extensionsCount": 0,
+      "chainTruncated": false,
+      "extensionHistory": []
+    },
+    {
+      "rootId": "LE2026004635",
+      "currentBearbeitungsnummer": "LE2026004635",
+      "produkt": "Sumatriptan Aurobindo 50 mg Tabletten",
+      "wirkstoffe": [
+        "Sumatriptansuccinat"
+      ],
+      "zulassungsinhaber": "PUREN Pharma GmbH & Co. KG",
+      "atc": "N02CC01",
+      "firstObservedEnde": "2027-02-22",
+      "latestObservedEnde": "2027-02-22",
+      "totalDaysDrifted": 0,
+      "extensionsCount": 0,
+      "chainTruncated": false,
+      "extensionHistory": []
+    },
+    {
+      "rootId": "LE2026004634",
+      "currentBearbeitungsnummer": "LE2026004634",
+      "produkt": "Sumatriptan Aurobindo 100 mg Tabletten",
+      "wirkstoffe": [
+        "Sumatriptansuccinat"
+      ],
+      "zulassungsinhaber": "PUREN Pharma GmbH & Co. KG",
+      "atc": "N02CC01",
+      "firstObservedEnde": "2027-02-22",
+      "latestObservedEnde": "2027-02-22",
+      "totalDaysDrifted": 0,
+      "extensionsCount": 0,
+      "chainTruncated": false,
+      "extensionHistory": []
+    },
+    {
+      "rootId": "LE2026004633",
+      "currentBearbeitungsnummer": "LE2026004633",
+      "produkt": "Sildenafil PUREN 100 mg Filmtabletten",
+      "wirkstoffe": [
+        "Sildenafilcitrat"
+      ],
+      "zulassungsinhaber": "PUREN Pharma GmbH & Co. KG",
+      "atc": "G04BE03",
+      "firstObservedEnde": "2027-02-22",
+      "latestObservedEnde": "2027-02-22",
+      "totalDaysDrifted": 0,
+      "extensionsCount": 0,
+      "chainTruncated": false,
+      "extensionHistory": []
+    },
+    {
+      "rootId": "LE2026004632",
+      "currentBearbeitungsnummer": "LE2026004632",
+      "produkt": "Pregabalin PUREN 50 mg Hartkapseln",
+      "wirkstoffe": [
+        "Pregabalin"
+      ],
+      "zulassungsinhaber": "PUREN Pharma GmbH & Co. KG",
+      "atc": "N02BF02",
+      "firstObservedEnde": "2027-02-19",
+      "latestObservedEnde": "2027-02-19",
+      "totalDaysDrifted": 0,
+      "extensionsCount": 0,
+      "chainTruncated": false,
+      "extensionHistory": []
+    },
+    {
+      "rootId": "LE2026004631",
+      "currentBearbeitungsnummer": "LE2026004631",
+      "produkt": "Rizatriptan PUREN 10 mg Tabletten",
+      "wirkstoffe": [
+        "Rizatriptanbenzoat"
+      ],
+      "zulassungsinhaber": "PUREN Pharma GmbH & Co. KG",
+      "atc": "N02CC04",
+      "firstObservedEnde": "2027-02-12",
+      "latestObservedEnde": "2027-02-12",
+      "totalDaysDrifted": 0,
+      "extensionsCount": 0,
+      "chainTruncated": false,
+      "extensionHistory": []
+    },
+    {
+      "rootId": "LE2026004630",
+      "currentBearbeitungsnummer": "LE2026004630",
+      "produkt": "Rivaroxaban Aurobindo 15 mg Filmtabletten",
+      "wirkstoffe": [
+        "Rivaroxaban"
+      ],
+      "zulassungsinhaber": "PUREN Pharma GmbH & Co. KG",
+      "atc": "B01AF01",
+      "firstObservedEnde": "2027-02-08",
+      "latestObservedEnde": "2027-02-08",
+      "totalDaysDrifted": 0,
+      "extensionsCount": 0,
+      "chainTruncated": false,
+      "extensionHistory": []
+    },
+    {
+      "rootId": "LE2026004629",
+      "currentBearbeitungsnummer": "LE2026004629",
+      "produkt": "Rivaroxaban Aurobindo 10 mg Filmtabletten",
+      "wirkstoffe": [
+        "Rivaroxaban"
+      ],
+      "zulassungsinhaber": "PUREN Pharma GmbH & Co. KG",
+      "atc": "B01AF01",
+      "firstObservedEnde": "2027-02-04",
+      "latestObservedEnde": "2027-02-04",
+      "totalDaysDrifted": 0,
+      "extensionsCount": 0,
+      "chainTruncated": false,
+      "extensionHistory": []
+    },
+    {
+      "rootId": "LE2026004624",
+      "currentBearbeitungsnummer": "LE2026004624",
+      "produkt": "Tacrolimus Dermapharm 1 mg/g Salbe",
+      "wirkstoffe": [
+        "Tacrolimus-Monohydrat"
+      ],
+      "zulassungsinhaber": "Dermapharm Aktiengesellschaft",
+      "atc": "D11AH01",
+      "firstObservedEnde": "2027-03-14",
+      "latestObservedEnde": "2027-03-14",
+      "totalDaysDrifted": 0,
+      "extensionsCount": 0,
+      "chainTruncated": false,
+      "extensionHistory": []
+    },
+    {
+      "rootId": "LE2026004623",
+      "currentBearbeitungsnummer": "LE2026004623",
+      "produkt": "Soderm plus",
+      "wirkstoffe": [
+        "Betamethasondipropionat (Ph.Eur.)",
+        "Salicylsäure"
+      ],
+      "zulassungsinhaber": "Dermapharm Aktiengesellschaft",
+      "atc": "D07XC01",
+      "firstObservedEnde": "2027-01-14",
+      "latestObservedEnde": "2027-01-14",
+      "totalDaysDrifted": 0,
+      "extensionsCount": 0,
+      "chainTruncated": false,
+      "extensionHistory": []
+    },
+    {
+      "rootId": "LE2026004622",
+      "currentBearbeitungsnummer": "LE2026004622",
+      "produkt": "Soderm crinale",
+      "wirkstoffe": [
+        "Betamethasonvalerat (Ph.Eur.)"
+      ],
+      "zulassungsinhaber": "Dermapharm Aktiengesellschaft",
+      "atc": "D07AC01",
+      "firstObservedEnde": "2027-02-14",
+      "latestObservedEnde": "2027-02-14",
+      "totalDaysDrifted": 0,
+      "extensionsCount": 0,
+      "chainTruncated": false,
+      "extensionHistory": []
+    },
+    {
+      "rootId": "LE2026004618",
+      "currentBearbeitungsnummer": "LE2026004618",
+      "produkt": "Privigen",
+      "wirkstoffe": [
+        "Normales Immunglobulin vom Menschen zur intravenösen Anwendung"
+      ],
+      "zulassungsinhaber": "CSL Behring GmbH",
+      "atc": "J06BA02",
+      "firstObservedEnde": "2027-02-28",
+      "latestObservedEnde": "2027-02-28",
+      "totalDaysDrifted": 0,
+      "extensionsCount": 0,
+      "chainTruncated": false,
+      "extensionHistory": []
+    },
+    {
+      "rootId": "LE2026004616",
+      "currentBearbeitungsnummer": "LE2026004616",
+      "produkt": "Privigen",
+      "wirkstoffe": [
+        "Normales Immunglobulin vom Menschen zur intravenösen Anwendung"
+      ],
+      "zulassungsinhaber": "CSL Behring GmbH",
+      "atc": "J06BA02",
+      "firstObservedEnde": "2027-02-28",
+      "latestObservedEnde": "2027-02-28",
+      "totalDaysDrifted": 0,
+      "extensionsCount": 0,
+      "chainTruncated": false,
+      "extensionHistory": []
+    },
+    {
+      "rootId": "LE2026004614",
+      "currentBearbeitungsnummer": "LE2026004614",
+      "produkt": "IKERVIS 1 mg/ml Augentropfen, Emulsion - OP(30x0,3ml)",
+      "wirkstoffe": [
+        "Ciclosporin"
+      ],
+      "zulassungsinhaber": "Santen Oy",
+      "atc": "S01XA18",
+      "firstObservedEnde": "2027-01-31",
+      "latestObservedEnde": "2027-01-31",
+      "totalDaysDrifted": 0,
+      "extensionsCount": 0,
+      "chainTruncated": false,
+      "extensionHistory": []
+    },
+    {
+      "rootId": "LE2026004612",
+      "currentBearbeitungsnummer": "LE2026004612",
+      "produkt": "Clopidogrel Denk 75 mg Filmtabletten",
+      "wirkstoffe": [
+        "Clopidogrelbesilat"
+      ],
+      "zulassungsinhaber": "Denk Pharma GmbH & Co. KG",
+      "atc": "B01AC04",
+      "firstObservedEnde": "2027-01-31",
+      "latestObservedEnde": "2027-01-31",
       "totalDaysDrifted": 0,
       "extensionsCount": 0,
       "chainTruncated": false,
