@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-16T13:53:17.765Z",
-  "snapshotCount": 136,
+  "generatedAt": "2026-12-17T09:08:25.350Z",
+  "snapshotCount": 137,
   "firstSnapshot": "2026-07-31",
-  "lastSnapshot": "2026-12-16",
+  "lastSnapshot": "2026-12-17",
   "summary": {
-    "totalShortagesTracked": 865,
+    "totalShortagesTracked": 868,
     "driftedCount": 382,
     "driftRate": {
       "drifted": 382,
-      "of": 865,
-      "percentage": 44.2
+      "of": 868,
+      "percentage": 44
     },
-    "meanDaysDrifted": 118.8,
+    "meanDaysDrifted": 119.1,
     "medianDaysDrifted": 91,
-    "totalExtensionEvents": 647
+    "totalExtensionEvents": 648
   },
   "leaderboard": [
     {
@@ -2176,7 +2176,7 @@
       "wirkstoffe": [
         "Isotretinoin"
       ],
-      "zulassungsinhaber": "Almirall Hermal GmbH",
+      "zulassungsinhaber": "ALMIRALL HERMAL GmbH",
       "atc": "D10BA01",
       "firstObservedEnde": "2026-09-30",
       "latestObservedEnde": "2026-12-31",
@@ -4530,7 +4530,7 @@
     },
     {
       "rootId": "LE2026002550",
-      "currentBearbeitungsnummer": "LE2026004365",
+      "currentBearbeitungsnummer": "LE2026004665",
       "produkt": "VALSARTAN BASICS 160 mg Filmtabletten",
       "wirkstoffe": [
         "Valsartan"
@@ -5567,7 +5567,7 @@
     },
     {
       "rootId": "LE2026000729",
-      "currentBearbeitungsnummer": "LE2026004263",
+      "currentBearbeitungsnummer": "LE2026004664",
       "produkt": "Propranolol AL 80",
       "wirkstoffe": [
         "Propranololhydrochlorid"
@@ -5575,9 +5575,9 @@
       "zulassungsinhaber": "ALIUD PHARMA GmbH",
       "atc": "C07AA05",
       "firstObservedEnde": "2026-10-31",
-      "latestObservedEnde": "2026-12-31",
-      "totalDaysDrifted": 61,
-      "extensionsCount": 2,
+      "latestObservedEnde": "2027-04-30",
+      "totalDaysDrifted": 181,
+      "extensionsCount": 3,
       "chainTruncated": true,
       "extensionHistory": [
         {
@@ -5593,6 +5593,13 @@
           "newEnde": "2026-12-31",
           "daysExtended": 34,
           "bearbeitungsnummer": "LE2026004263"
+        },
+        {
+          "snapshotDate": "2026-12-17",
+          "previousEnde": "2026-12-31",
+          "newEnde": "2027-04-30",
+          "daysExtended": 120,
+          "bearbeitungsnummer": "LE2026004664"
         }
       ]
     },
@@ -9527,7 +9534,7 @@
       "wirkstoffe": [
         "Besilesomab"
       ],
-      "zulassungsinhaber": "TELIX INNOVATIONS",
+      "zulassungsinhaber": "TELIX INNOVATIONS Rechtsform: S.A.",
       "atc": "V09HA03",
       "firstObservedEnde": "2028-06-26",
       "latestObservedEnde": "2028-06-26",
@@ -12158,7 +12165,7 @@
       "wirkstoffe": [
         "Besilesomab"
       ],
-      "zulassungsinhaber": "TELIX INNOVATIONS",
+      "zulassungsinhaber": "TELIX INNOVATIONS Rechtsform: S.A.",
       "atc": "V09HA03",
       "firstObservedEnde": "2026-06-26",
       "latestObservedEnde": "2026-06-26",
@@ -14759,7 +14766,7 @@
       "wirkstoffe": [
         "Isotretinoin"
       ],
-      "zulassungsinhaber": "Almirall Hermal GmbH",
+      "zulassungsinhaber": "ALMIRALL HERMAL GmbH",
       "atc": "D10BA01",
       "firstObservedEnde": "2026-12-31",
       "latestObservedEnde": "2026-12-31",
@@ -15158,7 +15165,7 @@
     },
     {
       "rootId": "LE2026003508",
-      "currentBearbeitungsnummer": "LE2026004364",
+      "currentBearbeitungsnummer": "LE2026004663",
       "produkt": "VALSARTAN BASICS 80 mg Filmtabletten",
       "wirkstoffe": [
         "Valsartan"
@@ -16482,7 +16489,7 @@
     },
     {
       "rootId": "LE2026003783",
-      "currentBearbeitungsnummer": "LE2026003783",
+      "currentBearbeitungsnummer": "LE2026004658",
       "produkt": "Nipent 10 mg Pulver zur Herstellung einer Injektionlösung/Infusionslösung",
       "wirkstoffe": [
         "Pentostatin"
@@ -18204,7 +18211,7 @@
       "wirkstoffe": [
         "Mometasonfuroat (Ph.Eur.)"
       ],
-      "zulassungsinhaber": "Almirall Hermal GmbH",
+      "zulassungsinhaber": "ALMIRALL HERMAL GmbH",
       "atc": "D07AC13",
       "firstObservedEnde": "2027-02-28",
       "latestObservedEnde": "2027-02-28",
@@ -19436,6 +19443,54 @@
       "atc": "N05AL03",
       "firstObservedEnde": "2027-01-25",
       "latestObservedEnde": "2027-01-25",
+      "totalDaysDrifted": 0,
+      "extensionsCount": 0,
+      "chainTruncated": false,
+      "extensionHistory": []
+    },
+    {
+      "rootId": "LE2026004666",
+      "currentBearbeitungsnummer": "LE2026004666",
+      "produkt": "Propranolol AL 40",
+      "wirkstoffe": [
+        "Propranololhydrochlorid"
+      ],
+      "zulassungsinhaber": "ALIUD PHARMA GmbH",
+      "atc": "C07AA05",
+      "firstObservedEnde": "2027-04-30",
+      "latestObservedEnde": "2027-04-30",
+      "totalDaysDrifted": 0,
+      "extensionsCount": 0,
+      "chainTruncated": false,
+      "extensionHistory": []
+    },
+    {
+      "rootId": "LE2026004661",
+      "currentBearbeitungsnummer": "LE2026004661",
+      "produkt": "innohep 10.000 Anti-Xa I.E./0,5 ml Injektionslösung, Fertigspritze",
+      "wirkstoffe": [
+        "Tinzaparin-Natrium"
+      ],
+      "zulassungsinhaber": "Leo Pharma A/S HR-Beiname: Leo Pharmaceutical Products Ltd. A/S",
+      "atc": "B01AB10",
+      "firstObservedEnde": "2027-02-02",
+      "latestObservedEnde": "2027-02-02",
+      "totalDaysDrifted": 0,
+      "extensionsCount": 0,
+      "chainTruncated": false,
+      "extensionHistory": []
+    },
+    {
+      "rootId": "LE2026004660",
+      "currentBearbeitungsnummer": "LE2026004660",
+      "produkt": "innohep 4.500 Anti-Xa I.E. Injektionslösung",
+      "wirkstoffe": [
+        "Tinzaparin-Natrium"
+      ],
+      "zulassungsinhaber": "Leo Pharma A/S HR-Beiname: Leo Pharmaceutical Products Ltd. A/S",
+      "atc": "B01AB10",
+      "firstObservedEnde": "2026-12-17",
+      "latestObservedEnde": "2026-12-17",
       "totalDaysDrifted": 0,
       "extensionsCount": 0,
       "chainTruncated": false,
