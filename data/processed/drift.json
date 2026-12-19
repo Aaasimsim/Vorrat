@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-18T09:03:13.241Z",
-  "snapshotCount": 138,
+  "generatedAt": "2026-12-19T08:50:13.415Z",
+  "snapshotCount": 139,
   "firstSnapshot": "2026-07-31",
-  "lastSnapshot": "2026-12-18",
+  "lastSnapshot": "2026-12-19",
   "summary": {
-    "totalShortagesTracked": 873,
-    "driftedCount": 388,
+    "totalShortagesTracked": 880,
+    "driftedCount": 411,
     "driftRate": {
-      "drifted": 388,
-      "of": 873,
-      "percentage": 44.4
+      "drifted": 411,
+      "of": 880,
+      "percentage": 46.7
     },
-    "meanDaysDrifted": 122.3,
+    "meanDaysDrifted": 121.9,
     "medianDaysDrifted": 91,
-    "totalExtensionEvents": 659
+    "totalExtensionEvents": 689
   },
   "leaderboard": [
     {
@@ -78,7 +78,7 @@
       "wirkstoffe": [
         "Gabapentin"
       ],
-      "zulassungsinhaber": "Holsten Pharma GmbH - Geschäftsanschrift -",
+      "zulassungsinhaber": "Holsten Pharma GmbH",
       "atc": "N03AX12",
       "firstObservedEnde": "2026-12-31",
       "latestObservedEnde": "2027-12-31",
@@ -150,7 +150,7 @@
       "wirkstoffe": [
         "Doxepinhydrochlorid (Ph.Eur.)"
       ],
-      "zulassungsinhaber": "Holsten Pharma GmbH - Geschäftsanschrift -",
+      "zulassungsinhaber": "Holsten Pharma GmbH",
       "atc": "N06AA12",
       "firstObservedEnde": "2026-12-31",
       "latestObservedEnde": "2027-12-31",
@@ -168,13 +168,61 @@
       ]
     },
     {
+      "rootId": "LE2026001778",
+      "currentBearbeitungsnummer": "LE2026004745",
+      "produkt": "DISOPRIVAN 2%",
+      "wirkstoffe": [
+        "Propofol"
+      ],
+      "zulassungsinhaber": "Aspen Pharma Trading Limited",
+      "atc": "N01AX10",
+      "firstObservedEnde": "2026-12-31",
+      "latestObservedEnde": "2027-12-31",
+      "totalDaysDrifted": 365,
+      "extensionsCount": 1,
+      "chainTruncated": true,
+      "extensionHistory": [
+        {
+          "snapshotDate": "2026-12-19",
+          "previousEnde": "2026-12-31",
+          "newEnde": "2027-12-31",
+          "daysExtended": 365,
+          "bearbeitungsnummer": "LE2026004745"
+        }
+      ]
+    },
+    {
+      "rootId": "LE2026001779",
+      "currentBearbeitungsnummer": "LE2026004744",
+      "produkt": "DISOPRIVAN 1%",
+      "wirkstoffe": [
+        "Propofol"
+      ],
+      "zulassungsinhaber": "Aspen Pharma Trading Limited",
+      "atc": "N01AX10",
+      "firstObservedEnde": "2026-12-31",
+      "latestObservedEnde": "2027-12-31",
+      "totalDaysDrifted": 365,
+      "extensionsCount": 1,
+      "chainTruncated": false,
+      "extensionHistory": [
+        {
+          "snapshotDate": "2026-12-19",
+          "previousEnde": "2026-12-31",
+          "newEnde": "2027-12-31",
+          "daysExtended": 365,
+          "bearbeitungsnummer": "LE2026004744"
+        }
+      ]
+    },
+    {
       "rootId": "LE2025002990",
       "currentBearbeitungsnummer": "LE2026004589",
       "produkt": "Gabapentin Holsten 600 mg Filmtabletten",
       "wirkstoffe": [
         "Gabapentin"
       ],
-      "zulassungsinhaber": "Holsten Pharma GmbH - Geschäftsanschrift -",
+      "zulassungsinhaber": "Holsten Pharma GmbH",
       "atc": "N03AX12",
       "firstObservedEnde": "2026-12-31",
       "latestObservedEnde": "2027-12-31",
@@ -198,7 +246,7 @@
       "wirkstoffe": [
         "Doxepinhydrochlorid (Ph.Eur.)"
       ],
-      "zulassungsinhaber": "Holsten Pharma GmbH - Geschäftsanschrift -",
+      "zulassungsinhaber": "Holsten Pharma GmbH",
       "atc": "N06AA12",
       "firstObservedEnde": "2026-12-31",
       "latestObservedEnde": "2027-12-31",
@@ -222,7 +270,7 @@
       "wirkstoffe": [
         "Levetiracetam"
       ],
-      "zulassungsinhaber": "Holsten Pharma GmbH - Geschäftsanschrift -",
+      "zulassungsinhaber": "Holsten Pharma GmbH",
       "atc": "N03AX14",
       "firstObservedEnde": "2026-12-31",
       "latestObservedEnde": "2027-12-31",
@@ -318,7 +366,7 @@
       "wirkstoffe": [
         "Gabapentin"
       ],
-      "zulassungsinhaber": "Holsten Pharma GmbH - Geschäftsanschrift -",
+      "zulassungsinhaber": "Holsten Pharma GmbH",
       "atc": "N03AX12",
       "firstObservedEnde": "2026-12-31",
       "latestObservedEnde": "2027-12-31",
@@ -432,74 +480,27 @@
       ]
     },
     {
-      "rootId": "LE2023004822",
-      "currentBearbeitungsnummer": "LE2026004686",
-      "produkt": "Bendacitabin 38 mg/ml",
+      "rootId": "LE2023001186",
+      "currentBearbeitungsnummer": "LE2026004743",
+      "produkt": "Novial",
       "wirkstoffe": [
-        "Gemcitabinhydrochlorid"
+        "Desogestrel",
+        "Ethinylestradiol"
       ],
-      "zulassungsinhaber": "BENDALIS GmbH",
-      "atc": "L01BC05",
-      "firstObservedEnde": "2027-01-31",
-      "latestObservedEnde": "2028-01-31",
-      "totalDaysDrifted": 365,
-      "extensionsCount": 1,
-      "chainTruncated": false,
-      "extensionHistory": [
-        {
-          "snapshotDate": "2026-12-18",
-          "previousEnde": "2027-01-31",
-          "newEnde": "2028-01-31",
-          "daysExtended": 365,
-          "bearbeitungsnummer": "LE2026004686"
-        }
-      ]
-    },
-    {
-      "rootId": "LE2026003153",
-      "currentBearbeitungsnummer": "LE2026004590",
-      "produkt": "Levetiracetam Holsten 1000 mg Filmtabletten",
-      "wirkstoffe": [
-        "Levetiracetam"
-      ],
-      "zulassungsinhaber": "Holsten Pharma GmbH - Geschäftsanschrift -",
-      "atc": "N03AX14",
+      "zulassungsinhaber": "Aspen Pharma Trading Limited",
+      "atc": "G03AB05",
       "firstObservedEnde": "2026-12-31",
       "latestObservedEnde": "2027-12-31",
       "totalDaysDrifted": 365,
       "extensionsCount": 1,
-      "chainTruncated": false,
+      "chainTruncated": true,
       "extensionHistory": [
         {
-          "snapshotDate": "2026-12-11",
+          "snapshotDate": "2026-12-19",
           "previousEnde": "2026-12-31",
           "newEnde": "2027-12-31",
           "daysExtended": 365,
-          "bearbeitungsnummer": "LE2026004590"
-        }
-      ]
-    },
-    {
-      "rootId": "LE2026003901",
-      "currentBearbeitungsnummer": "LE2026004587",
-      "produkt": "Gabapentin Holsten 400 mg Hartkapseln",
-      "wirkstoffe": [
-        "Gabapentin"
-      ],
-      "zulassungsinhaber": "Holsten Pharma GmbH - Geschäftsanschrift -",
-      "atc": "N03AX12",
-      "firstObservedEnde": "2026-12-31",
-      "latestObservedEnde": "2027-12-31",
-      "totalDaysDrifted": 365,
-      "extensionsCount": 1,
-      "chainTruncated": false,
-      "extensionHistory": [
-        {
-          "snapshotDate": "2026-12-11",
-          "previousEnde": "2026-12-31",
-          "newEnde": "2027-12-31",
-          "daysExtended": 365,
-          "bearbeitungsnummer": "LE2026004587"
+          "bearbeitungsnummer": "LE2026004743"
         }
       ]
     }
@@ -1333,7 +1334,7 @@
       "wirkstoffe": [
         "Flurazepam"
       ],
-      "zulassungsinhaber": "Riemser Pharma GmbH",
+      "zulassungsinhaber": "Esteve Pharmaceuticals GmbH",
       "atc": "N05CD01",
       "firstObservedEnde": "2026-09-28",
       "latestObservedEnde": "2026-12-28",
@@ -2184,7 +2185,7 @@
       "wirkstoffe": [
         "Isotretinoin"
       ],
-      "zulassungsinhaber": "ALMIRALL HERMAL GmbH",
+      "zulassungsinhaber": "Almirall Hermal GmbH",
       "atc": "D10BA01",
       "firstObservedEnde": "2026-09-30",
       "latestObservedEnde": "2026-12-31",
@@ -3064,7 +3065,7 @@
     },
     {
       "rootId": "LE2025002900",
-      "currentBearbeitungsnummer": "LE2026002706",
+      "currentBearbeitungsnummer": "LE2026004698",
       "produkt": "Quetiapin Glenmark 300 mg Retardtabletten",
       "wirkstoffe": [
         "Quetiapinfumarat (Ph.Eur.)"
@@ -3072,15 +3073,23 @@
       "zulassungsinhaber": "Glenmark Arzneimittel GmbH",
       "atc": "N05AH04",
       "firstObservedEnde": "2026-12-30",
-      "latestObservedEnde": "2026-12-30",
-      "totalDaysDrifted": 0,
-      "extensionsCount": 0,
+      "latestObservedEnde": "2027-03-31",
+      "totalDaysDrifted": 91,
+      "extensionsCount": 1,
       "chainTruncated": true,
-      "extensionHistory": []
+      "extensionHistory": [
+        {
+          "snapshotDate": "2026-12-19",
+          "previousEnde": "2026-12-30",
+          "newEnde": "2027-03-31",
+          "daysExtended": 91,
+          "bearbeitungsnummer": "LE2026004698"
+        }
+      ]
     },
     {
       "rootId": "LE2024003689",
-      "currentBearbeitungsnummer": "LE2026002705",
+      "currentBearbeitungsnummer": "LE2026004696",
       "produkt": "Quetiapin Glenmark 200 mg Retardtabletten",
       "wirkstoffe": [
         "Quetiapinfumarat (Ph.Eur.)"
@@ -3088,15 +3097,23 @@
       "zulassungsinhaber": "Glenmark Arzneimittel GmbH",
       "atc": "N05AH04",
       "firstObservedEnde": "2026-12-30",
-      "latestObservedEnde": "2026-12-30",
-      "totalDaysDrifted": 0,
-      "extensionsCount": 0,
+      "latestObservedEnde": "2027-03-31",
+      "totalDaysDrifted": 91,
+      "extensionsCount": 1,
       "chainTruncated": true,
-      "extensionHistory": []
+      "extensionHistory": [
+        {
+          "snapshotDate": "2026-12-19",
+          "previousEnde": "2026-12-30",
+          "newEnde": "2027-03-31",
+          "daysExtended": 91,
+          "bearbeitungsnummer": "LE2026004696"
+        }
+      ]
     },
     {
       "rootId": "LE2025002334",
-      "currentBearbeitungsnummer": "LE2026002704",
+      "currentBearbeitungsnummer": "LE2026004694",
       "produkt": "Quetiapin Glenmark 150 mg Retardtabletten",
       "wirkstoffe": [
         "Quetiapinfumarat (Ph.Eur.)"
@@ -3104,15 +3121,23 @@
       "zulassungsinhaber": "Glenmark Arzneimittel GmbH",
       "atc": "N05AH04",
       "firstObservedEnde": "2026-12-30",
-      "latestObservedEnde": "2026-12-30",
-      "totalDaysDrifted": 0,
-      "extensionsCount": 0,
+      "latestObservedEnde": "2027-03-31",
+      "totalDaysDrifted": 91,
+      "extensionsCount": 1,
       "chainTruncated": true,
-      "extensionHistory": []
+      "extensionHistory": [
+        {
+          "snapshotDate": "2026-12-19",
+          "previousEnde": "2026-12-30",
+          "newEnde": "2027-03-31",
+          "daysExtended": 91,
+          "bearbeitungsnummer": "LE2026004694"
+        }
+      ]
     },
     {
       "rootId": "LE2026000298",
-      "currentBearbeitungsnummer": "LE2026002703",
+      "currentBearbeitungsnummer": "LE2026004693",
       "produkt": "Quetiapin Glenmark 50 mg Retardtabletten",
       "wirkstoffe": [
         "Quetiapinfumarat (Ph.Eur.)"
@@ -3120,15 +3145,23 @@
       "zulassungsinhaber": "Glenmark Arzneimittel GmbH",
       "atc": "N05AH04",
       "firstObservedEnde": "2026-12-30",
-      "latestObservedEnde": "2026-12-30",
-      "totalDaysDrifted": 0,
-      "extensionsCount": 0,
+      "latestObservedEnde": "2027-03-31",
+      "totalDaysDrifted": 91,
+      "extensionsCount": 1,
       "chainTruncated": true,
-      "extensionHistory": []
+      "extensionHistory": [
+        {
+          "snapshotDate": "2026-12-19",
+          "previousEnde": "2026-12-30",
+          "newEnde": "2027-03-31",
+          "daysExtended": 91,
+          "bearbeitungsnummer": "LE2026004693"
+        }
+      ]
     },
     {
       "rootId": "LE2024004195",
-      "currentBearbeitungsnummer": "LE2026002702",
+      "currentBearbeitungsnummer": "LE2026004699",
       "produkt": "Quetiapin Glenmark 400 mg Retardtabletten",
       "wirkstoffe": [
         "Quetiapinfumarat (Ph.Eur.)"
@@ -3136,15 +3169,23 @@
       "zulassungsinhaber": "Glenmark Arzneimittel GmbH",
       "atc": "N05AH04",
       "firstObservedEnde": "2026-12-30",
-      "latestObservedEnde": "2026-12-30",
-      "totalDaysDrifted": 0,
-      "extensionsCount": 0,
+      "latestObservedEnde": "2027-03-31",
+      "totalDaysDrifted": 91,
+      "extensionsCount": 1,
       "chainTruncated": true,
-      "extensionHistory": []
+      "extensionHistory": [
+        {
+          "snapshotDate": "2026-12-19",
+          "previousEnde": "2026-12-30",
+          "newEnde": "2027-03-31",
+          "daysExtended": 91,
+          "bearbeitungsnummer": "LE2026004699"
+        }
+      ]
     },
     {
       "rootId": "LE2024004199",
-      "currentBearbeitungsnummer": "LE2026002701",
+      "currentBearbeitungsnummer": "LE2026004704",
       "produkt": "Galantamin Glenmark 24 mg Hartkapseln, retardiert",
       "wirkstoffe": [
         "Galantaminhydrobromid"
@@ -3152,15 +3193,23 @@
       "zulassungsinhaber": "Glenmark Arzneimittel GmbH",
       "atc": "N06DA04",
       "firstObservedEnde": "2026-12-30",
-      "latestObservedEnde": "2026-12-30",
-      "totalDaysDrifted": 0,
-      "extensionsCount": 0,
+      "latestObservedEnde": "2027-03-31",
+      "totalDaysDrifted": 91,
+      "extensionsCount": 1,
       "chainTruncated": true,
-      "extensionHistory": []
+      "extensionHistory": [
+        {
+          "snapshotDate": "2026-12-19",
+          "previousEnde": "2026-12-30",
+          "newEnde": "2027-03-31",
+          "daysExtended": 91,
+          "bearbeitungsnummer": "LE2026004704"
+        }
+      ]
     },
     {
       "rootId": "LE2024004198",
-      "currentBearbeitungsnummer": "LE2026002700",
+      "currentBearbeitungsnummer": "LE2026004703",
       "produkt": "Galantamin Glenmark 16 mg Hartkapseln, retardiert",
       "wirkstoffe": [
         "Galantaminhydrobromid"
@@ -3168,15 +3217,23 @@
       "zulassungsinhaber": "Glenmark Arzneimittel GmbH",
       "atc": "N06DA04",
       "firstObservedEnde": "2026-12-30",
-      "latestObservedEnde": "2026-12-30",
-      "totalDaysDrifted": 0,
-      "extensionsCount": 0,
+      "latestObservedEnde": "2027-03-31",
+      "totalDaysDrifted": 91,
+      "extensionsCount": 1,
       "chainTruncated": true,
-      "extensionHistory": []
+      "extensionHistory": [
+        {
+          "snapshotDate": "2026-12-19",
+          "previousEnde": "2026-12-30",
+          "newEnde": "2027-03-31",
+          "daysExtended": 91,
+          "bearbeitungsnummer": "LE2026004703"
+        }
+      ]
     },
     {
       "rootId": "LE2024004197",
-      "currentBearbeitungsnummer": "LE2026002699",
+      "currentBearbeitungsnummer": "LE2026004702",
       "produkt": "Galantamin Glenmark 8 mg Hartkapseln, retardiert",
       "wirkstoffe": [
         "Galantaminhydrobromid"
@@ -3184,11 +3241,19 @@
       "zulassungsinhaber": "Glenmark Arzneimittel GmbH",
       "atc": "N06DA04",
       "firstObservedEnde": "2026-12-30",
-      "latestObservedEnde": "2026-12-30",
-      "totalDaysDrifted": 0,
-      "extensionsCount": 0,
+      "latestObservedEnde": "2027-03-31",
+      "totalDaysDrifted": 91,
+      "extensionsCount": 1,
       "chainTruncated": true,
-      "extensionHistory": []
+      "extensionHistory": [
+        {
+          "snapshotDate": "2026-12-19",
+          "previousEnde": "2026-12-30",
+          "newEnde": "2027-03-31",
+          "daysExtended": 91,
+          "bearbeitungsnummer": "LE2026004702"
+        }
+      ]
     },
     {
       "rootId": "LE2026002277",
@@ -5106,7 +5171,7 @@
     },
     {
       "rootId": "LE2025004108",
-      "currentBearbeitungsnummer": "LE2026004649",
+      "currentBearbeitungsnummer": "LE2026004726",
       "produkt": "Atorvastatin Micro Labs 30 mg Filmtabletten",
       "wirkstoffe": [
         "Atorvastatin-Calcium-Trihydrat (Ph.Eur.)"
@@ -5114,9 +5179,9 @@
       "zulassungsinhaber": "Micro Labs GmbH",
       "atc": "C10AA05",
       "firstObservedEnde": "2026-09-25",
-      "latestObservedEnde": "2026-12-18",
-      "totalDaysDrifted": 84,
-      "extensionsCount": 8,
+      "latestObservedEnde": "2027-01-29",
+      "totalDaysDrifted": 126,
+      "extensionsCount": 9,
       "chainTruncated": true,
       "extensionHistory": [
         {
@@ -5174,6 +5239,13 @@
           "newEnde": "2026-12-18",
           "daysExtended": 2,
           "bearbeitungsnummer": "LE2026004649"
+        },
+        {
+          "snapshotDate": "2026-12-19",
+          "previousEnde": "2026-12-18",
+          "newEnde": "2027-01-29",
+          "daysExtended": 42,
+          "bearbeitungsnummer": "LE2026004726"
         }
       ]
     },
@@ -5791,7 +5863,7 @@
       "wirkstoffe": [
         "Levetiracetam"
       ],
-      "zulassungsinhaber": "Holsten Pharma GmbH - Geschäftsanschrift -",
+      "zulassungsinhaber": "Holsten Pharma GmbH",
       "atc": "N03AX14",
       "firstObservedEnde": "2026-12-31",
       "latestObservedEnde": "2026-12-31",
@@ -6060,7 +6132,7 @@
       "wirkstoffe": [
         "Doxepinhydrochlorid (Ph.Eur.)"
       ],
-      "zulassungsinhaber": "Holsten Pharma GmbH - Geschäftsanschrift -",
+      "zulassungsinhaber": "Holsten Pharma GmbH",
       "atc": "N06AA12",
       "firstObservedEnde": "2026-12-31",
       "latestObservedEnde": "2026-12-31",
@@ -6076,7 +6148,7 @@
       "wirkstoffe": [
         "Doxepinhydrochlorid (Ph.Eur.)"
       ],
-      "zulassungsinhaber": "Holsten Pharma GmbH - Geschäftsanschrift -",
+      "zulassungsinhaber": "Holsten Pharma GmbH",
       "atc": "N06AA12",
       "firstObservedEnde": "2026-12-31",
       "latestObservedEnde": "2027-12-31",
@@ -6999,7 +7071,7 @@
       "wirkstoffe": [
         "Dexamethasondihydrogenphosphat-Dinatrium (Ph.Eur.)"
       ],
-      "zulassungsinhaber": "Mibe GmbH Arzneimittel",
+      "zulassungsinhaber": "mibe GmbH Arzneimittel",
       "atc": "H02AB02",
       "firstObservedEnde": "2027-01-29",
       "latestObservedEnde": "2027-01-29",
@@ -7015,7 +7087,7 @@
       "wirkstoffe": [
         "Dexamethason"
       ],
-      "zulassungsinhaber": "Mibe GmbH Arzneimittel",
+      "zulassungsinhaber": "mibe GmbH Arzneimittel",
       "atc": "H02AB02",
       "firstObservedEnde": "2027-01-29",
       "latestObservedEnde": "2027-01-29",
@@ -7536,7 +7608,7 @@
     },
     {
       "rootId": "LE2026000747",
-      "currentBearbeitungsnummer": "LE2026003081",
+      "currentBearbeitungsnummer": "LE2026004715",
       "produkt": "Aminoven 10 %",
       "wirkstoffe": [
         "Alanin",
@@ -7559,9 +7631,9 @@
       "zulassungsinhaber": "Fresenius Kabi Deutschland GmbH",
       "atc": "B05BA01",
       "firstObservedEnde": "2026-07-31",
-      "latestObservedEnde": "2026-12-31",
-      "totalDaysDrifted": 153,
-      "extensionsCount": 1,
+      "latestObservedEnde": "2027-01-31",
+      "totalDaysDrifted": 184,
+      "extensionsCount": 2,
       "chainTruncated": true,
       "extensionHistory": [
         {
@@ -7570,12 +7642,19 @@
           "newEnde": "2026-12-31",
           "daysExtended": 153,
           "bearbeitungsnummer": "LE2026003081"
+        },
+        {
+          "snapshotDate": "2026-12-19",
+          "previousEnde": "2026-12-31",
+          "newEnde": "2027-01-31",
+          "daysExtended": 31,
+          "bearbeitungsnummer": "LE2026004715"
         }
       ]
     },
     {
       "rootId": "LE2026000745",
-      "currentBearbeitungsnummer": "LE2026003258",
+      "currentBearbeitungsnummer": "LE2026004708",
       "produkt": "Aminoven infant 10%",
       "wirkstoffe": [
         "Acetylcystein",
@@ -7600,9 +7679,9 @@
       "zulassungsinhaber": "Fresenius Kabi Deutschland GmbH",
       "atc": "B05BA",
       "firstObservedEnde": "2026-07-31",
-      "latestObservedEnde": "2026-12-31",
-      "totalDaysDrifted": 153,
-      "extensionsCount": 1,
+      "latestObservedEnde": "2027-01-31",
+      "totalDaysDrifted": 184,
+      "extensionsCount": 2,
       "chainTruncated": true,
       "extensionHistory": [
         {
@@ -7611,6 +7690,13 @@
           "newEnde": "2026-12-31",
           "daysExtended": 153,
           "bearbeitungsnummer": "LE2026003258"
+        },
+        {
+          "snapshotDate": "2026-12-19",
+          "previousEnde": "2026-12-31",
+          "newEnde": "2027-01-31",
+          "daysExtended": 31,
+          "bearbeitungsnummer": "LE2026004708"
         }
       ]
     },
@@ -7663,7 +7749,7 @@
     },
     {
       "rootId": "LE2026001591",
-      "currentBearbeitungsnummer": "LE2026004002",
+      "currentBearbeitungsnummer": "LE2026004716",
       "produkt": "SMOFlipid 200 mg/ml Emulsion zur Infusion",
       "wirkstoffe": [
         "Mittelkettige Triglyceride",
@@ -7674,9 +7760,9 @@
       "zulassungsinhaber": "Fresenius Kabi Deutschland GmbH",
       "atc": "B05BA02",
       "firstObservedEnde": "2026-08-31",
-      "latestObservedEnde": "2026-12-31",
-      "totalDaysDrifted": 122,
-      "extensionsCount": 2,
+      "latestObservedEnde": "2027-01-31",
+      "totalDaysDrifted": 153,
+      "extensionsCount": 3,
       "chainTruncated": true,
       "extensionHistory": [
         {
@@ -7692,6 +7778,13 @@
           "newEnde": "2026-12-31",
           "daysExtended": 62,
           "bearbeitungsnummer": "LE2026004002"
+        },
+        {
+          "snapshotDate": "2026-12-19",
+          "previousEnde": "2026-12-31",
+          "newEnde": "2027-01-31",
+          "daysExtended": 31,
+          "bearbeitungsnummer": "LE2026004716"
         }
       ]
     },
@@ -8509,17 +8602,17 @@
     },
     {
       "rootId": "LE2025004422",
-      "currentBearbeitungsnummer": "LE2026003825",
+      "currentBearbeitungsnummer": "LE2026004692",
       "produkt": "Isozid 0,5 N",
       "wirkstoffe": [
         "Isoniazid"
       ],
-      "zulassungsinhaber": "Riemser Pharma GmbH",
+      "zulassungsinhaber": "Esteve Pharmaceuticals GmbH",
       "atc": "J04AC01",
       "firstObservedEnde": "2026-08-31",
-      "latestObservedEnde": "2026-12-18",
-      "totalDaysDrifted": 109,
-      "extensionsCount": 2,
+      "latestObservedEnde": "2027-03-31",
+      "totalDaysDrifted": 212,
+      "extensionsCount": 3,
       "chainTruncated": true,
       "extensionHistory": [
         {
@@ -8535,6 +8628,13 @@
           "newEnde": "2026-12-18",
           "daysExtended": 60,
           "bearbeitungsnummer": "LE2026003825"
+        },
+        {
+          "snapshotDate": "2026-12-19",
+          "previousEnde": "2026-12-18",
+          "newEnde": "2027-03-31",
+          "daysExtended": 103,
+          "bearbeitungsnummer": "LE2026004692"
         }
       ]
     },
@@ -9005,7 +9105,7 @@
     },
     {
       "rootId": "LE2026001778",
-      "currentBearbeitungsnummer": "LE2026001780",
+      "currentBearbeitungsnummer": "LE2026004745",
       "produkt": "DISOPRIVAN 2%",
       "wirkstoffe": [
         "Propofol"
@@ -9013,15 +9113,23 @@
       "zulassungsinhaber": "Aspen Pharma Trading Limited",
       "atc": "N01AX10",
       "firstObservedEnde": "2026-12-31",
-      "latestObservedEnde": "2026-12-31",
-      "totalDaysDrifted": 0,
-      "extensionsCount": 0,
+      "latestObservedEnde": "2027-12-31",
+      "totalDaysDrifted": 365,
+      "extensionsCount": 1,
       "chainTruncated": true,
-      "extensionHistory": []
+      "extensionHistory": [
+        {
+          "snapshotDate": "2026-12-19",
+          "previousEnde": "2026-12-31",
+          "newEnde": "2027-12-31",
+          "daysExtended": 365,
+          "bearbeitungsnummer": "LE2026004745"
+        }
+      ]
     },
     {
       "rootId": "LE2026001779",
-      "currentBearbeitungsnummer": "LE2026001779",
+      "currentBearbeitungsnummer": "LE2026004744",
       "produkt": "DISOPRIVAN 1%",
       "wirkstoffe": [
         "Propofol"
@@ -9029,11 +9137,19 @@
       "zulassungsinhaber": "Aspen Pharma Trading Limited",
       "atc": "N01AX10",
       "firstObservedEnde": "2026-12-31",
-      "latestObservedEnde": "2026-12-31",
-      "totalDaysDrifted": 0,
-      "extensionsCount": 0,
+      "latestObservedEnde": "2027-12-31",
+      "totalDaysDrifted": 365,
+      "extensionsCount": 1,
       "chainTruncated": false,
-      "extensionHistory": []
+      "extensionHistory": [
+        {
+          "snapshotDate": "2026-12-19",
+          "previousEnde": "2026-12-31",
+          "newEnde": "2027-12-31",
+          "daysExtended": 365,
+          "bearbeitungsnummer": "LE2026004744"
+        }
+      ]
     },
     {
       "rootId": "LE2026000079",
@@ -9557,7 +9673,7 @@
       "wirkstoffe": [
         "Besilesomab"
       ],
-      "zulassungsinhaber": "TELIX INNOVATIONS Rechtsform: S.A.",
+      "zulassungsinhaber": "TELIX INNOVATIONS",
       "atc": "V09HA03",
       "firstObservedEnde": "2028-06-26",
       "latestObservedEnde": "2028-06-26",
@@ -9687,7 +9803,7 @@
       "wirkstoffe": [
         "Dexamethasondihydrogenphosphat-Dinatrium (Ph.Eur.)"
       ],
-      "zulassungsinhaber": "Mibe GmbH Arzneimittel",
+      "zulassungsinhaber": "mibe GmbH Arzneimittel",
       "atc": "S01BA01",
       "firstObservedEnde": "2028-03-31",
       "latestObservedEnde": "2028-03-31",
@@ -11116,7 +11232,7 @@
       "wirkstoffe": [
         "Levetiracetam"
       ],
-      "zulassungsinhaber": "Holsten Pharma GmbH - Geschäftsanschrift -",
+      "zulassungsinhaber": "Holsten Pharma GmbH",
       "atc": "N03AX14",
       "firstObservedEnde": "2026-12-31",
       "latestObservedEnde": "2026-12-31",
@@ -11132,7 +11248,7 @@
       "wirkstoffe": [
         "Gabapentin"
       ],
-      "zulassungsinhaber": "Holsten Pharma GmbH - Geschäftsanschrift -",
+      "zulassungsinhaber": "Holsten Pharma GmbH",
       "atc": "N03AX12",
       "firstObservedEnde": "2026-12-31",
       "latestObservedEnde": "2027-12-31",
@@ -11308,7 +11424,7 @@
       "wirkstoffe": [
         "Doxepinhydrochlorid (Ph.Eur.)"
       ],
-      "zulassungsinhaber": "Holsten Pharma GmbH - Geschäftsanschrift -",
+      "zulassungsinhaber": "Holsten Pharma GmbH",
       "atc": "N06AA12",
       "firstObservedEnde": "2026-12-31",
       "latestObservedEnde": "2027-12-31",
@@ -11332,7 +11448,7 @@
       "wirkstoffe": [
         "Gabapentin"
       ],
-      "zulassungsinhaber": "Holsten Pharma GmbH - Geschäftsanschrift -",
+      "zulassungsinhaber": "Holsten Pharma GmbH",
       "atc": "N03AX12",
       "firstObservedEnde": "2026-12-31",
       "latestObservedEnde": "2026-12-31",
@@ -11745,7 +11861,7 @@
       "wirkstoffe": [
         "Levetiracetam"
       ],
-      "zulassungsinhaber": "Holsten Pharma GmbH - Geschäftsanschrift -",
+      "zulassungsinhaber": "Holsten Pharma GmbH",
       "atc": "N03AX14",
       "firstObservedEnde": "2026-12-31",
       "latestObservedEnde": "2027-12-31",
@@ -12145,7 +12261,7 @@
       "wirkstoffe": [
         "Gabapentin"
       ],
-      "zulassungsinhaber": "Holsten Pharma GmbH - Geschäftsanschrift -",
+      "zulassungsinhaber": "Holsten Pharma GmbH",
       "atc": "N03AX12",
       "firstObservedEnde": "2026-12-31",
       "latestObservedEnde": "2027-12-31",
@@ -12193,7 +12309,7 @@
       "wirkstoffe": [
         "Gabapentin"
       ],
-      "zulassungsinhaber": "Holsten Pharma GmbH - Geschäftsanschrift -",
+      "zulassungsinhaber": "Holsten Pharma GmbH",
       "atc": "N03AX12",
       "firstObservedEnde": "2026-12-31",
       "latestObservedEnde": "2027-12-31",
@@ -12217,7 +12333,7 @@
       "wirkstoffe": [
         "Besilesomab"
       ],
-      "zulassungsinhaber": "TELIX INNOVATIONS Rechtsform: S.A.",
+      "zulassungsinhaber": "TELIX INNOVATIONS",
       "atc": "V09HA03",
       "firstObservedEnde": "2026-06-26",
       "latestObservedEnde": "2026-06-26",
@@ -12321,7 +12437,7 @@
       "wirkstoffe": [
         "Procainhydrochlorid"
       ],
-      "zulassungsinhaber": "Mibe GmbH Arzneimittel",
+      "zulassungsinhaber": "mibe GmbH Arzneimittel",
       "atc": "N01BA02",
       "firstObservedEnde": "2027-04-30",
       "latestObservedEnde": "2027-04-30",
@@ -12598,7 +12714,7 @@
     },
     {
       "rootId": "LE2025002405",
-      "currentBearbeitungsnummer": "LE2025002405",
+      "currentBearbeitungsnummer": "LE2026004741",
       "produkt": "Thevier 100",
       "wirkstoffe": [
         "Levothyroxin-Natrium (Ph.Eur.)"
@@ -12606,15 +12722,23 @@
       "zulassungsinhaber": "Aspen Pharma Trading Limited",
       "atc": "H03AA01",
       "firstObservedEnde": "2026-12-31",
-      "latestObservedEnde": "2026-12-31",
-      "totalDaysDrifted": 0,
-      "extensionsCount": 0,
+      "latestObservedEnde": "2027-01-08",
+      "totalDaysDrifted": 8,
+      "extensionsCount": 1,
       "chainTruncated": false,
-      "extensionHistory": []
+      "extensionHistory": [
+        {
+          "snapshotDate": "2026-12-19",
+          "previousEnde": "2026-12-31",
+          "newEnde": "2027-01-08",
+          "daysExtended": 8,
+          "bearbeitungsnummer": "LE2026004741"
+        }
+      ]
     },
     {
       "rootId": "LE2025002404",
-      "currentBearbeitungsnummer": "LE2025002404",
+      "currentBearbeitungsnummer": "LE2026004742",
       "produkt": "Thevier 50",
       "wirkstoffe": [
         "Levothyroxin-Natrium (Ph.Eur.)"
@@ -12622,11 +12746,19 @@
       "zulassungsinhaber": "Aspen Pharma Trading Limited",
       "atc": "H03AA01",
       "firstObservedEnde": "2026-12-31",
-      "latestObservedEnde": "2026-12-31",
-      "totalDaysDrifted": 0,
-      "extensionsCount": 0,
+      "latestObservedEnde": "2027-02-26",
+      "totalDaysDrifted": 57,
+      "extensionsCount": 1,
       "chainTruncated": false,
-      "extensionHistory": []
+      "extensionHistory": [
+        {
+          "snapshotDate": "2026-12-19",
+          "previousEnde": "2026-12-31",
+          "newEnde": "2027-02-26",
+          "daysExtended": 57,
+          "bearbeitungsnummer": "LE2026004742"
+        }
+      ]
     },
     {
       "rootId": "LE2025002093",
@@ -12681,7 +12813,7 @@
     },
     {
       "rootId": "LE2023001186",
-      "currentBearbeitungsnummer": "LE2025000150",
+      "currentBearbeitungsnummer": "LE2026004743",
       "produkt": "Novial",
       "wirkstoffe": [
         "Desogestrel",
@@ -12690,11 +12822,19 @@
       "zulassungsinhaber": "Aspen Pharma Trading Limited",
       "atc": "G03AB05",
       "firstObservedEnde": "2026-12-31",
-      "latestObservedEnde": "2026-12-31",
-      "totalDaysDrifted": 0,
-      "extensionsCount": 0,
+      "latestObservedEnde": "2027-12-31",
+      "totalDaysDrifted": 365,
+      "extensionsCount": 1,
       "chainTruncated": true,
-      "extensionHistory": []
+      "extensionHistory": [
+        {
+          "snapshotDate": "2026-12-19",
+          "previousEnde": "2026-12-31",
+          "newEnde": "2027-12-31",
+          "daysExtended": 365,
+          "bearbeitungsnummer": "LE2026004743"
+        }
+      ]
     },
     {
       "rootId": "LE2023000628",
@@ -12783,7 +12923,7 @@
       "wirkstoffe": [
         "Sildenafilcitrat"
       ],
-      "zulassungsinhaber": "Mibe GmbH Arzneimittel",
+      "zulassungsinhaber": "mibe GmbH Arzneimittel",
       "atc": "G04BE03",
       "firstObservedEnde": "2024-05-17",
       "latestObservedEnde": "2024-05-17",
@@ -13071,7 +13211,7 @@
         "Triamteren",
         "Xipamid"
       ],
-      "zulassungsinhaber": "Mibe GmbH Arzneimittel",
+      "zulassungsinhaber": "mibe GmbH Arzneimittel",
       "atc": "C03EA",
       "firstObservedEnde": "2027-04-30",
       "latestObservedEnde": "2027-04-30",
@@ -13225,7 +13365,7 @@
     },
     {
       "rootId": "LE2026003035",
-      "currentBearbeitungsnummer": "LE2026004650",
+      "currentBearbeitungsnummer": "LE2026004727",
       "produkt": "Atorvastatin Micro Labs 10 mg Filmtabletten",
       "wirkstoffe": [
         "Atorvastatin-Calcium-Trihydrat (Ph.Eur.)"
@@ -13233,9 +13373,9 @@
       "zulassungsinhaber": "Micro Labs GmbH",
       "atc": "C10AA05",
       "firstObservedEnde": "2026-10-16",
-      "latestObservedEnde": "2026-12-18",
-      "totalDaysDrifted": 63,
-      "extensionsCount": 5,
+      "latestObservedEnde": "2027-01-15",
+      "totalDaysDrifted": 91,
+      "extensionsCount": 6,
       "chainTruncated": false,
       "extensionHistory": [
         {
@@ -13272,6 +13412,13 @@
           "newEnde": "2026-12-18",
           "daysExtended": 2,
           "bearbeitungsnummer": "LE2026004650"
+        },
+        {
+          "snapshotDate": "2026-12-19",
+          "previousEnde": "2026-12-18",
+          "newEnde": "2027-01-15",
+          "daysExtended": 28,
+          "bearbeitungsnummer": "LE2026004727"
         }
       ]
     },
@@ -14005,7 +14152,7 @@
       "wirkstoffe": [
         "Levetiracetam"
       ],
-      "zulassungsinhaber": "Holsten Pharma GmbH - Geschäftsanschrift -",
+      "zulassungsinhaber": "Holsten Pharma GmbH",
       "atc": "N03AX14",
       "firstObservedEnde": "2026-12-31",
       "latestObservedEnde": "2027-12-31",
@@ -14826,7 +14973,7 @@
       "wirkstoffe": [
         "Isotretinoin"
       ],
-      "zulassungsinhaber": "ALMIRALL HERMAL GmbH",
+      "zulassungsinhaber": "Almirall Hermal GmbH",
       "atc": "D10BA01",
       "firstObservedEnde": "2026-12-31",
       "latestObservedEnde": "2026-12-31",
@@ -15417,7 +15564,7 @@
     },
     {
       "rootId": "LE2026003519",
-      "currentBearbeitungsnummer": "LE2026003519",
+      "currentBearbeitungsnummer": "LE2026004722",
       "produkt": "Oxaliplatin Accord 5 mg/ml Konzentrat zur Herstellung einer Infusionslösung",
       "wirkstoffe": [
         "Oxaloplatin"
@@ -15425,11 +15572,19 @@
       "zulassungsinhaber": "Accord Healthcare B.V.",
       "atc": "L01XA03",
       "firstObservedEnde": "2026-12-31",
-      "latestObservedEnde": "2026-12-31",
-      "totalDaysDrifted": 0,
-      "extensionsCount": 0,
+      "latestObservedEnde": "2027-01-31",
+      "totalDaysDrifted": 31,
+      "extensionsCount": 1,
       "chainTruncated": false,
-      "extensionHistory": []
+      "extensionHistory": [
+        {
+          "snapshotDate": "2026-12-19",
+          "previousEnde": "2026-12-31",
+          "newEnde": "2027-01-31",
+          "daysExtended": 31,
+          "bearbeitungsnummer": "LE2026004722"
+        }
+      ]
     },
     {
       "rootId": "LE2026003525",
@@ -15754,7 +15909,7 @@
     },
     {
       "rootId": "LE2026003605",
-      "currentBearbeitungsnummer": "LE2026003605",
+      "currentBearbeitungsnummer": "LE2026004739",
       "produkt": "INVEGA 9 mg Retardtabletten - OP28(Blister)",
       "wirkstoffe": [
         "Paliperidon"
@@ -15762,11 +15917,19 @@
       "zulassungsinhaber": "Janssen-Cilag International NV",
       "atc": "N05AX13",
       "firstObservedEnde": "2027-08-07",
-      "latestObservedEnde": "2027-08-07",
-      "totalDaysDrifted": 0,
-      "extensionsCount": 0,
+      "latestObservedEnde": "2027-09-30",
+      "totalDaysDrifted": 54,
+      "extensionsCount": 1,
       "chainTruncated": false,
-      "extensionHistory": []
+      "extensionHistory": [
+        {
+          "snapshotDate": "2026-12-19",
+          "previousEnde": "2027-08-07",
+          "newEnde": "2027-09-30",
+          "daysExtended": 54,
+          "bearbeitungsnummer": "LE2026004739"
+        }
+      ]
     },
     {
       "rootId": "LE2026003599",
@@ -16224,7 +16387,7 @@
     },
     {
       "rootId": "LE2026003679",
-      "currentBearbeitungsnummer": "LE2026004122",
+      "currentBearbeitungsnummer": "LE2026004701",
       "produkt": "Olanzapin Glenmark 20 mg Tabletten - OP70",
       "wirkstoffe": [
         "Olanzapin"
@@ -16232,9 +16395,9 @@
       "zulassungsinhaber": "Glenmark Arzneimittel GmbH",
       "atc": "N05AH03",
       "firstObservedEnde": "2026-11-27",
-      "latestObservedEnde": "2026-12-25",
-      "totalDaysDrifted": 28,
-      "extensionsCount": 1,
+      "latestObservedEnde": "2027-02-26",
+      "totalDaysDrifted": 91,
+      "extensionsCount": 2,
       "chainTruncated": false,
       "extensionHistory": [
         {
@@ -16243,6 +16406,13 @@
           "newEnde": "2026-12-25",
           "daysExtended": 28,
           "bearbeitungsnummer": "LE2026004122"
+        },
+        {
+          "snapshotDate": "2026-12-19",
+          "previousEnde": "2026-12-25",
+          "newEnde": "2027-02-26",
+          "daysExtended": 63,
+          "bearbeitungsnummer": "LE2026004701"
         }
       ]
     },
@@ -16658,7 +16828,7 @@
       "wirkstoffe": [
         "Isoniazid"
       ],
-      "zulassungsinhaber": "Riemser Pharma GmbH",
+      "zulassungsinhaber": "Esteve Pharmaceuticals GmbH",
       "atc": "J04AC01",
       "firstObservedEnde": "2027-02-22",
       "latestObservedEnde": "2027-02-22",
@@ -16782,7 +16952,7 @@
     },
     {
       "rootId": "LE2026003864",
-      "currentBearbeitungsnummer": "LE2026004547",
+      "currentBearbeitungsnummer": "LE2026004718",
       "produkt": "Volon A 40",
       "wirkstoffe": [
         "Triamcinolonacetonid"
@@ -16915,7 +17085,7 @@
       "wirkstoffe": [
         "Gabapentin"
       ],
-      "zulassungsinhaber": "Holsten Pharma GmbH - Geschäftsanschrift -",
+      "zulassungsinhaber": "Holsten Pharma GmbH",
       "atc": "N03AX12",
       "firstObservedEnde": "2026-12-31",
       "latestObservedEnde": "2027-12-31",
@@ -17392,7 +17562,7 @@
     },
     {
       "rootId": "LE2026004060",
-      "currentBearbeitungsnummer": "LE2026004060",
+      "currentBearbeitungsnummer": "LE2026004723",
       "produkt": "Spironolacton Accord 50 mg Filmtabletten",
       "wirkstoffe": [
         "Spironolacton"
@@ -17400,11 +17570,19 @@
       "zulassungsinhaber": "Accord Healthcare B.V.",
       "atc": "C03DA01",
       "firstObservedEnde": "2026-12-31",
-      "latestObservedEnde": "2026-12-31",
-      "totalDaysDrifted": 0,
-      "extensionsCount": 0,
+      "latestObservedEnde": "2027-01-31",
+      "totalDaysDrifted": 31,
+      "extensionsCount": 1,
       "chainTruncated": false,
-      "extensionHistory": []
+      "extensionHistory": [
+        {
+          "snapshotDate": "2026-12-19",
+          "previousEnde": "2026-12-31",
+          "newEnde": "2027-01-31",
+          "daysExtended": 31,
+          "bearbeitungsnummer": "LE2026004723"
+        }
+      ]
     },
     {
       "rootId": "LE2026004054",
@@ -17481,7 +17659,7 @@
     },
     {
       "rootId": "LE2026004082",
-      "currentBearbeitungsnummer": "LE2026004100",
+      "currentBearbeitungsnummer": "LE2026004697",
       "produkt": "Methofill 20 mg Injektionslösung im Fertiginjektor",
       "wirkstoffe": [
         "Methotrexat"
@@ -17513,7 +17691,7 @@
     },
     {
       "rootId": "LE2026004095",
-      "currentBearbeitungsnummer": "LE2026004095",
+      "currentBearbeitungsnummer": "LE2026004734",
       "produkt": "Methofill 10 mg Injektionslösung im Fertiginjektor",
       "wirkstoffe": [
         "Methotrexat"
@@ -17521,11 +17699,19 @@
       "zulassungsinhaber": "Accord Healthcare B.V.",
       "atc": "L04AX03",
       "firstObservedEnde": "2026-12-31",
-      "latestObservedEnde": "2026-12-31",
-      "totalDaysDrifted": 0,
-      "extensionsCount": 0,
+      "latestObservedEnde": "2027-01-31",
+      "totalDaysDrifted": 31,
+      "extensionsCount": 1,
       "chainTruncated": false,
-      "extensionHistory": []
+      "extensionHistory": [
+        {
+          "snapshotDate": "2026-12-19",
+          "previousEnde": "2026-12-31",
+          "newEnde": "2027-01-31",
+          "daysExtended": 31,
+          "bearbeitungsnummer": "LE2026004734"
+        }
+      ]
     },
     {
       "rootId": "LE2026004094",
@@ -17577,7 +17763,7 @@
     },
     {
       "rootId": "LE2026004090",
-      "currentBearbeitungsnummer": "LE2026004090",
+      "currentBearbeitungsnummer": "LE2026004733",
       "produkt": "Methofill 7,5 mg Injektionslösung im Fertiginjektor",
       "wirkstoffe": [
         "Methotrexat"
@@ -17585,11 +17771,19 @@
       "zulassungsinhaber": "Accord Healthcare B.V.",
       "atc": "L04AX03",
       "firstObservedEnde": "2026-12-31",
-      "latestObservedEnde": "2026-12-31",
-      "totalDaysDrifted": 0,
-      "extensionsCount": 0,
+      "latestObservedEnde": "2027-01-31",
+      "totalDaysDrifted": 31,
+      "extensionsCount": 1,
       "chainTruncated": false,
-      "extensionHistory": []
+      "extensionHistory": [
+        {
+          "snapshotDate": "2026-12-19",
+          "previousEnde": "2026-12-31",
+          "newEnde": "2027-01-31",
+          "daysExtended": 31,
+          "bearbeitungsnummer": "LE2026004733"
+        }
+      ]
     },
     {
       "rootId": "LE2026004089",
@@ -17626,7 +17820,7 @@
     },
     {
       "rootId": "LE2026004081",
-      "currentBearbeitungsnummer": "LE2026004284",
+      "currentBearbeitungsnummer": "LE2026004740",
       "produkt": "Methofill 17,5 mg Injektionslösung im Fertiginjektor",
       "wirkstoffe": [
         "Methotrexat"
@@ -17634,11 +17828,19 @@
       "zulassungsinhaber": "Accord Healthcare B.V.",
       "atc": "L04AX03",
       "firstObservedEnde": "2026-12-31",
-      "latestObservedEnde": "2026-12-31",
-      "totalDaysDrifted": 0,
-      "extensionsCount": 0,
+      "latestObservedEnde": "2027-01-31",
+      "totalDaysDrifted": 31,
+      "extensionsCount": 1,
       "chainTruncated": false,
-      "extensionHistory": []
+      "extensionHistory": [
+        {
+          "snapshotDate": "2026-12-19",
+          "previousEnde": "2026-12-31",
+          "newEnde": "2027-01-31",
+          "daysExtended": 31,
+          "bearbeitungsnummer": "LE2026004740"
+        }
+      ]
     },
     {
       "rootId": "LE2026004103",
@@ -17800,7 +18002,7 @@
     },
     {
       "rootId": "LE2026004126",
-      "currentBearbeitungsnummer": "LE2026004126",
+      "currentBearbeitungsnummer": "LE2026004700",
       "produkt": "Duloxetin Glenmark 45 mg magensaftresistente Hartkapseln",
       "wirkstoffe": [
         "Duloxetinhydrochlorid"
@@ -17808,11 +18010,19 @@
       "zulassungsinhaber": "Glenmark Arzneimittel GmbH",
       "atc": "N06AX21",
       "firstObservedEnde": "2026-12-11",
-      "latestObservedEnde": "2026-12-11",
-      "totalDaysDrifted": 0,
-      "extensionsCount": 0,
+      "latestObservedEnde": "2027-03-12",
+      "totalDaysDrifted": 91,
+      "extensionsCount": 1,
       "chainTruncated": false,
-      "extensionHistory": []
+      "extensionHistory": [
+        {
+          "snapshotDate": "2026-12-19",
+          "previousEnde": "2026-12-11",
+          "newEnde": "2027-03-12",
+          "daysExtended": 91,
+          "bearbeitungsnummer": "LE2026004700"
+        }
+      ]
     },
     {
       "rootId": "LE2026004125",
@@ -18287,7 +18497,7 @@
       "wirkstoffe": [
         "Mometasonfuroat (Ph.Eur.)"
       ],
-      "zulassungsinhaber": "ALMIRALL HERMAL GmbH",
+      "zulassungsinhaber": "Almirall Hermal GmbH",
       "atc": "D07AC13",
       "firstObservedEnde": "2027-02-28",
       "latestObservedEnde": "2027-02-28",
@@ -18368,7 +18578,7 @@
       "wirkstoffe": [
         "Prednisolon"
       ],
-      "zulassungsinhaber": "Mibe GmbH Arzneimittel",
+      "zulassungsinhaber": "mibe GmbH Arzneimittel",
       "atc": "H02AB06",
       "firstObservedEnde": "2027-01-08",
       "latestObservedEnde": "2027-02-05",
@@ -18483,7 +18693,7 @@
     },
     {
       "rootId": "LE2026004292",
-      "currentBearbeitungsnummer": "LE2026004292",
+      "currentBearbeitungsnummer": "LE2026004735",
       "produkt": "Methofill 50 mg/ml Injektionslösung in einer Fertigspritze",
       "wirkstoffe": [
         "Methotrexat"
@@ -18491,11 +18701,19 @@
       "zulassungsinhaber": "Accord Healthcare B.V.",
       "atc": "L04AX03",
       "firstObservedEnde": "2026-12-31",
-      "latestObservedEnde": "2026-12-31",
-      "totalDaysDrifted": 0,
-      "extensionsCount": 0,
+      "latestObservedEnde": "2027-01-31",
+      "totalDaysDrifted": 31,
+      "extensionsCount": 1,
       "chainTruncated": false,
-      "extensionHistory": []
+      "extensionHistory": [
+        {
+          "snapshotDate": "2026-12-19",
+          "previousEnde": "2026-12-31",
+          "newEnde": "2027-01-31",
+          "daysExtended": 31,
+          "bearbeitungsnummer": "LE2026004735"
+        }
+      ]
     },
     {
       "rootId": "LE2026004291",
@@ -18683,7 +18901,7 @@
       "wirkstoffe": [
         "Rifampicin"
       ],
-      "zulassungsinhaber": "Riemser Pharma GmbH",
+      "zulassungsinhaber": "Esteve Pharmaceuticals GmbH",
       "atc": "J04AB02",
       "firstObservedEnde": "2027-03-15",
       "latestObservedEnde": "2027-03-15",
@@ -18892,19 +19110,27 @@
     },
     {
       "rootId": "LE2026004442",
-      "currentBearbeitungsnummer": "LE2026004442",
+      "currentBearbeitungsnummer": "LE2026004695",
       "produkt": "Eremfat i.v. 600mg",
       "wirkstoffe": [
         "Rifampicin-Natrium"
       ],
-      "zulassungsinhaber": "Riemser Pharma GmbH",
+      "zulassungsinhaber": "Esteve Pharmaceuticals GmbH",
       "atc": "J04AB02",
       "firstObservedEnde": "2026-12-21",
-      "latestObservedEnde": "2026-12-21",
-      "totalDaysDrifted": 0,
-      "extensionsCount": 0,
+      "latestObservedEnde": "2027-02-08",
+      "totalDaysDrifted": 49,
+      "extensionsCount": 1,
       "chainTruncated": false,
-      "extensionHistory": []
+      "extensionHistory": [
+        {
+          "snapshotDate": "2026-12-19",
+          "previousEnde": "2026-12-21",
+          "newEnde": "2027-02-08",
+          "daysExtended": 49,
+          "bearbeitungsnummer": "LE2026004695"
+        }
+      ]
     },
     {
       "rootId": "LE2026004441",
@@ -18913,7 +19139,7 @@
       "wirkstoffe": [
         "Amiodaronhydrochlorid"
       ],
-      "zulassungsinhaber": "Holsten Pharma GmbH - Geschäftsanschrift -",
+      "zulassungsinhaber": "Holsten Pharma GmbH",
       "atc": "C01BD01",
       "firstObservedEnde": "2027-02-28",
       "latestObservedEnde": "2027-02-28",
@@ -18929,7 +19155,7 @@
       "wirkstoffe": [
         "Flurazepam"
       ],
-      "zulassungsinhaber": "Riemser Pharma GmbH",
+      "zulassungsinhaber": "Esteve Pharmaceuticals GmbH",
       "atc": "N05CD01",
       "firstObservedEnde": "2026-12-28",
       "latestObservedEnde": "2026-12-28",
@@ -18964,7 +19190,7 @@
     },
     {
       "rootId": "LE2026004464",
-      "currentBearbeitungsnummer": "LE2026004585",
+      "currentBearbeitungsnummer": "LE2026004746",
       "produkt": "Mivacron 20mg",
       "wirkstoffe": [
         "Mivacuriumchlorid"
@@ -18972,11 +19198,19 @@
       "zulassungsinhaber": "Aspen Pharma Trading Limited",
       "atc": "M03AC10",
       "firstObservedEnde": "2027-02-26",
-      "latestObservedEnde": "2027-02-26",
-      "totalDaysDrifted": 0,
-      "extensionsCount": 0,
+      "latestObservedEnde": "2027-04-30",
+      "totalDaysDrifted": 63,
+      "extensionsCount": 1,
       "chainTruncated": false,
-      "extensionHistory": []
+      "extensionHistory": [
+        {
+          "snapshotDate": "2026-12-19",
+          "previousEnde": "2027-02-26",
+          "newEnde": "2027-04-30",
+          "daysExtended": 63,
+          "bearbeitungsnummer": "LE2026004746"
+        }
+      ]
     },
     {
       "rootId": "LE2026004538",
@@ -19194,7 +19428,7 @@
       "wirkstoffe": [
         "Digitoxin"
       ],
-      "zulassungsinhaber": "Mibe GmbH Arzneimittel",
+      "zulassungsinhaber": "mibe GmbH Arzneimittel",
       "atc": "C01AA04",
       "firstObservedEnde": "2027-04-09",
       "latestObservedEnde": "2027-04-09",
@@ -19542,7 +19776,7 @@
     },
     {
       "rootId": "LE2026004661",
-      "currentBearbeitungsnummer": "LE2026004661",
+      "currentBearbeitungsnummer": "LE2026004717",
       "produkt": "innohep 10.000 Anti-Xa I.E./0,5 ml Injektionslösung, Fertigspritze",
       "wirkstoffe": [
         "Tinzaparin-Natrium"
@@ -19550,7 +19784,7 @@
       "zulassungsinhaber": "Leo Pharma A/S HR-Beiname: Leo Pharmaceutical Products Ltd. A/S",
       "atc": "B01AB10",
       "firstObservedEnde": "2027-02-02",
-      "latestObservedEnde": "2027-02-02",
+      "latestObservedEnde": "2027-01-08",
       "totalDaysDrifted": 0,
       "extensionsCount": 0,
       "chainTruncated": false,
@@ -19649,6 +19883,118 @@
       "atc": "B01AC11",
       "firstObservedEnde": "2027-03-31",
       "latestObservedEnde": "2027-03-31",
+      "totalDaysDrifted": 0,
+      "extensionsCount": 0,
+      "chainTruncated": false,
+      "extensionHistory": []
+    },
+    {
+      "rootId": "LE2026004736",
+      "currentBearbeitungsnummer": "LE2026004738",
+      "produkt": "INVEGA 3 mg Retardtabletten - OP28(Blister)",
+      "wirkstoffe": [
+        "Paliperidon"
+      ],
+      "zulassungsinhaber": "Janssen-Cilag International NV",
+      "atc": "N05AX13",
+      "firstObservedEnde": "2027-07-31",
+      "latestObservedEnde": "2027-07-31",
+      "totalDaysDrifted": 0,
+      "extensionsCount": 0,
+      "chainTruncated": true,
+      "extensionHistory": []
+    },
+    {
+      "rootId": "LE2026004737",
+      "currentBearbeitungsnummer": "LE2026004737",
+      "produkt": "INVEGA 6 mg Retardtabletten - OP28(Blister)",
+      "wirkstoffe": [
+        "Paliperidon"
+      ],
+      "zulassungsinhaber": "Janssen-Cilag International NV",
+      "atc": "N05AX13",
+      "firstObservedEnde": "2027-08-31",
+      "latestObservedEnde": "2027-08-31",
+      "totalDaysDrifted": 0,
+      "extensionsCount": 0,
+      "chainTruncated": false,
+      "extensionHistory": []
+    },
+    {
+      "rootId": "LE2026004720",
+      "currentBearbeitungsnummer": "LE2026004720",
+      "produkt": "EVISTA 60 mg Filmtabletten - OP84",
+      "wirkstoffe": [
+        "Raloxifenhydrochlorid"
+      ],
+      "zulassungsinhaber": "Substipharm",
+      "atc": "G03XC01",
+      "firstObservedEnde": "2027-01-31",
+      "latestObservedEnde": "2027-01-31",
+      "totalDaysDrifted": 0,
+      "extensionsCount": 0,
+      "chainTruncated": false,
+      "extensionHistory": []
+    },
+    {
+      "rootId": "LE2026004714",
+      "currentBearbeitungsnummer": "LE2026004714",
+      "produkt": "Cytarabin Accord 100 mg/ml Injektions-/Infusionslösung",
+      "wirkstoffe": [
+        "Cytarabin"
+      ],
+      "zulassungsinhaber": "Accord Healthcare B.V.",
+      "atc": "L01BC01",
+      "firstObservedEnde": "2027-03-31",
+      "latestObservedEnde": "2027-03-31",
+      "totalDaysDrifted": 0,
+      "extensionsCount": 0,
+      "chainTruncated": false,
+      "extensionHistory": []
+    },
+    {
+      "rootId": "LE2026004711",
+      "currentBearbeitungsnummer": "LE2026004711",
+      "produkt": "Zolmitriptan Glenmark 5 mg Schmelztabletten",
+      "wirkstoffe": [
+        "Zolmitriptan"
+      ],
+      "zulassungsinhaber": "Glenmark Arzneimittel GmbH",
+      "atc": "N02CC03",
+      "firstObservedEnde": "2027-01-29",
+      "latestObservedEnde": "2027-01-29",
+      "totalDaysDrifted": 0,
+      "extensionsCount": 0,
+      "chainTruncated": false,
+      "extensionHistory": []
+    },
+    {
+      "rootId": "LE2026004706",
+      "currentBearbeitungsnummer": "LE2026004706",
+      "produkt": "Zolmitriptan Glenmark 2,5 mg Schmelztabletten",
+      "wirkstoffe": [
+        "Zolmitriptan"
+      ],
+      "zulassungsinhaber": "Glenmark Arzneimittel GmbH",
+      "atc": "N02CC03",
+      "firstObservedEnde": "2027-02-26",
+      "latestObservedEnde": "2027-02-26",
+      "totalDaysDrifted": 0,
+      "extensionsCount": 0,
+      "chainTruncated": false,
+      "extensionHistory": []
+    },
+    {
+      "rootId": "LE2026004705",
+      "currentBearbeitungsnummer": "LE2026004705",
+      "produkt": "Buprenorphin Glenmark 7 Tage 20 Mikrogramm/Stunde transdermales Pflaster",
+      "wirkstoffe": [
+        "Buprenorphin"
+      ],
+      "zulassungsinhaber": "Glenmark Arzneimittel GmbH",
+      "atc": "N02AE01",
+      "firstObservedEnde": "2027-05-28",
+      "latestObservedEnde": "2027-05-28",
       "totalDaysDrifted": 0,
       "extensionsCount": 0,
       "chainTruncated": false,
