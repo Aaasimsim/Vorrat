@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-22T09:45:19.584Z",
-  "snapshotCount": 142,
+  "generatedAt": "2026-12-23T09:27:26.825Z",
+  "snapshotCount": 143,
   "firstSnapshot": "2026-07-31",
-  "lastSnapshot": "2026-12-22",
+  "lastSnapshot": "2026-12-23",
   "summary": {
-    "totalShortagesTracked": 885,
-    "driftedCount": 427,
+    "totalShortagesTracked": 888,
+    "driftedCount": 429,
     "driftRate": {
-      "drifted": 427,
-      "of": 885,
-      "percentage": 48.2
+      "drifted": 429,
+      "of": 888,
+      "percentage": 48.3
     },
     "meanDaysDrifted": 124.1,
     "medianDaysDrifted": 91,
-    "totalExtensionEvents": 712
+    "totalExtensionEvents": 715
   },
   "leaderboard": [
     {
@@ -78,7 +78,7 @@
       "wirkstoffe": [
         "Gabapentin"
       ],
-      "zulassungsinhaber": "Holsten Pharma GmbH",
+      "zulassungsinhaber": "Holsten Pharma GmbH - Geschäftsanschrift -",
       "atc": "N03AX12",
       "firstObservedEnde": "2026-12-31",
       "latestObservedEnde": "2027-12-31",
@@ -150,7 +150,7 @@
       "wirkstoffe": [
         "Levetiracetam"
       ],
-      "zulassungsinhaber": "Holsten Pharma GmbH",
+      "zulassungsinhaber": "Holsten Pharma GmbH - Geschäftsanschrift -",
       "atc": "N03AX14",
       "firstObservedEnde": "2026-12-31",
       "latestObservedEnde": "2027-12-31",
@@ -174,7 +174,7 @@
       "wirkstoffe": [
         "Doxepinhydrochlorid (Ph.Eur.)"
       ],
-      "zulassungsinhaber": "Holsten Pharma GmbH",
+      "zulassungsinhaber": "Holsten Pharma GmbH - Geschäftsanschrift -",
       "atc": "N06AA12",
       "firstObservedEnde": "2026-12-31",
       "latestObservedEnde": "2027-12-31",
@@ -246,7 +246,7 @@
       "wirkstoffe": [
         "Levetiracetam"
       ],
-      "zulassungsinhaber": "Holsten Pharma GmbH",
+      "zulassungsinhaber": "Holsten Pharma GmbH - Geschäftsanschrift -",
       "atc": "N03AX14",
       "firstObservedEnde": "2026-12-31",
       "latestObservedEnde": "2027-12-31",
@@ -270,7 +270,7 @@
       "wirkstoffe": [
         "Gabapentin"
       ],
-      "zulassungsinhaber": "Holsten Pharma GmbH",
+      "zulassungsinhaber": "Holsten Pharma GmbH - Geschäftsanschrift -",
       "atc": "N03AX12",
       "firstObservedEnde": "2026-12-31",
       "latestObservedEnde": "2027-12-31",
@@ -294,7 +294,7 @@
       "wirkstoffe": [
         "Doxepinhydrochlorid (Ph.Eur.)"
       ],
-      "zulassungsinhaber": "Holsten Pharma GmbH",
+      "zulassungsinhaber": "Holsten Pharma GmbH - Geschäftsanschrift -",
       "atc": "N06AA12",
       "firstObservedEnde": "2026-12-31",
       "latestObservedEnde": "2027-12-31",
@@ -318,7 +318,7 @@
       "wirkstoffe": [
         "Gabapentin"
       ],
-      "zulassungsinhaber": "Holsten Pharma GmbH",
+      "zulassungsinhaber": "Holsten Pharma GmbH - Geschäftsanschrift -",
       "atc": "N03AX12",
       "firstObservedEnde": "2026-12-31",
       "latestObservedEnde": "2027-12-31",
@@ -342,7 +342,7 @@
       "wirkstoffe": [
         "Levetiracetam"
       ],
-      "zulassungsinhaber": "Holsten Pharma GmbH",
+      "zulassungsinhaber": "Holsten Pharma GmbH - Geschäftsanschrift -",
       "atc": "N03AX14",
       "firstObservedEnde": "2026-12-31",
       "latestObservedEnde": "2027-12-31",
@@ -438,7 +438,7 @@
       "wirkstoffe": [
         "Gabapentin"
       ],
-      "zulassungsinhaber": "Holsten Pharma GmbH",
+      "zulassungsinhaber": "Holsten Pharma GmbH - Geschäftsanschrift -",
       "atc": "N03AX12",
       "firstObservedEnde": "2026-12-31",
       "latestObservedEnde": "2027-12-31",
@@ -1333,7 +1333,7 @@
       "wirkstoffe": [
         "Flurazepam"
       ],
-      "zulassungsinhaber": "Esteve Pharmaceuticals GmbH",
+      "zulassungsinhaber": "Riemser Pharma GmbH",
       "atc": "N05CD01",
       "firstObservedEnde": "2026-09-28",
       "latestObservedEnde": "2027-03-31",
@@ -2191,7 +2191,7 @@
       "wirkstoffe": [
         "Isotretinoin"
       ],
-      "zulassungsinhaber": "Almirall Hermal GmbH",
+      "zulassungsinhaber": "ALMIRALL HERMAL GmbH",
       "atc": "D10BA01",
       "firstObservedEnde": "2026-09-30",
       "latestObservedEnde": "2026-12-31",
@@ -5869,7 +5869,7 @@
       "wirkstoffe": [
         "Levetiracetam"
       ],
-      "zulassungsinhaber": "Holsten Pharma GmbH",
+      "zulassungsinhaber": "Holsten Pharma GmbH - Geschäftsanschrift -",
       "atc": "N03AX14",
       "firstObservedEnde": "2026-12-31",
       "latestObservedEnde": "2027-12-31",
@@ -6146,7 +6146,7 @@
       "wirkstoffe": [
         "Doxepinhydrochlorid (Ph.Eur.)"
       ],
-      "zulassungsinhaber": "Holsten Pharma GmbH",
+      "zulassungsinhaber": "Holsten Pharma GmbH - Geschäftsanschrift -",
       "atc": "N06AA12",
       "firstObservedEnde": "2026-12-31",
       "latestObservedEnde": "2027-10-31",
@@ -6170,7 +6170,7 @@
       "wirkstoffe": [
         "Doxepinhydrochlorid (Ph.Eur.)"
       ],
-      "zulassungsinhaber": "Holsten Pharma GmbH",
+      "zulassungsinhaber": "Holsten Pharma GmbH - Geschäftsanschrift -",
       "atc": "N06AA12",
       "firstObservedEnde": "2026-12-31",
       "latestObservedEnde": "2027-12-31",
@@ -7093,7 +7093,7 @@
       "wirkstoffe": [
         "Dexamethasondihydrogenphosphat-Dinatrium (Ph.Eur.)"
       ],
-      "zulassungsinhaber": "mibe GmbH Arzneimittel",
+      "zulassungsinhaber": "Mibe GmbH Arzneimittel",
       "atc": "H02AB02",
       "firstObservedEnde": "2027-01-29",
       "latestObservedEnde": "2027-01-29",
@@ -7109,7 +7109,7 @@
       "wirkstoffe": [
         "Dexamethason"
       ],
-      "zulassungsinhaber": "mibe GmbH Arzneimittel",
+      "zulassungsinhaber": "Mibe GmbH Arzneimittel",
       "atc": "H02AB02",
       "firstObservedEnde": "2027-01-29",
       "latestObservedEnde": "2027-01-29",
@@ -8629,7 +8629,7 @@
       "wirkstoffe": [
         "Isoniazid"
       ],
-      "zulassungsinhaber": "Esteve Pharmaceuticals GmbH",
+      "zulassungsinhaber": "Riemser Pharma GmbH",
       "atc": "J04AC01",
       "firstObservedEnde": "2026-08-31",
       "latestObservedEnde": "2027-03-31",
@@ -9825,7 +9825,7 @@
       "wirkstoffe": [
         "Dexamethasondihydrogenphosphat-Dinatrium (Ph.Eur.)"
       ],
-      "zulassungsinhaber": "mibe GmbH Arzneimittel",
+      "zulassungsinhaber": "Mibe GmbH Arzneimittel",
       "atc": "S01BA01",
       "firstObservedEnde": "2028-03-31",
       "latestObservedEnde": "2028-03-31",
@@ -11261,7 +11261,7 @@
       "wirkstoffe": [
         "Levetiracetam"
       ],
-      "zulassungsinhaber": "Holsten Pharma GmbH",
+      "zulassungsinhaber": "Holsten Pharma GmbH - Geschäftsanschrift -",
       "atc": "N03AX14",
       "firstObservedEnde": "2026-12-31",
       "latestObservedEnde": "2027-12-31",
@@ -11285,7 +11285,7 @@
       "wirkstoffe": [
         "Gabapentin"
       ],
-      "zulassungsinhaber": "Holsten Pharma GmbH",
+      "zulassungsinhaber": "Holsten Pharma GmbH - Geschäftsanschrift -",
       "atc": "N03AX12",
       "firstObservedEnde": "2026-12-31",
       "latestObservedEnde": "2027-12-31",
@@ -11424,7 +11424,7 @@
     },
     {
       "rootId": "LE2026000337",
-      "currentBearbeitungsnummer": "LE2026000337",
+      "currentBearbeitungsnummer": "LE2026004791",
       "produkt": "Duloxetin Zentiva 30 mg magensaftresistente Hartkapseln",
       "wirkstoffe": [
         "Duloxetinhydrochlorid"
@@ -11432,15 +11432,23 @@
       "zulassungsinhaber": "Zentiva, k.s.",
       "atc": "N06AX21",
       "firstObservedEnde": "2026-12-31",
-      "latestObservedEnde": "2026-12-31",
-      "totalDaysDrifted": 0,
-      "extensionsCount": 0,
+      "latestObservedEnde": "2027-03-31",
+      "totalDaysDrifted": 90,
+      "extensionsCount": 1,
       "chainTruncated": false,
-      "extensionHistory": []
+      "extensionHistory": [
+        {
+          "snapshotDate": "2026-12-23",
+          "previousEnde": "2026-12-31",
+          "newEnde": "2027-03-31",
+          "daysExtended": 90,
+          "bearbeitungsnummer": "LE2026004791"
+        }
+      ]
     },
     {
       "rootId": "LE2026000336",
-      "currentBearbeitungsnummer": "LE2026000336",
+      "currentBearbeitungsnummer": "LE2026004792",
       "produkt": "Duloxetin Zentiva 60 mg magensaftresistente Hartkapseln",
       "wirkstoffe": [
         "Duloxetinhydrochlorid"
@@ -11448,11 +11456,19 @@
       "zulassungsinhaber": "Zentiva, k.s.",
       "atc": "N06AX21",
       "firstObservedEnde": "2026-12-31",
-      "latestObservedEnde": "2026-12-31",
-      "totalDaysDrifted": 0,
-      "extensionsCount": 0,
+      "latestObservedEnde": "2027-03-31",
+      "totalDaysDrifted": 90,
+      "extensionsCount": 1,
       "chainTruncated": false,
-      "extensionHistory": []
+      "extensionHistory": [
+        {
+          "snapshotDate": "2026-12-23",
+          "previousEnde": "2026-12-31",
+          "newEnde": "2027-03-31",
+          "daysExtended": 90,
+          "bearbeitungsnummer": "LE2026004792"
+        }
+      ]
     },
     {
       "rootId": "LE2025003803",
@@ -11461,7 +11477,7 @@
       "wirkstoffe": [
         "Doxepinhydrochlorid (Ph.Eur.)"
       ],
-      "zulassungsinhaber": "Holsten Pharma GmbH",
+      "zulassungsinhaber": "Holsten Pharma GmbH - Geschäftsanschrift -",
       "atc": "N06AA12",
       "firstObservedEnde": "2026-12-31",
       "latestObservedEnde": "2027-12-31",
@@ -11485,7 +11501,7 @@
       "wirkstoffe": [
         "Gabapentin"
       ],
-      "zulassungsinhaber": "Holsten Pharma GmbH",
+      "zulassungsinhaber": "Holsten Pharma GmbH - Geschäftsanschrift -",
       "atc": "N03AX12",
       "firstObservedEnde": "2026-12-31",
       "latestObservedEnde": "2027-12-31",
@@ -11934,7 +11950,7 @@
       "wirkstoffe": [
         "Levetiracetam"
       ],
-      "zulassungsinhaber": "Holsten Pharma GmbH",
+      "zulassungsinhaber": "Holsten Pharma GmbH - Geschäftsanschrift -",
       "atc": "N03AX14",
       "firstObservedEnde": "2026-12-31",
       "latestObservedEnde": "2027-12-31",
@@ -12334,7 +12350,7 @@
       "wirkstoffe": [
         "Gabapentin"
       ],
-      "zulassungsinhaber": "Holsten Pharma GmbH",
+      "zulassungsinhaber": "Holsten Pharma GmbH - Geschäftsanschrift -",
       "atc": "N03AX12",
       "firstObservedEnde": "2026-12-31",
       "latestObservedEnde": "2027-12-31",
@@ -12382,7 +12398,7 @@
       "wirkstoffe": [
         "Gabapentin"
       ],
-      "zulassungsinhaber": "Holsten Pharma GmbH",
+      "zulassungsinhaber": "Holsten Pharma GmbH - Geschäftsanschrift -",
       "atc": "N03AX12",
       "firstObservedEnde": "2026-12-31",
       "latestObservedEnde": "2027-12-31",
@@ -12510,7 +12526,7 @@
       "wirkstoffe": [
         "Procainhydrochlorid"
       ],
-      "zulassungsinhaber": "mibe GmbH Arzneimittel",
+      "zulassungsinhaber": "Mibe GmbH Arzneimittel",
       "atc": "N01BA02",
       "firstObservedEnde": "2027-04-30",
       "latestObservedEnde": "2027-04-30",
@@ -12996,7 +13012,7 @@
       "wirkstoffe": [
         "Sildenafilcitrat"
       ],
-      "zulassungsinhaber": "mibe GmbH Arzneimittel",
+      "zulassungsinhaber": "Mibe GmbH Arzneimittel",
       "atc": "G04BE03",
       "firstObservedEnde": "2024-05-17",
       "latestObservedEnde": "2024-05-17",
@@ -13284,7 +13300,7 @@
         "Triamteren",
         "Xipamid"
       ],
-      "zulassungsinhaber": "mibe GmbH Arzneimittel",
+      "zulassungsinhaber": "Mibe GmbH Arzneimittel",
       "atc": "C03EA",
       "firstObservedEnde": "2027-04-30",
       "latestObservedEnde": "2027-04-30",
@@ -14225,7 +14241,7 @@
       "wirkstoffe": [
         "Levetiracetam"
       ],
-      "zulassungsinhaber": "Holsten Pharma GmbH",
+      "zulassungsinhaber": "Holsten Pharma GmbH - Geschäftsanschrift -",
       "atc": "N03AX14",
       "firstObservedEnde": "2026-12-31",
       "latestObservedEnde": "2027-12-31",
@@ -15054,7 +15070,7 @@
       "wirkstoffe": [
         "Isotretinoin"
       ],
-      "zulassungsinhaber": "Almirall Hermal GmbH",
+      "zulassungsinhaber": "ALMIRALL HERMAL GmbH",
       "atc": "D10BA01",
       "firstObservedEnde": "2026-12-31",
       "latestObservedEnde": "2026-12-31",
@@ -16380,7 +16396,7 @@
     },
     {
       "rootId": "LE2026003702",
-      "currentBearbeitungsnummer": "LE2026004404",
+      "currentBearbeitungsnummer": "LE2026004793",
       "produkt": "NexoBrid",
       "wirkstoffe": [
         "Konzentrat proteolytischer Enzyme angereichert aus Bromelain"
@@ -16388,9 +16404,9 @@
       "zulassungsinhaber": "MediWound Germany GmbH",
       "atc": "D03BA03",
       "firstObservedEnde": "2026-11-30",
-      "latestObservedEnde": "2026-12-31",
-      "totalDaysDrifted": 31,
-      "extensionsCount": 1,
+      "latestObservedEnde": "2027-02-28",
+      "totalDaysDrifted": 90,
+      "extensionsCount": 2,
       "chainTruncated": false,
       "extensionHistory": [
         {
@@ -16399,6 +16415,13 @@
           "newEnde": "2026-12-31",
           "daysExtended": 31,
           "bearbeitungsnummer": "LE2026004404"
+        },
+        {
+          "snapshotDate": "2026-12-23",
+          "previousEnde": "2026-12-31",
+          "newEnde": "2027-02-28",
+          "daysExtended": 59,
+          "bearbeitungsnummer": "LE2026004793"
         }
       ]
     },
@@ -16917,7 +16940,7 @@
       "wirkstoffe": [
         "Isoniazid"
       ],
-      "zulassungsinhaber": "Esteve Pharmaceuticals GmbH",
+      "zulassungsinhaber": "Riemser Pharma GmbH",
       "atc": "J04AC01",
       "firstObservedEnde": "2027-02-22",
       "latestObservedEnde": "2027-02-22",
@@ -17181,7 +17204,7 @@
       "wirkstoffe": [
         "Gabapentin"
       ],
-      "zulassungsinhaber": "Holsten Pharma GmbH",
+      "zulassungsinhaber": "Holsten Pharma GmbH - Geschäftsanschrift -",
       "atc": "N03AX12",
       "firstObservedEnde": "2026-12-31",
       "latestObservedEnde": "2027-12-31",
@@ -18609,7 +18632,7 @@
       "wirkstoffe": [
         "Mometasonfuroat (Ph.Eur.)"
       ],
-      "zulassungsinhaber": "Almirall Hermal GmbH",
+      "zulassungsinhaber": "ALMIRALL HERMAL GmbH",
       "atc": "D07AC13",
       "firstObservedEnde": "2027-02-28",
       "latestObservedEnde": "2027-02-28",
@@ -18690,7 +18713,7 @@
       "wirkstoffe": [
         "Prednisolon"
       ],
-      "zulassungsinhaber": "mibe GmbH Arzneimittel",
+      "zulassungsinhaber": "Mibe GmbH Arzneimittel",
       "atc": "H02AB06",
       "firstObservedEnde": "2027-01-08",
       "latestObservedEnde": "2027-02-05",
@@ -19013,7 +19036,7 @@
       "wirkstoffe": [
         "Rifampicin"
       ],
-      "zulassungsinhaber": "Esteve Pharmaceuticals GmbH",
+      "zulassungsinhaber": "Riemser Pharma GmbH",
       "atc": "J04AB02",
       "firstObservedEnde": "2027-03-15",
       "latestObservedEnde": "2027-03-15",
@@ -19251,7 +19274,7 @@
       "wirkstoffe": [
         "Rifampicin-Natrium"
       ],
-      "zulassungsinhaber": "Esteve Pharmaceuticals GmbH",
+      "zulassungsinhaber": "Riemser Pharma GmbH",
       "atc": "J04AB02",
       "firstObservedEnde": "2026-12-21",
       "latestObservedEnde": "2027-02-08",
@@ -19275,7 +19298,7 @@
       "wirkstoffe": [
         "Amiodaronhydrochlorid"
       ],
-      "zulassungsinhaber": "Holsten Pharma GmbH",
+      "zulassungsinhaber": "Holsten Pharma GmbH - Geschäftsanschrift -",
       "atc": "C01BD01",
       "firstObservedEnde": "2027-02-28",
       "latestObservedEnde": "2027-12-31",
@@ -19299,7 +19322,7 @@
       "wirkstoffe": [
         "Flurazepam"
       ],
-      "zulassungsinhaber": "Esteve Pharmaceuticals GmbH",
+      "zulassungsinhaber": "Riemser Pharma GmbH",
       "atc": "N05CD01",
       "firstObservedEnde": "2026-12-28",
       "latestObservedEnde": "2027-03-31",
@@ -19588,7 +19611,7 @@
       "wirkstoffe": [
         "Digitoxin"
       ],
-      "zulassungsinhaber": "mibe GmbH Arzneimittel",
+      "zulassungsinhaber": "Mibe GmbH Arzneimittel",
       "atc": "C01AA04",
       "firstObservedEnde": "2027-04-09",
       "latestObservedEnde": "2027-04-09",
@@ -20183,7 +20206,7 @@
       "wirkstoffe": [
         "Doxepinhydrochlorid (Ph.Eur.)"
       ],
-      "zulassungsinhaber": "Holsten Pharma GmbH",
+      "zulassungsinhaber": "Holsten Pharma GmbH - Geschäftsanschrift -",
       "atc": "N06AA12",
       "firstObservedEnde": "2027-12-31",
       "latestObservedEnde": "2027-12-31",
@@ -20251,6 +20274,54 @@
       "atc": "L01XC02",
       "firstObservedEnde": "2027-04-15",
       "latestObservedEnde": "2027-04-15",
+      "totalDaysDrifted": 0,
+      "extensionsCount": 0,
+      "chainTruncated": false,
+      "extensionHistory": []
+    },
+    {
+      "rootId": "LE2026004788",
+      "currentBearbeitungsnummer": "LE2026004788",
+      "produkt": "Ciclosporin 50 - 1A - Pharma",
+      "wirkstoffe": [
+        "Ciclosporin"
+      ],
+      "zulassungsinhaber": "1 A Pharma GmbH",
+      "atc": "L04AD01",
+      "firstObservedEnde": "2027-02-28",
+      "latestObservedEnde": "2027-02-28",
+      "totalDaysDrifted": 0,
+      "extensionsCount": 0,
+      "chainTruncated": false,
+      "extensionHistory": []
+    },
+    {
+      "rootId": "LE2026004787",
+      "currentBearbeitungsnummer": "LE2026004787",
+      "produkt": "Volon A 10",
+      "wirkstoffe": [
+        "Triamcinolonacetonid"
+      ],
+      "zulassungsinhaber": "Dermapharm Aktiengesellschaft",
+      "atc": "H02AB08",
+      "firstObservedEnde": "2027-02-14",
+      "latestObservedEnde": "2027-02-14",
+      "totalDaysDrifted": 0,
+      "extensionsCount": 0,
+      "chainTruncated": false,
+      "extensionHistory": []
+    },
+    {
+      "rootId": "LE2026004786",
+      "currentBearbeitungsnummer": "LE2026004786",
+      "produkt": "Hydrocutan Creme 1%",
+      "wirkstoffe": [
+        "Hydrocortison"
+      ],
+      "zulassungsinhaber": "Dermapharm Aktiengesellschaft",
+      "atc": "D07AA02",
+      "firstObservedEnde": "2027-02-07",
+      "latestObservedEnde": "2027-02-07",
       "totalDaysDrifted": 0,
       "extensionsCount": 0,
       "chainTruncated": false,
