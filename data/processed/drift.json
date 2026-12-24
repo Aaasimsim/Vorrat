@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-23T09:27:26.825Z",
-  "snapshotCount": 143,
+  "generatedAt": "2026-12-24T09:44:19.781Z",
+  "snapshotCount": 144,
   "firstSnapshot": "2026-07-31",
-  "lastSnapshot": "2026-12-23",
+  "lastSnapshot": "2026-12-24",
   "summary": {
-    "totalShortagesTracked": 888,
-    "driftedCount": 429,
+    "totalShortagesTracked": 891,
+    "driftedCount": 432,
     "driftRate": {
-      "drifted": 429,
-      "of": 888,
-      "percentage": 48.3
+      "drifted": 432,
+      "of": 891,
+      "percentage": 48.5
     },
-    "meanDaysDrifted": 124.1,
+    "meanDaysDrifted": 124.8,
     "medianDaysDrifted": 91,
-    "totalExtensionEvents": 715
+    "totalExtensionEvents": 720
   },
   "leaderboard": [
     {
@@ -11929,7 +11929,7 @@
     },
     {
       "rootId": "LE2025001451",
-      "currentBearbeitungsnummer": "LE2026000155",
+      "currentBearbeitungsnummer": "LE2026004800",
       "produkt": "Urbason solubile forte 250 mg",
       "wirkstoffe": [
         "Natrium(methylprednisolon-21-succinat)"
@@ -11937,11 +11937,19 @@
       "zulassungsinhaber": "FIDIA FARMACEUTICI SPA",
       "atc": "H02AB04",
       "firstObservedEnde": "2026-12-31",
-      "latestObservedEnde": "2026-12-31",
-      "totalDaysDrifted": 0,
-      "extensionsCount": 0,
+      "latestObservedEnde": "2027-10-31",
+      "totalDaysDrifted": 304,
+      "extensionsCount": 1,
       "chainTruncated": true,
-      "extensionHistory": []
+      "extensionHistory": [
+        {
+          "snapshotDate": "2026-12-24",
+          "previousEnde": "2026-12-31",
+          "newEnde": "2027-10-31",
+          "daysExtended": 304,
+          "bearbeitungsnummer": "LE2026004800"
+        }
+      ]
     },
     {
       "rootId": "LE2025003924",
@@ -11993,7 +12001,7 @@
     },
     {
       "rootId": "LE2025001415",
-      "currentBearbeitungsnummer": "LE2026000092",
+      "currentBearbeitungsnummer": "LE2026004798",
       "produkt": "Kirsty 100 Einheiten/ml Injektionslösung im Fertigpen",
       "wirkstoffe": [
         "Insulin aspart"
@@ -12001,15 +12009,23 @@
       "zulassungsinhaber": "Biosimilar Collaborations Ireland Limited",
       "atc": "A10AB05",
       "firstObservedEnde": "2026-12-31",
-      "latestObservedEnde": "2026-12-31",
-      "totalDaysDrifted": 0,
-      "extensionsCount": 0,
+      "latestObservedEnde": "2027-03-31",
+      "totalDaysDrifted": 90,
+      "extensionsCount": 1,
       "chainTruncated": true,
-      "extensionHistory": []
+      "extensionHistory": [
+        {
+          "snapshotDate": "2026-12-24",
+          "previousEnde": "2026-12-31",
+          "newEnde": "2027-03-31",
+          "daysExtended": 90,
+          "bearbeitungsnummer": "LE2026004798"
+        }
+      ]
     },
     {
       "rootId": "LE2025001414",
-      "currentBearbeitungsnummer": "LE2026000091",
+      "currentBearbeitungsnummer": "LE2026004799",
       "produkt": "Kirsty 100 Einheiten/ml Injektionslösung im Fertigpen",
       "wirkstoffe": [
         "Insulin aspart"
@@ -12017,11 +12033,19 @@
       "zulassungsinhaber": "Biosimilar Collaborations Ireland Limited",
       "atc": "A10AB05",
       "firstObservedEnde": "2026-12-31",
-      "latestObservedEnde": "2026-12-31",
-      "totalDaysDrifted": 0,
-      "extensionsCount": 0,
+      "latestObservedEnde": "2027-03-31",
+      "totalDaysDrifted": 90,
+      "extensionsCount": 1,
       "chainTruncated": true,
-      "extensionHistory": []
+      "extensionHistory": [
+        {
+          "snapshotDate": "2026-12-24",
+          "previousEnde": "2026-12-31",
+          "newEnde": "2027-03-31",
+          "daysExtended": 90,
+          "bearbeitungsnummer": "LE2026004799"
+        }
+      ]
     },
     {
       "rootId": "LE2024003981",
@@ -18547,7 +18571,7 @@
     },
     {
       "rootId": "LE2026004213",
-      "currentBearbeitungsnummer": "LE2026004602",
+      "currentBearbeitungsnummer": "LE2026004797",
       "produkt": "Entecavir Cipla 1 mg Filmtabletten",
       "wirkstoffe": [
         "Entecavir"
@@ -18555,9 +18579,9 @@
       "zulassungsinhaber": "Cipla Europe Rechtsform: NV",
       "atc": "J05AF10",
       "firstObservedEnde": "2026-12-15",
-      "latestObservedEnde": "2026-12-31",
-      "totalDaysDrifted": 16,
-      "extensionsCount": 1,
+      "latestObservedEnde": "2027-03-31",
+      "totalDaysDrifted": 106,
+      "extensionsCount": 2,
       "chainTruncated": false,
       "extensionHistory": [
         {
@@ -18566,12 +18590,19 @@
           "newEnde": "2026-12-31",
           "daysExtended": 16,
           "bearbeitungsnummer": "LE2026004602"
+        },
+        {
+          "snapshotDate": "2026-12-24",
+          "previousEnde": "2026-12-31",
+          "newEnde": "2027-03-31",
+          "daysExtended": 90,
+          "bearbeitungsnummer": "LE2026004797"
         }
       ]
     },
     {
       "rootId": "LE2026004212",
-      "currentBearbeitungsnummer": "LE2026004603",
+      "currentBearbeitungsnummer": "LE2026004796",
       "produkt": "Entecavir Cipla 0,5 mg Filmtabletten",
       "wirkstoffe": [
         "Entecavir"
@@ -18579,9 +18610,9 @@
       "zulassungsinhaber": "Cipla Europe Rechtsform: NV",
       "atc": "J05AF10",
       "firstObservedEnde": "2026-12-15",
-      "latestObservedEnde": "2026-12-31",
-      "totalDaysDrifted": 16,
-      "extensionsCount": 1,
+      "latestObservedEnde": "2027-03-31",
+      "totalDaysDrifted": 106,
+      "extensionsCount": 2,
       "chainTruncated": false,
       "extensionHistory": [
         {
@@ -18590,6 +18621,13 @@
           "newEnde": "2026-12-31",
           "daysExtended": 16,
           "bearbeitungsnummer": "LE2026004603"
+        },
+        {
+          "snapshotDate": "2026-12-24",
+          "previousEnde": "2026-12-31",
+          "newEnde": "2027-03-31",
+          "daysExtended": 90,
+          "bearbeitungsnummer": "LE2026004796"
         }
       ]
     },
@@ -20322,6 +20360,55 @@
       "atc": "D07AA02",
       "firstObservedEnde": "2027-02-07",
       "latestObservedEnde": "2027-02-07",
+      "totalDaysDrifted": 0,
+      "extensionsCount": 0,
+      "chainTruncated": false,
+      "extensionHistory": []
+    },
+    {
+      "rootId": "LE2026004803",
+      "currentBearbeitungsnummer": "LE2026004803",
+      "produkt": "Foster 100/6 Mikrogramm Druckgasinhalation",
+      "wirkstoffe": [
+        "Beclometasondipropionat (Ph.Eur.)",
+        "Formoterolfumarat-Dihydrat (Ph.Eur.)"
+      ],
+      "zulassungsinhaber": "Chiesi GmbH",
+      "atc": "R03AK08",
+      "firstObservedEnde": "2027-01-05",
+      "latestObservedEnde": "2027-01-05",
+      "totalDaysDrifted": 0,
+      "extensionsCount": 0,
+      "chainTruncated": false,
+      "extensionHistory": []
+    },
+    {
+      "rootId": "LE2026004802",
+      "currentBearbeitungsnummer": "LE2026004802",
+      "produkt": "ZYPREXA",
+      "wirkstoffe": [
+        "Olanzapin"
+      ],
+      "zulassungsinhaber": "Cheplapharm Registration GmbH",
+      "atc": "N05AH03",
+      "firstObservedEnde": "2027-01-27",
+      "latestObservedEnde": "2027-01-27",
+      "totalDaysDrifted": 0,
+      "extensionsCount": 0,
+      "chainTruncated": false,
+      "extensionHistory": []
+    },
+    {
+      "rootId": "LE2026004801",
+      "currentBearbeitungsnummer": "LE2026004801",
+      "produkt": "Fulphila 6 mg Injektionslösung - OP0,6ml",
+      "wirkstoffe": [
+        "Pegfilgrastim"
+      ],
+      "zulassungsinhaber": "Biosimilar Collaborations Ireland Limited",
+      "atc": "L03AA13",
+      "firstObservedEnde": "2027-01-31",
+      "latestObservedEnde": "2027-01-31",
       "totalDaysDrifted": 0,
       "extensionsCount": 0,
       "chainTruncated": false,
