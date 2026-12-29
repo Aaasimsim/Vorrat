@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-28T10:43:42.304Z",
-  "snapshotCount": 148,
+  "generatedAt": "2026-12-29T10:20:15.122Z",
+  "snapshotCount": 149,
   "firstSnapshot": "2026-07-31",
-  "lastSnapshot": "2026-12-28",
+  "lastSnapshot": "2026-12-29",
   "summary": {
     "totalShortagesTracked": 891,
     "driftedCount": 432,
@@ -11,9 +11,9 @@
       "of": 891,
       "percentage": 48.5
     },
-    "meanDaysDrifted": 124.8,
+    "meanDaysDrifted": 125.5,
     "medianDaysDrifted": 91,
-    "totalExtensionEvents": 720
+    "totalExtensionEvents": 731
   },
   "leaderboard": [
     {
@@ -78,7 +78,7 @@
       "wirkstoffe": [
         "Gabapentin"
       ],
-      "zulassungsinhaber": "Holsten Pharma GmbH",
+      "zulassungsinhaber": "Holsten Pharma GmbH - Geschäftsanschrift -",
       "atc": "N03AX12",
       "firstObservedEnde": "2026-12-31",
       "latestObservedEnde": "2027-12-31",
@@ -150,7 +150,7 @@
       "wirkstoffe": [
         "Levetiracetam"
       ],
-      "zulassungsinhaber": "Holsten Pharma GmbH",
+      "zulassungsinhaber": "Holsten Pharma GmbH - Geschäftsanschrift -",
       "atc": "N03AX14",
       "firstObservedEnde": "2026-12-31",
       "latestObservedEnde": "2027-12-31",
@@ -174,7 +174,7 @@
       "wirkstoffe": [
         "Doxepinhydrochlorid (Ph.Eur.)"
       ],
-      "zulassungsinhaber": "Holsten Pharma GmbH",
+      "zulassungsinhaber": "Holsten Pharma GmbH - Geschäftsanschrift -",
       "atc": "N06AA12",
       "firstObservedEnde": "2026-12-31",
       "latestObservedEnde": "2027-12-31",
@@ -246,7 +246,7 @@
       "wirkstoffe": [
         "Levetiracetam"
       ],
-      "zulassungsinhaber": "Holsten Pharma GmbH",
+      "zulassungsinhaber": "Holsten Pharma GmbH - Geschäftsanschrift -",
       "atc": "N03AX14",
       "firstObservedEnde": "2026-12-31",
       "latestObservedEnde": "2027-12-31",
@@ -270,7 +270,7 @@
       "wirkstoffe": [
         "Gabapentin"
       ],
-      "zulassungsinhaber": "Holsten Pharma GmbH",
+      "zulassungsinhaber": "Holsten Pharma GmbH - Geschäftsanschrift -",
       "atc": "N03AX12",
       "firstObservedEnde": "2026-12-31",
       "latestObservedEnde": "2027-12-31",
@@ -294,7 +294,7 @@
       "wirkstoffe": [
         "Doxepinhydrochlorid (Ph.Eur.)"
       ],
-      "zulassungsinhaber": "Holsten Pharma GmbH",
+      "zulassungsinhaber": "Holsten Pharma GmbH - Geschäftsanschrift -",
       "atc": "N06AA12",
       "firstObservedEnde": "2026-12-31",
       "latestObservedEnde": "2027-12-31",
@@ -318,7 +318,7 @@
       "wirkstoffe": [
         "Gabapentin"
       ],
-      "zulassungsinhaber": "Holsten Pharma GmbH",
+      "zulassungsinhaber": "Holsten Pharma GmbH - Geschäftsanschrift -",
       "atc": "N03AX12",
       "firstObservedEnde": "2026-12-31",
       "latestObservedEnde": "2027-12-31",
@@ -342,7 +342,7 @@
       "wirkstoffe": [
         "Levetiracetam"
       ],
-      "zulassungsinhaber": "Holsten Pharma GmbH",
+      "zulassungsinhaber": "Holsten Pharma GmbH - Geschäftsanschrift -",
       "atc": "N03AX14",
       "firstObservedEnde": "2026-12-31",
       "latestObservedEnde": "2027-12-31",
@@ -438,7 +438,7 @@
       "wirkstoffe": [
         "Gabapentin"
       ],
-      "zulassungsinhaber": "Holsten Pharma GmbH",
+      "zulassungsinhaber": "Holsten Pharma GmbH - Geschäftsanschrift -",
       "atc": "N03AX12",
       "firstObservedEnde": "2026-12-31",
       "latestObservedEnde": "2027-12-31",
@@ -840,7 +840,7 @@
     },
     {
       "rootId": "LE2026000761",
-      "currentBearbeitungsnummer": "LE2026004362",
+      "currentBearbeitungsnummer": "LE2026004816",
       "produkt": "Tobramycin SUN 300 mg Lösung für einen Vernebler",
       "wirkstoffe": [
         "Tobramycin"
@@ -848,9 +848,9 @@
       "zulassungsinhaber": "Sun Pharmaceuticals Germany GmbH",
       "atc": "J01GB01",
       "firstObservedEnde": "2026-08-31",
-      "latestObservedEnde": "2026-12-31",
-      "totalDaysDrifted": 122,
-      "extensionsCount": 4,
+      "latestObservedEnde": "2027-01-31",
+      "totalDaysDrifted": 153,
+      "extensionsCount": 5,
       "chainTruncated": true,
       "extensionHistory": [
         {
@@ -880,12 +880,19 @@
           "newEnde": "2026-12-31",
           "daysExtended": 31,
           "bearbeitungsnummer": "LE2026004362"
+        },
+        {
+          "snapshotDate": "2026-12-29",
+          "previousEnde": "2026-12-31",
+          "newEnde": "2027-01-31",
+          "daysExtended": 31,
+          "bearbeitungsnummer": "LE2026004816"
         }
       ]
     },
     {
       "rootId": "LE2026001384",
-      "currentBearbeitungsnummer": "LE2026004360",
+      "currentBearbeitungsnummer": "LE2026004814",
       "produkt": "PANTOPRAZOL BASICS 20 mg magensaftresistente Tabletten",
       "wirkstoffe": [
         "Pantoprazol-Natrium-Sesquihydrat"
@@ -893,9 +900,9 @@
       "zulassungsinhaber": "Basics GmbH",
       "atc": "A02BC02",
       "firstObservedEnde": "2026-10-31",
-      "latestObservedEnde": "2026-12-31",
-      "totalDaysDrifted": 61,
-      "extensionsCount": 2,
+      "latestObservedEnde": "2027-01-31",
+      "totalDaysDrifted": 92,
+      "extensionsCount": 3,
       "chainTruncated": true,
       "extensionHistory": [
         {
@@ -911,6 +918,13 @@
           "newEnde": "2026-12-31",
           "daysExtended": 31,
           "bearbeitungsnummer": "LE2026004360"
+        },
+        {
+          "snapshotDate": "2026-12-29",
+          "previousEnde": "2026-12-31",
+          "newEnde": "2027-01-31",
+          "daysExtended": 31,
+          "bearbeitungsnummer": "LE2026004814"
         }
       ]
     },
@@ -940,7 +954,7 @@
     },
     {
       "rootId": "LE2026001491",
-      "currentBearbeitungsnummer": "LE2026004338",
+      "currentBearbeitungsnummer": "LE2026004804",
       "produkt": "CEFACLOR BASICS 250 mg TS",
       "wirkstoffe": [
         "Cefaclor-Monohydrat"
@@ -948,9 +962,9 @@
       "zulassungsinhaber": "Basics GmbH",
       "atc": "J01DC04",
       "firstObservedEnde": "2026-08-31",
-      "latestObservedEnde": "2026-12-31",
-      "totalDaysDrifted": 122,
-      "extensionsCount": 4,
+      "latestObservedEnde": "2027-01-31",
+      "totalDaysDrifted": 153,
+      "extensionsCount": 5,
       "chainTruncated": true,
       "extensionHistory": [
         {
@@ -980,12 +994,19 @@
           "newEnde": "2026-12-31",
           "daysExtended": 31,
           "bearbeitungsnummer": "LE2026004338"
+        },
+        {
+          "snapshotDate": "2026-12-29",
+          "previousEnde": "2026-12-31",
+          "newEnde": "2027-01-31",
+          "daysExtended": 31,
+          "bearbeitungsnummer": "LE2026004804"
         }
       ]
     },
     {
       "rootId": "LE2026001490",
-      "currentBearbeitungsnummer": "LE2026004337",
+      "currentBearbeitungsnummer": "LE2026004805",
       "produkt": "CEFACLOR BASICS 125 mg TS",
       "wirkstoffe": [
         "Cefaclor-Monohydrat"
@@ -993,9 +1014,9 @@
       "zulassungsinhaber": "Basics GmbH",
       "atc": "J01DC04",
       "firstObservedEnde": "2026-08-31",
-      "latestObservedEnde": "2026-12-31",
-      "totalDaysDrifted": 122,
-      "extensionsCount": 4,
+      "latestObservedEnde": "2027-01-31",
+      "totalDaysDrifted": 153,
+      "extensionsCount": 5,
       "chainTruncated": true,
       "extensionHistory": [
         {
@@ -1025,12 +1046,19 @@
           "newEnde": "2026-12-31",
           "daysExtended": 31,
           "bearbeitungsnummer": "LE2026004337"
+        },
+        {
+          "snapshotDate": "2026-12-29",
+          "previousEnde": "2026-12-31",
+          "newEnde": "2027-01-31",
+          "daysExtended": 31,
+          "bearbeitungsnummer": "LE2026004805"
         }
       ]
     },
     {
       "rootId": "LE2026001943",
-      "currentBearbeitungsnummer": "LE2026004339",
+      "currentBearbeitungsnummer": "LE2026004806",
       "produkt": "CEFUROX BASICS 125mg/5 ml Granulat zur Herstellung einer Suspension zum Einnehmen",
       "wirkstoffe": [
         "Cefuroximaxetil"
@@ -1038,9 +1066,9 @@
       "zulassungsinhaber": "Basics GmbH",
       "atc": "J01DC02",
       "firstObservedEnde": "2026-08-31",
-      "latestObservedEnde": "2026-12-31",
-      "totalDaysDrifted": 122,
-      "extensionsCount": 4,
+      "latestObservedEnde": "2027-01-31",
+      "totalDaysDrifted": 153,
+      "extensionsCount": 5,
       "chainTruncated": true,
       "extensionHistory": [
         {
@@ -1070,6 +1098,13 @@
           "newEnde": "2026-12-31",
           "daysExtended": 31,
           "bearbeitungsnummer": "LE2026004339"
+        },
+        {
+          "snapshotDate": "2026-12-29",
+          "previousEnde": "2026-12-31",
+          "newEnde": "2027-01-31",
+          "daysExtended": 31,
+          "bearbeitungsnummer": "LE2026004806"
         }
       ]
     },
@@ -1099,7 +1134,7 @@
     },
     {
       "rootId": "LE2025003301",
-      "currentBearbeitungsnummer": "LE2026004583",
+      "currentBearbeitungsnummer": "LE2026004807",
       "produkt": "CIPRO BASICS 250 mg Filmtabletten",
       "wirkstoffe": [
         "Ciprofloxacinhydrochlorid-Monohydrat"
@@ -1107,9 +1142,9 @@
       "zulassungsinhaber": "Basics GmbH",
       "atc": "J01MA02",
       "firstObservedEnde": "2026-08-31",
-      "latestObservedEnde": "2026-12-31",
-      "totalDaysDrifted": 122,
-      "extensionsCount": 4,
+      "latestObservedEnde": "2027-01-31",
+      "totalDaysDrifted": 153,
+      "extensionsCount": 5,
       "chainTruncated": true,
       "extensionHistory": [
         {
@@ -1139,12 +1174,19 @@
           "newEnde": "2026-12-31",
           "daysExtended": 31,
           "bearbeitungsnummer": "LE2026004340"
+        },
+        {
+          "snapshotDate": "2026-12-29",
+          "previousEnde": "2026-12-31",
+          "newEnde": "2027-01-31",
+          "daysExtended": 31,
+          "bearbeitungsnummer": "LE2026004807"
         }
       ]
     },
     {
       "rootId": "LE2025003123",
-      "currentBearbeitungsnummer": "LE2026004348",
+      "currentBearbeitungsnummer": "LE2026004808",
       "produkt": "EZETIMIB/SIMVA BASICS 10 mg/80 mg Tabletten",
       "wirkstoffe": [
         "Ezetimib",
@@ -1153,9 +1195,9 @@
       "zulassungsinhaber": "Basics GmbH",
       "atc": "C10BA02",
       "firstObservedEnde": "2026-08-31",
-      "latestObservedEnde": "2026-12-31",
-      "totalDaysDrifted": 122,
-      "extensionsCount": 4,
+      "latestObservedEnde": "2027-01-31",
+      "totalDaysDrifted": 153,
+      "extensionsCount": 5,
       "chainTruncated": true,
       "extensionHistory": [
         {
@@ -1185,12 +1227,19 @@
           "newEnde": "2026-12-31",
           "daysExtended": 31,
           "bearbeitungsnummer": "LE2026004348"
+        },
+        {
+          "snapshotDate": "2026-12-29",
+          "previousEnde": "2026-12-31",
+          "newEnde": "2027-01-31",
+          "daysExtended": 31,
+          "bearbeitungsnummer": "LE2026004808"
         }
       ]
     },
     {
       "rootId": "LE2025003122",
-      "currentBearbeitungsnummer": "LE2026004347",
+      "currentBearbeitungsnummer": "LE2026004809",
       "produkt": "EZETIMIB/SIMVA BASICS 10 mg/40 mg Tabletten",
       "wirkstoffe": [
         "Ezetimib",
@@ -1199,9 +1248,9 @@
       "zulassungsinhaber": "Basics GmbH",
       "atc": "C10BA02",
       "firstObservedEnde": "2026-08-31",
-      "latestObservedEnde": "2026-12-31",
-      "totalDaysDrifted": 122,
-      "extensionsCount": 4,
+      "latestObservedEnde": "2027-01-31",
+      "totalDaysDrifted": 153,
+      "extensionsCount": 5,
       "chainTruncated": true,
       "extensionHistory": [
         {
@@ -1231,12 +1280,19 @@
           "newEnde": "2026-12-31",
           "daysExtended": 31,
           "bearbeitungsnummer": "LE2026004347"
+        },
+        {
+          "snapshotDate": "2026-12-29",
+          "previousEnde": "2026-12-31",
+          "newEnde": "2027-01-31",
+          "daysExtended": 31,
+          "bearbeitungsnummer": "LE2026004809"
         }
       ]
     },
     {
       "rootId": "LE2025003121",
-      "currentBearbeitungsnummer": "LE2026004346",
+      "currentBearbeitungsnummer": "LE2026004810",
       "produkt": "EZETIMIB/SIMVA BASICS 10 mg/20 mg Tabletten",
       "wirkstoffe": [
         "Ezetimib",
@@ -1245,9 +1301,9 @@
       "zulassungsinhaber": "Basics GmbH",
       "atc": "C10BA02",
       "firstObservedEnde": "2026-08-31",
-      "latestObservedEnde": "2026-12-31",
-      "totalDaysDrifted": 122,
-      "extensionsCount": 4,
+      "latestObservedEnde": "2027-01-31",
+      "totalDaysDrifted": 153,
+      "extensionsCount": 5,
       "chainTruncated": true,
       "extensionHistory": [
         {
@@ -1277,12 +1333,19 @@
           "newEnde": "2026-12-31",
           "daysExtended": 31,
           "bearbeitungsnummer": "LE2026004346"
+        },
+        {
+          "snapshotDate": "2026-12-29",
+          "previousEnde": "2026-12-31",
+          "newEnde": "2027-01-31",
+          "daysExtended": 31,
+          "bearbeitungsnummer": "LE2026004810"
         }
       ]
     },
     {
       "rootId": "LE2025003120",
-      "currentBearbeitungsnummer": "LE2026004345",
+      "currentBearbeitungsnummer": "LE2026004811",
       "produkt": "EZETIMIB/SIMVA BASICS 10 mg/10 mg Tabletten",
       "wirkstoffe": [
         "Ezetimib",
@@ -1291,9 +1354,9 @@
       "zulassungsinhaber": "Basics GmbH",
       "atc": "C10BA02",
       "firstObservedEnde": "2026-08-31",
-      "latestObservedEnde": "2026-12-31",
-      "totalDaysDrifted": 122,
-      "extensionsCount": 4,
+      "latestObservedEnde": "2027-01-31",
+      "totalDaysDrifted": 153,
+      "extensionsCount": 5,
       "chainTruncated": true,
       "extensionHistory": [
         {
@@ -1323,6 +1386,13 @@
           "newEnde": "2026-12-31",
           "daysExtended": 31,
           "bearbeitungsnummer": "LE2026004345"
+        },
+        {
+          "snapshotDate": "2026-12-29",
+          "previousEnde": "2026-12-31",
+          "newEnde": "2027-01-31",
+          "daysExtended": 31,
+          "bearbeitungsnummer": "LE2026004811"
         }
       ]
     },
@@ -1333,7 +1403,7 @@
       "wirkstoffe": [
         "Flurazepam"
       ],
-      "zulassungsinhaber": "Esteve Pharmaceuticals GmbH",
+      "zulassungsinhaber": "Riemser Pharma GmbH",
       "atc": "N05CD01",
       "firstObservedEnde": "2026-09-28",
       "latestObservedEnde": "2027-03-31",
@@ -3540,7 +3610,7 @@
     },
     {
       "rootId": "LE2026002657",
-      "currentBearbeitungsnummer": "LE2026004356",
+      "currentBearbeitungsnummer": "LE2026004813",
       "produkt": "OLANZAPIN BASICS 5 mg Tabletten",
       "wirkstoffe": [
         "Olanzapin"
@@ -3564,7 +3634,7 @@
     },
     {
       "rootId": "LE2026002656",
-      "currentBearbeitungsnummer": "LE2026004352",
+      "currentBearbeitungsnummer": "LE2026004812",
       "produkt": "LEVETIRACETAM BASICS 500 mg Filmtabletten",
       "wirkstoffe": [
         "Levetiracetam"
@@ -5486,7 +5556,7 @@
     },
     {
       "rootId": "LE2026001385",
-      "currentBearbeitungsnummer": "LE2026004361",
+      "currentBearbeitungsnummer": "LE2026004815",
       "produkt": "PANTOPRAZOL BASICS 40 mg magensaftresistente Tabletten",
       "wirkstoffe": [
         "Pantoprazol-Natrium-Sesquihydrat"
@@ -5494,9 +5564,9 @@
       "zulassungsinhaber": "Basics GmbH",
       "atc": "A02BC02",
       "firstObservedEnde": "2026-10-31",
-      "latestObservedEnde": "2026-12-31",
-      "totalDaysDrifted": 61,
-      "extensionsCount": 2,
+      "latestObservedEnde": "2027-01-31",
+      "totalDaysDrifted": 92,
+      "extensionsCount": 3,
       "chainTruncated": true,
       "extensionHistory": [
         {
@@ -5512,6 +5582,13 @@
           "newEnde": "2026-12-31",
           "daysExtended": 31,
           "bearbeitungsnummer": "LE2026004361"
+        },
+        {
+          "snapshotDate": "2026-12-29",
+          "previousEnde": "2026-12-31",
+          "newEnde": "2027-01-31",
+          "daysExtended": 31,
+          "bearbeitungsnummer": "LE2026004815"
         }
       ]
     },
@@ -5869,7 +5946,7 @@
       "wirkstoffe": [
         "Levetiracetam"
       ],
-      "zulassungsinhaber": "Holsten Pharma GmbH",
+      "zulassungsinhaber": "Holsten Pharma GmbH - Geschäftsanschrift -",
       "atc": "N03AX14",
       "firstObservedEnde": "2026-12-31",
       "latestObservedEnde": "2027-12-31",
@@ -6146,7 +6223,7 @@
       "wirkstoffe": [
         "Doxepinhydrochlorid (Ph.Eur.)"
       ],
-      "zulassungsinhaber": "Holsten Pharma GmbH",
+      "zulassungsinhaber": "Holsten Pharma GmbH - Geschäftsanschrift -",
       "atc": "N06AA12",
       "firstObservedEnde": "2026-12-31",
       "latestObservedEnde": "2027-10-31",
@@ -6170,7 +6247,7 @@
       "wirkstoffe": [
         "Doxepinhydrochlorid (Ph.Eur.)"
       ],
-      "zulassungsinhaber": "Holsten Pharma GmbH",
+      "zulassungsinhaber": "Holsten Pharma GmbH - Geschäftsanschrift -",
       "atc": "N06AA12",
       "firstObservedEnde": "2026-12-31",
       "latestObservedEnde": "2027-12-31",
@@ -7093,7 +7170,7 @@
       "wirkstoffe": [
         "Dexamethasondihydrogenphosphat-Dinatrium (Ph.Eur.)"
       ],
-      "zulassungsinhaber": "mibe GmbH Arzneimittel",
+      "zulassungsinhaber": "Mibe GmbH Arzneimittel",
       "atc": "H02AB02",
       "firstObservedEnde": "2027-01-29",
       "latestObservedEnde": "2027-01-29",
@@ -7109,7 +7186,7 @@
       "wirkstoffe": [
         "Dexamethason"
       ],
-      "zulassungsinhaber": "mibe GmbH Arzneimittel",
+      "zulassungsinhaber": "Mibe GmbH Arzneimittel",
       "atc": "H02AB02",
       "firstObservedEnde": "2027-01-29",
       "latestObservedEnde": "2027-01-29",
@@ -8629,7 +8706,7 @@
       "wirkstoffe": [
         "Isoniazid"
       ],
-      "zulassungsinhaber": "Esteve Pharmaceuticals GmbH",
+      "zulassungsinhaber": "Riemser Pharma GmbH",
       "atc": "J04AC01",
       "firstObservedEnde": "2026-08-31",
       "latestObservedEnde": "2027-03-31",
@@ -9825,7 +9902,7 @@
       "wirkstoffe": [
         "Dexamethasondihydrogenphosphat-Dinatrium (Ph.Eur.)"
       ],
-      "zulassungsinhaber": "mibe GmbH Arzneimittel",
+      "zulassungsinhaber": "Mibe GmbH Arzneimittel",
       "atc": "S01BA01",
       "firstObservedEnde": "2028-03-31",
       "latestObservedEnde": "2028-03-31",
@@ -11261,7 +11338,7 @@
       "wirkstoffe": [
         "Levetiracetam"
       ],
-      "zulassungsinhaber": "Holsten Pharma GmbH",
+      "zulassungsinhaber": "Holsten Pharma GmbH - Geschäftsanschrift -",
       "atc": "N03AX14",
       "firstObservedEnde": "2026-12-31",
       "latestObservedEnde": "2027-12-31",
@@ -11285,7 +11362,7 @@
       "wirkstoffe": [
         "Gabapentin"
       ],
-      "zulassungsinhaber": "Holsten Pharma GmbH",
+      "zulassungsinhaber": "Holsten Pharma GmbH - Geschäftsanschrift -",
       "atc": "N03AX12",
       "firstObservedEnde": "2026-12-31",
       "latestObservedEnde": "2027-12-31",
@@ -11477,7 +11554,7 @@
       "wirkstoffe": [
         "Doxepinhydrochlorid (Ph.Eur.)"
       ],
-      "zulassungsinhaber": "Holsten Pharma GmbH",
+      "zulassungsinhaber": "Holsten Pharma GmbH - Geschäftsanschrift -",
       "atc": "N06AA12",
       "firstObservedEnde": "2026-12-31",
       "latestObservedEnde": "2027-12-31",
@@ -11501,7 +11578,7 @@
       "wirkstoffe": [
         "Gabapentin"
       ],
-      "zulassungsinhaber": "Holsten Pharma GmbH",
+      "zulassungsinhaber": "Holsten Pharma GmbH - Geschäftsanschrift -",
       "atc": "N03AX12",
       "firstObservedEnde": "2026-12-31",
       "latestObservedEnde": "2027-12-31",
@@ -11958,7 +12035,7 @@
       "wirkstoffe": [
         "Levetiracetam"
       ],
-      "zulassungsinhaber": "Holsten Pharma GmbH",
+      "zulassungsinhaber": "Holsten Pharma GmbH - Geschäftsanschrift -",
       "atc": "N03AX14",
       "firstObservedEnde": "2026-12-31",
       "latestObservedEnde": "2027-12-31",
@@ -12374,7 +12451,7 @@
       "wirkstoffe": [
         "Gabapentin"
       ],
-      "zulassungsinhaber": "Holsten Pharma GmbH",
+      "zulassungsinhaber": "Holsten Pharma GmbH - Geschäftsanschrift -",
       "atc": "N03AX12",
       "firstObservedEnde": "2026-12-31",
       "latestObservedEnde": "2027-12-31",
@@ -12422,7 +12499,7 @@
       "wirkstoffe": [
         "Gabapentin"
       ],
-      "zulassungsinhaber": "Holsten Pharma GmbH",
+      "zulassungsinhaber": "Holsten Pharma GmbH - Geschäftsanschrift -",
       "atc": "N03AX12",
       "firstObservedEnde": "2026-12-31",
       "latestObservedEnde": "2027-12-31",
@@ -12550,7 +12627,7 @@
       "wirkstoffe": [
         "Procainhydrochlorid"
       ],
-      "zulassungsinhaber": "mibe GmbH Arzneimittel",
+      "zulassungsinhaber": "Mibe GmbH Arzneimittel",
       "atc": "N01BA02",
       "firstObservedEnde": "2027-04-30",
       "latestObservedEnde": "2027-04-30",
@@ -13036,7 +13113,7 @@
       "wirkstoffe": [
         "Sildenafilcitrat"
       ],
-      "zulassungsinhaber": "mibe GmbH Arzneimittel",
+      "zulassungsinhaber": "Mibe GmbH Arzneimittel",
       "atc": "G04BE03",
       "firstObservedEnde": "2024-05-17",
       "latestObservedEnde": "2024-05-17",
@@ -13324,7 +13401,7 @@
         "Triamteren",
         "Xipamid"
       ],
-      "zulassungsinhaber": "mibe GmbH Arzneimittel",
+      "zulassungsinhaber": "Mibe GmbH Arzneimittel",
       "atc": "C03EA",
       "firstObservedEnde": "2027-04-30",
       "latestObservedEnde": "2027-04-30",
@@ -14265,7 +14342,7 @@
       "wirkstoffe": [
         "Levetiracetam"
       ],
-      "zulassungsinhaber": "Holsten Pharma GmbH",
+      "zulassungsinhaber": "Holsten Pharma GmbH - Geschäftsanschrift -",
       "atc": "N03AX14",
       "firstObservedEnde": "2026-12-31",
       "latestObservedEnde": "2027-12-31",
@@ -16964,7 +17041,7 @@
       "wirkstoffe": [
         "Isoniazid"
       ],
-      "zulassungsinhaber": "Esteve Pharmaceuticals GmbH",
+      "zulassungsinhaber": "Riemser Pharma GmbH",
       "atc": "J04AC01",
       "firstObservedEnde": "2027-02-22",
       "latestObservedEnde": "2027-02-22",
@@ -17228,7 +17305,7 @@
       "wirkstoffe": [
         "Gabapentin"
       ],
-      "zulassungsinhaber": "Holsten Pharma GmbH",
+      "zulassungsinhaber": "Holsten Pharma GmbH - Geschäftsanschrift -",
       "atc": "N03AX12",
       "firstObservedEnde": "2026-12-31",
       "latestObservedEnde": "2027-12-31",
@@ -18751,7 +18828,7 @@
       "wirkstoffe": [
         "Prednisolon"
       ],
-      "zulassungsinhaber": "mibe GmbH Arzneimittel",
+      "zulassungsinhaber": "Mibe GmbH Arzneimittel",
       "atc": "H02AB06",
       "firstObservedEnde": "2027-01-08",
       "latestObservedEnde": "2027-02-05",
@@ -19074,7 +19151,7 @@
       "wirkstoffe": [
         "Rifampicin"
       ],
-      "zulassungsinhaber": "Esteve Pharmaceuticals GmbH",
+      "zulassungsinhaber": "Riemser Pharma GmbH",
       "atc": "J04AB02",
       "firstObservedEnde": "2027-03-15",
       "latestObservedEnde": "2027-03-15",
@@ -19312,7 +19389,7 @@
       "wirkstoffe": [
         "Rifampicin-Natrium"
       ],
-      "zulassungsinhaber": "Esteve Pharmaceuticals GmbH",
+      "zulassungsinhaber": "Riemser Pharma GmbH",
       "atc": "J04AB02",
       "firstObservedEnde": "2026-12-21",
       "latestObservedEnde": "2027-02-08",
@@ -19336,7 +19413,7 @@
       "wirkstoffe": [
         "Amiodaronhydrochlorid"
       ],
-      "zulassungsinhaber": "Holsten Pharma GmbH",
+      "zulassungsinhaber": "Holsten Pharma GmbH - Geschäftsanschrift -",
       "atc": "C01BD01",
       "firstObservedEnde": "2027-02-28",
       "latestObservedEnde": "2027-12-31",
@@ -19360,7 +19437,7 @@
       "wirkstoffe": [
         "Flurazepam"
       ],
-      "zulassungsinhaber": "Esteve Pharmaceuticals GmbH",
+      "zulassungsinhaber": "Riemser Pharma GmbH",
       "atc": "N05CD01",
       "firstObservedEnde": "2026-12-28",
       "latestObservedEnde": "2027-03-31",
@@ -19649,7 +19726,7 @@
       "wirkstoffe": [
         "Digitoxin"
       ],
-      "zulassungsinhaber": "mibe GmbH Arzneimittel",
+      "zulassungsinhaber": "Mibe GmbH Arzneimittel",
       "atc": "C01AA04",
       "firstObservedEnde": "2027-04-09",
       "latestObservedEnde": "2027-04-09",
@@ -20244,7 +20321,7 @@
       "wirkstoffe": [
         "Doxepinhydrochlorid (Ph.Eur.)"
       ],
-      "zulassungsinhaber": "Holsten Pharma GmbH",
+      "zulassungsinhaber": "Holsten Pharma GmbH - Geschäftsanschrift -",
       "atc": "N06AA12",
       "firstObservedEnde": "2027-12-31",
       "latestObservedEnde": "2027-12-31",
