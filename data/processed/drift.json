@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-29T10:20:15.122Z",
-  "snapshotCount": 149,
+  "generatedAt": "2026-12-30T10:11:38.199Z",
+  "snapshotCount": 150,
   "firstSnapshot": "2026-07-31",
-  "lastSnapshot": "2026-12-29",
+  "lastSnapshot": "2026-12-30",
   "summary": {
     "totalShortagesTracked": 891,
-    "driftedCount": 432,
+    "driftedCount": 438,
     "driftRate": {
-      "drifted": 432,
+      "drifted": 438,
       "of": 891,
-      "percentage": 48.5
+      "percentage": 49.2
     },
-    "meanDaysDrifted": 125.5,
+    "meanDaysDrifted": 132.8,
     "medianDaysDrifted": 91,
-    "totalExtensionEvents": 731
+    "totalExtensionEvents": 738
   },
   "leaderboard": [
     {
@@ -68,6 +68,128 @@
           "newEnde": "2028-12-31",
           "daysExtended": 792,
           "bearbeitungsnummer": "LE2026004017"
+        }
+      ]
+    },
+    {
+      "rootId": "LE2023000694",
+      "currentBearbeitungsnummer": "LE2026004821",
+      "produkt": "Azur compositum",
+      "wirkstoffe": [
+        "Codeinphosphat-Hemihydrat",
+        "Coffein",
+        "Paracetamol"
+      ],
+      "zulassungsinhaber": "Aristo Pharma GmbH",
+      "atc": "N02AA59, N02BE01, N02BE51",
+      "firstObservedEnde": "2026-12-30",
+      "latestObservedEnde": "2028-12-31",
+      "totalDaysDrifted": 732,
+      "extensionsCount": 1,
+      "chainTruncated": true,
+      "extensionHistory": [
+        {
+          "snapshotDate": "2026-12-30",
+          "previousEnde": "2026-12-30",
+          "newEnde": "2028-12-31",
+          "daysExtended": 732,
+          "bearbeitungsnummer": "LE2026004821"
+        }
+      ]
+    },
+    {
+      "rootId": "LE2023001198",
+      "currentBearbeitungsnummer": "LE2026004827",
+      "produkt": "Rosuvastatin Aristo 5 mg Filmtabletten",
+      "wirkstoffe": [
+        "Rosuvastatin-Hemicalcium"
+      ],
+      "zulassungsinhaber": "Aristo Pharma GmbH",
+      "atc": "C10AA07",
+      "firstObservedEnde": "2026-12-31",
+      "latestObservedEnde": "2028-12-31",
+      "totalDaysDrifted": 731,
+      "extensionsCount": 1,
+      "chainTruncated": true,
+      "extensionHistory": [
+        {
+          "snapshotDate": "2026-12-30",
+          "previousEnde": "2026-12-31",
+          "newEnde": "2028-12-31",
+          "daysExtended": 731,
+          "bearbeitungsnummer": "LE2026004827"
+        }
+      ]
+    },
+    {
+      "rootId": "LE2023001200",
+      "currentBearbeitungsnummer": "LE2026004826",
+      "produkt": "Rosuvastatin Aristo 20 mg Filmtabletten",
+      "wirkstoffe": [
+        "Rosuvastatin-Hemicalcium"
+      ],
+      "zulassungsinhaber": "Aristo Pharma GmbH",
+      "atc": "C10AA07",
+      "firstObservedEnde": "2026-12-31",
+      "latestObservedEnde": "2028-12-31",
+      "totalDaysDrifted": 731,
+      "extensionsCount": 1,
+      "chainTruncated": true,
+      "extensionHistory": [
+        {
+          "snapshotDate": "2026-12-30",
+          "previousEnde": "2026-12-31",
+          "newEnde": "2028-12-31",
+          "daysExtended": 731,
+          "bearbeitungsnummer": "LE2026004826"
+        }
+      ]
+    },
+    {
+      "rootId": "LE2023001199",
+      "currentBearbeitungsnummer": "LE2026004825",
+      "produkt": "Rosuvastatin Aristo 10 mg Filmtabletten",
+      "wirkstoffe": [
+        "Rosuvastatin-Hemicalcium"
+      ],
+      "zulassungsinhaber": "Aristo Pharma GmbH",
+      "atc": "C10AA07",
+      "firstObservedEnde": "2026-12-31",
+      "latestObservedEnde": "2028-12-31",
+      "totalDaysDrifted": 731,
+      "extensionsCount": 1,
+      "chainTruncated": true,
+      "extensionHistory": [
+        {
+          "snapshotDate": "2026-12-30",
+          "previousEnde": "2026-12-31",
+          "newEnde": "2028-12-31",
+          "daysExtended": 731,
+          "bearbeitungsnummer": "LE2026004825"
+        }
+      ]
+    },
+    {
+      "rootId": "LE2024001299",
+      "currentBearbeitungsnummer": "LE2026004822",
+      "produkt": "Melperon Aristo 100 mg Filmtabletten",
+      "wirkstoffe": [
+        "Melperonhydrochlorid"
+      ],
+      "zulassungsinhaber": "Aristo Pharma GmbH",
+      "atc": "N05AD03",
+      "firstObservedEnde": "2026-12-31",
+      "latestObservedEnde": "2028-12-31",
+      "totalDaysDrifted": 731,
+      "extensionsCount": 1,
+      "chainTruncated": true,
+      "extensionHistory": [
+        {
+          "snapshotDate": "2026-12-30",
+          "previousEnde": "2026-12-31",
+          "newEnde": "2028-12-31",
+          "daysExtended": 731,
+          "bearbeitungsnummer": "LE2026004822"
         }
       ]
     },
@@ -380,126 +502,6 @@
           "newEnde": "2027-12-31",
           "daysExtended": 365,
           "bearbeitungsnummer": "LE2026004685"
-        }
-      ]
-    },
-    {
-      "rootId": "LE2021002946",
-      "currentBearbeitungsnummer": "LE2026003964",
-      "produkt": "OncoTICE",
-      "wirkstoffe": [
-        "BCG-Bakterien, Stamm TICE, lebend, attenuiert"
-      ],
-      "zulassungsinhaber": "MSD Sharp & Dohme Gesellschaft mit beschränkter Haftung",
-      "atc": "L03AX03",
-      "firstObservedEnde": "2026-12-31",
-      "latestObservedEnde": "2027-12-31",
-      "totalDaysDrifted": 365,
-      "extensionsCount": 1,
-      "chainTruncated": true,
-      "extensionHistory": [
-        {
-          "snapshotDate": "2026-10-29",
-          "previousEnde": "2026-12-31",
-          "newEnde": "2027-12-31",
-          "daysExtended": 365,
-          "bearbeitungsnummer": "LE2026003964"
-        }
-      ]
-    },
-    {
-      "rootId": "LE2021003796",
-      "currentBearbeitungsnummer": "LE2026004532",
-      "produkt": "Hydrocortison PANPHARMA 100 mg",
-      "wirkstoffe": [
-        "Natrium(hydrocortison-21-succinat)"
-      ],
-      "zulassungsinhaber": "PANPHARMA GmbH",
-      "atc": "H02AB09",
-      "firstObservedEnde": "2026-12-31",
-      "latestObservedEnde": "2027-12-31",
-      "totalDaysDrifted": 365,
-      "extensionsCount": 1,
-      "chainTruncated": true,
-      "extensionHistory": [
-        {
-          "snapshotDate": "2026-12-09",
-          "previousEnde": "2026-12-31",
-          "newEnde": "2027-12-31",
-          "daysExtended": 365,
-          "bearbeitungsnummer": "LE2026004532"
-        }
-      ]
-    },
-    {
-      "rootId": "LE2025002991",
-      "currentBearbeitungsnummer": "LE2026004588",
-      "produkt": "Gabapentin Holsten 300 mg Hartkapseln",
-      "wirkstoffe": [
-        "Gabapentin"
-      ],
-      "zulassungsinhaber": "Holsten Pharma GmbH - Geschäftsanschrift -",
-      "atc": "N03AX12",
-      "firstObservedEnde": "2026-12-31",
-      "latestObservedEnde": "2027-12-31",
-      "totalDaysDrifted": 365,
-      "extensionsCount": 1,
-      "chainTruncated": true,
-      "extensionHistory": [
-        {
-          "snapshotDate": "2026-12-11",
-          "previousEnde": "2026-12-31",
-          "newEnde": "2027-12-31",
-          "daysExtended": 365,
-          "bearbeitungsnummer": "LE2026004588"
-        }
-      ]
-    },
-    {
-      "rootId": "LE2023000959",
-      "currentBearbeitungsnummer": "LE2026002916",
-      "produkt": "ROSUVASTATIN-ELPEN 40 mg Filmtabletten",
-      "wirkstoffe": [
-        "Rosuvastatin-Hemicalcium"
-      ],
-      "zulassungsinhaber": "Elpen Pharmaceutical Co. Inc. Beiname: Elpen, Elpen S.A., Elpen A.E.",
-      "atc": "C10AA07",
-      "firstObservedEnde": "2026-07-31",
-      "latestObservedEnde": "2027-07-31",
-      "totalDaysDrifted": 365,
-      "extensionsCount": 1,
-      "chainTruncated": true,
-      "extensionHistory": [
-        {
-          "snapshotDate": "2026-08-05",
-          "previousEnde": "2026-07-31",
-          "newEnde": "2027-07-31",
-          "daysExtended": 365,
-          "bearbeitungsnummer": "LE2026002916"
-        }
-      ]
-    },
-    {
-      "rootId": "LE2023000745",
-      "currentBearbeitungsnummer": "LE2026002917",
-      "produkt": "ROSUVASTATIN-ELPEN 20 mg Filmtabletten",
-      "wirkstoffe": [
-        "Rosuvastatin-Hemicalcium"
-      ],
-      "zulassungsinhaber": "Elpen Pharmaceutical Co. Inc. Beiname: Elpen, Elpen S.A., Elpen A.E.",
-      "atc": "C10AA07",
-      "firstObservedEnde": "2026-07-31",
-      "latestObservedEnde": "2027-07-31",
-      "totalDaysDrifted": 365,
-      "extensionsCount": 1,
-      "chainTruncated": true,
-      "extensionHistory": [
-        {
-          "snapshotDate": "2026-08-05",
-          "previousEnde": "2026-07-31",
-          "newEnde": "2027-07-31",
-          "daysExtended": 365,
-          "bearbeitungsnummer": "LE2026002917"
         }
       ]
     }
@@ -1604,7 +1606,7 @@
     },
     {
       "rootId": "LE2025004413",
-      "currentBearbeitungsnummer": "LE2026003522",
+      "currentBearbeitungsnummer": "LE2026004819",
       "produkt": "Amsparity",
       "wirkstoffe": [
         "Adalimumab"
@@ -1612,9 +1614,9 @@
       "zulassungsinhaber": "Pfizer Europe MA EEIG",
       "atc": "L04AB04",
       "firstObservedEnde": "2026-09-25",
-      "latestObservedEnde": "2026-12-31",
-      "totalDaysDrifted": 97,
-      "extensionsCount": 1,
+      "latestObservedEnde": "2027-01-15",
+      "totalDaysDrifted": 112,
+      "extensionsCount": 2,
       "chainTruncated": true,
       "extensionHistory": [
         {
@@ -1623,6 +1625,13 @@
           "newEnde": "2026-12-31",
           "daysExtended": 97,
           "bearbeitungsnummer": "LE2026003522"
+        },
+        {
+          "snapshotDate": "2026-12-30",
+          "previousEnde": "2026-12-31",
+          "newEnde": "2027-01-15",
+          "daysExtended": 15,
+          "bearbeitungsnummer": "LE2026004819"
         }
       ]
     },
@@ -11007,7 +11016,7 @@
     },
     {
       "rootId": "LE2023001198",
-      "currentBearbeitungsnummer": "LE2026000740",
+      "currentBearbeitungsnummer": "LE2026004827",
       "produkt": "Rosuvastatin Aristo 5 mg Filmtabletten",
       "wirkstoffe": [
         "Rosuvastatin-Hemicalcium"
@@ -11015,11 +11024,19 @@
       "zulassungsinhaber": "Aristo Pharma GmbH",
       "atc": "C10AA07",
       "firstObservedEnde": "2026-12-31",
-      "latestObservedEnde": "2026-12-31",
-      "totalDaysDrifted": 0,
-      "extensionsCount": 0,
+      "latestObservedEnde": "2028-12-31",
+      "totalDaysDrifted": 731,
+      "extensionsCount": 1,
       "chainTruncated": true,
-      "extensionHistory": []
+      "extensionHistory": [
+        {
+          "snapshotDate": "2026-12-30",
+          "previousEnde": "2026-12-31",
+          "newEnde": "2028-12-31",
+          "daysExtended": 731,
+          "bearbeitungsnummer": "LE2026004827"
+        }
+      ]
     },
     {
       "rootId": "LE2025003905",
@@ -11773,7 +11790,7 @@
     },
     {
       "rootId": "LE2025001936",
-      "currentBearbeitungsnummer": "LE2026000218",
+      "currentBearbeitungsnummer": "LE2026004824",
       "produkt": "Nitrendipin Aristo 20 mg Filmtabletten",
       "wirkstoffe": [
         "Nitrendipin"
@@ -11781,11 +11798,19 @@
       "zulassungsinhaber": "Aristo Pharma GmbH",
       "atc": "C08CA08",
       "firstObservedEnde": "2026-12-31",
-      "latestObservedEnde": "2026-12-31",
-      "totalDaysDrifted": 0,
-      "extensionsCount": 0,
+      "latestObservedEnde": "2027-09-30",
+      "totalDaysDrifted": 273,
+      "extensionsCount": 1,
       "chainTruncated": true,
-      "extensionHistory": []
+      "extensionHistory": [
+        {
+          "snapshotDate": "2026-12-30",
+          "previousEnde": "2026-12-31",
+          "newEnde": "2027-09-30",
+          "daysExtended": 273,
+          "bearbeitungsnummer": "LE2026004824"
+        }
+      ]
     },
     {
       "rootId": "LE2025000982",
@@ -12822,7 +12847,7 @@
     },
     {
       "rootId": "LE2023001200",
-      "currentBearbeitungsnummer": "LE2025003043",
+      "currentBearbeitungsnummer": "LE2026004826",
       "produkt": "Rosuvastatin Aristo 20 mg Filmtabletten",
       "wirkstoffe": [
         "Rosuvastatin-Hemicalcium"
@@ -12830,15 +12855,23 @@
       "zulassungsinhaber": "Aristo Pharma GmbH",
       "atc": "C10AA07",
       "firstObservedEnde": "2026-12-31",
-      "latestObservedEnde": "2026-12-31",
-      "totalDaysDrifted": 0,
-      "extensionsCount": 0,
+      "latestObservedEnde": "2028-12-31",
+      "totalDaysDrifted": 731,
+      "extensionsCount": 1,
       "chainTruncated": true,
-      "extensionHistory": []
+      "extensionHistory": [
+        {
+          "snapshotDate": "2026-12-30",
+          "previousEnde": "2026-12-31",
+          "newEnde": "2028-12-31",
+          "daysExtended": 731,
+          "bearbeitungsnummer": "LE2026004826"
+        }
+      ]
     },
     {
       "rootId": "LE2023001199",
-      "currentBearbeitungsnummer": "LE2025003042",
+      "currentBearbeitungsnummer": "LE2026004825",
       "produkt": "Rosuvastatin Aristo 10 mg Filmtabletten",
       "wirkstoffe": [
         "Rosuvastatin-Hemicalcium"
@@ -12846,15 +12879,23 @@
       "zulassungsinhaber": "Aristo Pharma GmbH",
       "atc": "C10AA07",
       "firstObservedEnde": "2026-12-31",
-      "latestObservedEnde": "2026-12-31",
-      "totalDaysDrifted": 0,
-      "extensionsCount": 0,
+      "latestObservedEnde": "2028-12-31",
+      "totalDaysDrifted": 731,
+      "extensionsCount": 1,
       "chainTruncated": true,
-      "extensionHistory": []
+      "extensionHistory": [
+        {
+          "snapshotDate": "2026-12-30",
+          "previousEnde": "2026-12-31",
+          "newEnde": "2028-12-31",
+          "daysExtended": 731,
+          "bearbeitungsnummer": "LE2026004825"
+        }
+      ]
     },
     {
       "rootId": "LE2023001202",
-      "currentBearbeitungsnummer": "LE2025003040",
+      "currentBearbeitungsnummer": "LE2026004823",
       "produkt": "Melperon Aristo 50 mg Filmtabletten",
       "wirkstoffe": [
         "Melperonhydrochlorid"
@@ -12870,7 +12911,7 @@
     },
     {
       "rootId": "LE2024001299",
-      "currentBearbeitungsnummer": "LE2025003039",
+      "currentBearbeitungsnummer": "LE2026004822",
       "produkt": "Melperon Aristo 100 mg Filmtabletten",
       "wirkstoffe": [
         "Melperonhydrochlorid"
@@ -12878,15 +12919,23 @@
       "zulassungsinhaber": "Aristo Pharma GmbH",
       "atc": "N05AD03",
       "firstObservedEnde": "2026-12-31",
-      "latestObservedEnde": "2026-12-31",
-      "totalDaysDrifted": 0,
-      "extensionsCount": 0,
+      "latestObservedEnde": "2028-12-31",
+      "totalDaysDrifted": 731,
+      "extensionsCount": 1,
       "chainTruncated": true,
-      "extensionHistory": []
+      "extensionHistory": [
+        {
+          "snapshotDate": "2026-12-30",
+          "previousEnde": "2026-12-31",
+          "newEnde": "2028-12-31",
+          "daysExtended": 731,
+          "bearbeitungsnummer": "LE2026004822"
+        }
+      ]
     },
     {
       "rootId": "LE2023000694",
-      "currentBearbeitungsnummer": "LE2025003036",
+      "currentBearbeitungsnummer": "LE2026004821",
       "produkt": "Azur compositum",
       "wirkstoffe": [
         "Codeinphosphat-Hemihydrat",
@@ -12896,11 +12945,19 @@
       "zulassungsinhaber": "Aristo Pharma GmbH",
       "atc": "N02AA59, N02BE01, N02BE51",
       "firstObservedEnde": "2026-12-30",
-      "latestObservedEnde": "2026-12-30",
-      "totalDaysDrifted": 0,
-      "extensionsCount": 0,
+      "latestObservedEnde": "2028-12-31",
+      "totalDaysDrifted": 732,
+      "extensionsCount": 1,
       "chainTruncated": true,
-      "extensionHistory": []
+      "extensionHistory": [
+        {
+          "snapshotDate": "2026-12-30",
+          "previousEnde": "2026-12-30",
+          "newEnde": "2028-12-31",
+          "daysExtended": 732,
+          "bearbeitungsnummer": "LE2026004821"
+        }
+      ]
     },
     {
       "rootId": "LE2025002405",
