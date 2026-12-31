@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-30T10:11:38.199Z",
-  "snapshotCount": 150,
+  "generatedAt": "2026-12-31T10:02:50.163Z",
+  "snapshotCount": 151,
   "firstSnapshot": "2026-07-31",
-  "lastSnapshot": "2026-12-30",
+  "lastSnapshot": "2026-12-31",
   "summary": {
-    "totalShortagesTracked": 891,
-    "driftedCount": 438,
+    "totalShortagesTracked": 892,
+    "driftedCount": 441,
     "driftRate": {
-      "drifted": 438,
-      "of": 891,
-      "percentage": 49.2
+      "drifted": 441,
+      "of": 892,
+      "percentage": 49.4
     },
-    "meanDaysDrifted": 132.8,
+    "meanDaysDrifted": 132.5,
     "medianDaysDrifted": 91,
-    "totalExtensionEvents": 738
+    "totalExtensionEvents": 742
   },
   "leaderboard": [
     {
@@ -5080,7 +5080,7 @@
     },
     {
       "rootId": "LE2026000575",
-      "currentBearbeitungsnummer": "LE2026004174",
+      "currentBearbeitungsnummer": "LE2026004829",
       "produkt": "Tacpan 5 mg Hartkapseln",
       "wirkstoffe": [
         "Tacrolimus-Monohydrat"
@@ -5088,9 +5088,9 @@
       "zulassungsinhaber": "Panacea Biotec Germany GmbH",
       "atc": "L04AD02",
       "firstObservedEnde": "2026-10-31",
-      "latestObservedEnde": "2026-12-31",
-      "totalDaysDrifted": 61,
-      "extensionsCount": 1,
+      "latestObservedEnde": "2027-01-15",
+      "totalDaysDrifted": 76,
+      "extensionsCount": 2,
       "chainTruncated": true,
       "extensionHistory": [
         {
@@ -5099,6 +5099,13 @@
           "newEnde": "2026-12-31",
           "daysExtended": 61,
           "bearbeitungsnummer": "LE2026004174"
+        },
+        {
+          "snapshotDate": "2026-12-31",
+          "previousEnde": "2026-12-31",
+          "newEnde": "2027-01-15",
+          "daysExtended": 15,
+          "bearbeitungsnummer": "LE2026004829"
         }
       ]
     },
@@ -15126,7 +15133,7 @@
     },
     {
       "rootId": "LE2026003379",
-      "currentBearbeitungsnummer": "LE2026003405",
+      "currentBearbeitungsnummer": "LE2026004828",
       "produkt": "Valgapan 50 mg/ml Pulver zur Herstellung einer Lösung zum Einnehmen",
       "wirkstoffe": [
         "Valganciclovirhydrochlorid"
@@ -15134,11 +15141,19 @@
       "zulassungsinhaber": "Panacea Biotec Germany GmbH",
       "atc": "J05AB14",
       "firstObservedEnde": "2026-12-01",
-      "latestObservedEnde": "2026-12-01",
-      "totalDaysDrifted": 0,
-      "extensionsCount": 0,
+      "latestObservedEnde": "2027-01-15",
+      "totalDaysDrifted": 45,
+      "extensionsCount": 1,
       "chainTruncated": true,
-      "extensionHistory": []
+      "extensionHistory": [
+        {
+          "snapshotDate": "2026-12-31",
+          "previousEnde": "2026-12-01",
+          "newEnde": "2027-01-15",
+          "daysExtended": 45,
+          "bearbeitungsnummer": "LE2026004828"
+        }
+      ]
     },
     {
       "rootId": "LE2026003404",
@@ -17260,7 +17275,7 @@
     },
     {
       "rootId": "LE2026003899",
-      "currentBearbeitungsnummer": "LE2026003899",
+      "currentBearbeitungsnummer": "LE2026004832",
       "produkt": "Sulbactam Eberth 1000 mg",
       "wirkstoffe": [
         "Sulbactam-Natrium"
@@ -17268,11 +17283,19 @@
       "zulassungsinhaber": "Dr. Friedrich Eberth Arzneimittel GmbH",
       "atc": "J01CG01",
       "firstObservedEnde": "2026-12-31",
-      "latestObservedEnde": "2026-12-31",
-      "totalDaysDrifted": 0,
-      "extensionsCount": 0,
+      "latestObservedEnde": "2027-06-30",
+      "totalDaysDrifted": 181,
+      "extensionsCount": 1,
       "chainTruncated": false,
-      "extensionHistory": []
+      "extensionHistory": [
+        {
+          "snapshotDate": "2026-12-31",
+          "previousEnde": "2026-12-31",
+          "newEnde": "2027-06-30",
+          "daysExtended": 181,
+          "bearbeitungsnummer": "LE2026004832"
+        }
+      ]
     },
     {
       "rootId": "LE2026003895",
@@ -18593,7 +18616,7 @@
     },
     {
       "rootId": "LE2026004175",
-      "currentBearbeitungsnummer": "LE2026004175",
+      "currentBearbeitungsnummer": "LE2026004830",
       "produkt": "Tacpan 0,5 mg Hartkapseln",
       "wirkstoffe": [
         "Tacrolimus-Monohydrat"
@@ -18601,11 +18624,19 @@
       "zulassungsinhaber": "Panacea Biotec Germany GmbH",
       "atc": "L04AD02",
       "firstObservedEnde": "2026-12-31",
-      "latestObservedEnde": "2026-12-31",
-      "totalDaysDrifted": 0,
-      "extensionsCount": 0,
+      "latestObservedEnde": "2027-01-15",
+      "totalDaysDrifted": 15,
+      "extensionsCount": 1,
       "chainTruncated": false,
-      "extensionHistory": []
+      "extensionHistory": [
+        {
+          "snapshotDate": "2026-12-31",
+          "previousEnde": "2026-12-31",
+          "newEnde": "2027-01-15",
+          "daysExtended": 15,
+          "bearbeitungsnummer": "LE2026004830"
+        }
+      ]
     },
     {
       "rootId": "LE2026004207",
@@ -20543,6 +20574,22 @@
       "atc": "L03AA13",
       "firstObservedEnde": "2027-01-31",
       "latestObservedEnde": "2027-01-31",
+      "totalDaysDrifted": 0,
+      "extensionsCount": 0,
+      "chainTruncated": false,
+      "extensionHistory": []
+    },
+    {
+      "rootId": "LE2026004831",
+      "currentBearbeitungsnummer": "LE2026004831",
+      "produkt": "Tacpan 1 mg Hartkapseln",
+      "wirkstoffe": [
+        "Tacrolimus-Monohydrat"
+      ],
+      "zulassungsinhaber": "Panacea Biotec Germany GmbH",
+      "atc": "L04AD02",
+      "firstObservedEnde": "2027-01-15",
+      "latestObservedEnde": "2027-01-15",
       "totalDaysDrifted": 0,
       "extensionsCount": 0,
       "chainTruncated": false,
