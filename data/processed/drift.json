@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2027-01-01T10:33:40.167Z",
-  "snapshotCount": 152,
+  "generatedAt": "2027-01-02T09:49:21.484Z",
+  "snapshotCount": 153,
   "firstSnapshot": "2026-07-31",
-  "lastSnapshot": "2027-01-01",
+  "lastSnapshot": "2027-01-02",
   "summary": {
     "totalShortagesTracked": 892,
     "driftedCount": 441,
